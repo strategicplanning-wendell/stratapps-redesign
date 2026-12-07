@@ -203,6 +203,7 @@
 /* File Converter: the icon resolves from a rough, grey copy into the finished file */
 #sa-hero [data-fx="lock"] .sa-app img { filter: grayscale(calc(1 - var(--p3))) blur(calc((1 - var(--p3)) * 7px)); transform: scale(calc(.82 + var(--p3) * .18)); }
 @media (max-width: 767px) {
+  #sa-hero .sa-eyebrow { font-size: 10.5px; letter-spacing: .08em; line-height: 1.5; }   /* the opening line of app steps stays on one line on a phone */
   #sa-hero .sa-app { margin-top: -4px; gap: 8px; font-size: 11px; }
   #sa-hero .sa-app picture { width: 72px; height: 72px; }
   #sa-hero .sa-app span { width: 132px; }
