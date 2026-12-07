@@ -162,7 +162,7 @@
     const last = beats[beats.length - 1], finished = f >= +last.dataset.c - 60;
     if (finished) stage = -1;
     rail.forEach((d, k) => { d.className = finished || k < stage ? "done" : k === stage ? "on" : ""; });
-    hud.style.opacity = 0;                                          // the count now lives in the "Every piece" headline
+    hud.style.opacity = 0;                                          // the count now lives in the "It takes shape" beat
     if (HUD && big) { big.textContent = HUD.count[want].toLocaleString("en-NZ"); bigLvl.textContent = HUD.level[want]; }
     if (clock) {
       const m = Math.round(T0 + clamp((f - TF0) / (TF1 - TF0), 0, 1) * (T1 - T0)), hh = Math.floor(m / 60), mm = m % 60;
