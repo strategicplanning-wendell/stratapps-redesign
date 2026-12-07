@@ -200,3 +200,11 @@
   .dc-ra { grid-template-columns: minmax(0, 1fr); }
   .dc-score { gap: 14px; }
 }
+
+/* ================================================================ Time Slice Window Analysis */
+.ts-empty { margin-top: 12px !important; display: grid; justify-items: center; gap: 12px; padding: 40px 20px !important; text-align: center; }
+.ts-ic { width: 44px; height: 44px; border-radius: 11px; display: grid; place-items: center; color: #FBBF24; background: rgba(245,158,11,.1); border: 1px solid rgba(245,158,11,.28); }
+.ts .ts-ic .i { width: 20px; height: 20px; }
+.ts-empty p { max-width: 52ch; font-size: 13px; line-height: 1.55; color: var(--dim); }
+.ts .se-topbar-l:empty { display: none; }
+.ts .se-topbar { justify-content: flex-end; }
