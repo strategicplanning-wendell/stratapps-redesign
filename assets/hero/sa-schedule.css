@@ -14,6 +14,7 @@
 .se-acts { display: flex; gap: 6px; flex-wrap: wrap; }
 .se-pvtabs { margin-top: 12px; overflow-x: auto; scrollbar-width: none; }
 .se-pvtabs a { white-space: nowrap; }
+.se-pvtabs a[aria-current="page"] { color: #fff; border-color: #fff; }
 
 .se-topbar { display: flex; align-items: center; justify-content: space-between; gap: 10px; flex-wrap: wrap; padding: 10px 0; }
 .se-topbar-l, .se-topbar-r { display: flex; align-items: center; gap: 6px; flex-wrap: wrap; }
