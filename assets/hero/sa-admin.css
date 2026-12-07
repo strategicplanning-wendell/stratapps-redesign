@@ -1,6 +1,7 @@
 /* Admin pages (Activity log first): title + tools, KPI strip, section filter, chart cards. Builds on sa-projects / sa-weather / sa-project-home. */
 .ad-title { display: flex; align-items: flex-end; justify-content: space-between; gap: 12px 24px; flex-wrap: wrap; }
-.ad-title p { margin-top: 4px; font-size: 13px; color: var(--dim); max-width: 78ch; }
+.ad-title > div:first-child { flex: 1 1 320px; min-width: 0; }   /* the title and lead take the line beside the tools */
+.ad-title p { margin-top: 4px; font-size: 13px; color: var(--dim); max-width: none; }
 .ad-tools { display: flex; gap: 8px; flex-wrap: wrap; }
 .ad-range, .ad-btn { display: inline-flex; align-items: center; gap: 7px; height: 32px; padding: 0 12px; border-radius: 7px; font: 500 12.5px/1 var(--body); color: var(--text);
   border: 1px solid rgba(var(--ink), 0.18); white-space: nowrap; box-sizing: border-box; }
@@ -14,7 +15,7 @@
 .ad-toast { position: fixed; left: 50%; bottom: 28px; transform: translateX(-50%); z-index: 1300; padding: 10px 14px; border-radius: 8px; font-size: 12.5px; color: var(--text);
   background: var(--k-24212a); border: 1px solid rgba(var(--ink), 0.16); box-shadow: 0 16px 40px -12px rgba(0, 0, 0, calc(0.9 * var(--shade))); }
 
-.ad-intro { display: flex; gap: 8px; margin: 16px 0 0 !important; font-size: 12.5px; line-height: 1.6; color: var(--soft); max-width: 120ch; }
+.ad-intro { display: flex; gap: 8px; margin: 16px 0 0 !important; font-size: 12.5px; line-height: 1.6; color: var(--soft); max-width: none; }
 .ad .ad-intro .i { width: 15px; height: 15px; margin-top: 2px; }
 .ad-intro em { color: var(--dim); }
 
