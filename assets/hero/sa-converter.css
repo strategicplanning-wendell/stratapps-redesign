@@ -1,5 +1,5 @@
 /* File Converter: compact dark app page. Builds on sa-weather.css (.ww tokens, .ww-top, .ww-card) and sa-projects.css (.pj, .pj-btn). */
-.fc-desc { font-size: 13px; color: var(--dim); max-width: 92ch; line-height: 1.55; }
+.fc-desc { font-size: 13px; color: var(--dim); max-width: none; line-height: 1.55; }
 .fc-grid { display: grid; grid-template-columns: 340px minmax(0, 1fr); gap: 12px; margin-top: 16px; align-items: start; }
 .fc [hidden] { display: none !important; }
 .fc .ww-card { margin-bottom: 0; }

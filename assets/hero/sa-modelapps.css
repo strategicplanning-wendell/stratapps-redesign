@@ -1,7 +1,7 @@
 /* Model Checker and IFC-3D Browser: compact dark app pages. Builds on sa-weather.css (.ww tokens, .ww-top, .ww-card)
    and sa-projects.css (.pj, .pj-btn), like the File Converter. */
 .ma [hidden] { display: none !important; }
-.ma-desc { font-size: 13px; color: var(--dim); max-width: 92ch; line-height: 1.55; }
+.ma-desc { font-size: 13px; color: var(--dim); max-width: none; line-height: 1.55; }
 .ma .ww-card { margin: 16px 0 0; }
 .ma h2 { font-size: 11px; font-weight: 600; letter-spacing: .08em; text-transform: uppercase; color: var(--soft); margin: 0 0 10px; }
 .ma .pj-btn { cursor: pointer; font-size: 13px; padding: 8px 14px; }

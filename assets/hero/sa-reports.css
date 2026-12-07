@@ -4,7 +4,7 @@
 .rr .rr-back { display: inline-flex; font-size: 12.5px; color: var(--dim); text-decoration: none; margin-bottom: 8px; }
 .rr .rr-back:hover { color: var(--text); }
 .rr .rr-title { display: flex; align-items: flex-start; justify-content: space-between; gap: 16px; flex-wrap: wrap; }
-.rr .rr-title .pv-sub { max-width: 100ch; line-height: 1.5; }
+.rr .rr-title .pv-sub { max-width: none; line-height: 1.5; }
 .rr .rr-acts { display: flex; gap: 8px; flex-wrap: wrap; }
 .rr .pj-btn { cursor: pointer; }
 .rr .pj-btn.primary { background: var(--k-ff2a00); border-color: var(--k-ff2a00); color: #fff; }
