@@ -1,0 +1,177 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Convert project files between formats. MPP to XER, XER to PMXML, either one to MS Project XML, and any XER out to Excel or CSV — pick a conversion, drop the file in, download the result.">
+<title>File Converter · Harbour Point · StratApps</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Oswald:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../../assets/hero/sa-hero.css?v=1796558852">
+<link rel="stylesheet" href="../../../assets/hero/sa-page.css?v=1796560171">
+<link rel="stylesheet" href="../../../assets/hero/sa-projects.css?v=1796558852">
+<link rel="stylesheet" href="../../../assets/hero/sa-weather.css?v=1796558852">
+<link rel="stylesheet" href="../../../assets/hero/sa-converter.css?v=1796558852">
+<link rel="stylesheet" href="../../../assets/hero/sa-drawer.css?v=1796558852"><script src="../../../assets/hero/sa-drawer.js?v=1796558852" defer></script>
+</head><body class="pj-body">
+<header class="sa-nav is-solid">
+  <a class="sa-logo" href="../../home/index.html" aria-label="StratApps home"><img src="../../../assets/hero/logo-stratapps-light.png" alt="StratApps"></a>
+  <nav class="sa-links" aria-label="Main"><a href="../../home/index.html">Home</a><a href="../../projects/index.html" aria-current="page">Projects</a><a href="../../pricing/index.html">Pricing</a><a href="../../about/index.html">About</a><a href="../../contact/index.html">Contact</a><a href="../../feedback/index.html">Feedback</a></nav>
+  <a class="pj-user" href="../../profile/index.html" title="Profile"><span class="pj-av" aria-hidden="true">AM</span><span class="pj-un">Alex Morgan</span></a>
+</header>
+
+<main class="sa-page pj ww fc">
+  <div class="sa-wrap">
+    <div class="ww-top">
+      <nav class="ww-crumb" aria-label="Breadcrumb"><a href="../../projects/index.html">Projects</a><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg><a href="../app_00_project_home/index.html">Harbour Point</a><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg><span aria-current="page">File Converter</span></nav>
+      <div class="ww-title">
+        <img src="../../../assets/apps/logo-pdf-to-mpp.png" alt="" width="28" height="28">
+        <h1>File Converter</h1>
+      </div>
+      <p class="fc-desc">Convert project files between formats. MPP to XER, XER to PMXML, either one to MS Project XML, and any XER out to Excel or CSV — pick a conversion, drop the file in, download the result.</p>
+    </div>
+
+    <div class="fc-grid">
+      <section class="ww-card fc-list" aria-labelledby="fc-q">
+        <h2 id="fc-q">What do you need to convert?</h2>
+        <p class="fc-sub">Pick a conversion. More formats coming soon.</p>
+        <ul>
+          <li><button type="button" class="fc-opt" data-i="0" aria-pressed="false">
+            <span class="fc-pair"><span class="fc-fmt fc-mpp">MPP</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m-5-5 5 5-5 5"/></svg><span class="fc-fmt fc-xer">XER</span></span>
+            <span class="fc-name">MPP to XER</span></button></li>
+          <li><button type="button" class="fc-opt" data-i="1" aria-pressed="false">
+            <span class="fc-pair"><span class="fc-fmt fc-mpp">MPP</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m-5-5 5 5-5 5"/></svg><span class="fc-fmt fc-xml">XML</span></span>
+            <span class="fc-name">MPP to XML (MS Project)</span></button></li>
+          <li><button type="button" class="fc-opt" data-i="2" aria-pressed="false">
+            <span class="fc-pair"><span class="fc-fmt fc-pdf">PDF</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m-5-5 5 5-5 5"/></svg><span class="fc-fmt fc-xml">XML</span></span>
+            <span class="fc-name">PDF to XML (MS Project)</span></button></li>
+          <li><button type="button" class="fc-opt" data-i="3" aria-pressed="false">
+            <span class="fc-pair"><span class="fc-fmt fc-pmxml">PMXML</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m-5-5 5 5-5 5"/></svg><span class="fc-fmt fc-xer">XER</span></span>
+            <span class="fc-name">PMXML to XER</span></button></li>
+          <li><button type="button" class="fc-opt" data-i="4" aria-pressed="false">
+            <span class="fc-pair"><span class="fc-fmt fc-xer">XER</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m-5-5 5 5-5 5"/></svg><span class="fc-fmt fc-pmxml">PMXML</span></span>
+            <span class="fc-name">XER to PMXML</span></button></li>
+          <li><button type="button" class="fc-opt" data-i="5" aria-pressed="false">
+            <span class="fc-pair"><span class="fc-fmt fc-xer">XER</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m-5-5 5 5-5 5"/></svg><span class="fc-fmt fc-xlsx">XLSX</span></span>
+            <span class="fc-name">XER to XLSX</span></button></li>
+          <li><button type="button" class="fc-opt" data-i="6" aria-pressed="false">
+            <span class="fc-pair"><span class="fc-fmt fc-xer">XER</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m-5-5 5 5-5 5"/></svg><span class="fc-fmt fc-xml">XML</span></span>
+            <span class="fc-name">XER to XML (MS Project)</span></button></li>
+          <li><button type="button" class="fc-opt" data-i="7" aria-pressed="false">
+            <span class="fc-pair"><span class="fc-fmt fc-xer">XER</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m-5-5 5 5-5 5"/></svg><span class="fc-fmt fc-csv">CSV</span></span>
+            <span class="fc-name">XER to CSV</span></button></li>
+        </ul>
+      </section>
+
+      <section class="ww-card fc-work" aria-live="polite" data-work>
+        <div class="fc-empty" data-empty>
+          <span class="fc-empty-ic"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M7 9h6M7 13h10M7 17h4"/></svg></span>
+          <h2>Choose a conversion</h2><p>Pick one from the list, then drop your file in.</p>
+        </div>
+
+        <div class="fc-job" data-job hidden>
+          <div class="fc-head">
+            <span class="fc-pair big" data-pair></span>
+            <div><h2 data-title></h2><p class="fc-sub" data-note></p></div>
+          </div>
+
+          <button type="button" class="fc-drop" data-drop>
+            <span class="fc-drop-ic"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 16V4m-5 5 5-5 5 5"/><path d="M4 16v3a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-3"/></svg></span>
+            <b>Drag &amp; drop a file here</b>
+            <span>or click to browse — .<span data-ext></span> files only</span>
+          </button>
+          <input type="file" data-input hidden>
+
+          <div class="fc-file" data-file hidden>
+            <span class="fc-file-ic"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 3H6a1 1 0 0 0-1 1v16a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1V8z"/><path d="M14 3v5h5"/></svg></span>
+            <div><b data-fname></b><span data-fsize></span></div>
+            <button type="button" class="fc-x" data-remove title="Remove file" aria-label="Remove file"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
+          </div>
+          <p class="fc-msg err" data-err hidden><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 2 20h20z"/><path d="M12 10v4M12 17v.1"/></svg><span></span></p>
+
+          <button type="button" class="pj-btn primary fc-go" data-convert hidden><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8h13l-3-3M20 16H7l3 3"/></svg>Convert</button>
+          <p class="fc-busy" data-busy hidden><span class="fc-spin" aria-hidden="true"></span><span data-busy-t></span></p>
+
+          <div data-done hidden>
+            <p class="fc-msg ok"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12 5 5 9-10"/></svg><span data-done-t></span></p>
+            <div class="fc-acts">
+              <button type="button" class="pj-btn primary" data-download><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v12m-5-5 5 5 5-5"/><path d="M4 20h16"/></svg>Download converted file</button>
+              <button type="button" class="pj-btn" data-again>Convert another file</button>
+            </div>
+            <p class="fc-note" data-nodl hidden>This copy of the site does not convert files, so there is nothing to download.</p>
+          </div>
+        </div>
+      </section>
+    </div>
+  </div>
+</main>
+
+<footer class="sa-foot">
+  <div class="sa-wrap">
+    <div class="cols">
+      <div class="brand"><img src="../../../assets/hero/logo-stratapps-light.png" alt="StratApps">
+        <p>Empowering Strategic Planning through innovative applications. Transform your business strategy with our comprehensive suite of tools.</p></div>
+      <div><h5>Quick links</h5><ul><li><a href="../../home/index.html">Home</a></li><li><a href="../../projects/index.html">Projects</a></li><li><a href="../../pricing/index.html">Pricing</a></li><li><a href="../../about/index.html">About us</a></li><li><a href="../../contact/index.html">Contact</a></li><li><a href="../../feedback/index.html">Feedback</a></li></ul></div>
+      <div><h5>Contact</h5><ul><li><a href="mailto:andy@strategicplanning.nz">andy@strategicplanning.nz</a></li><li><a href="tel:0212179794">0212179794</a></li></ul></div>
+      <div><h5>Follow</h5><ul><li><a href="https://www.youtube.com/channel/UCpKV4vNUNE1ONb0zR9hn7qg">YouTube</a></li><li><a href="https://www.instagram.com/yarnswithandy/">Instagram</a></li><li><a href="https://www.linkedin.com/">LinkedIn</a></li><li><a href="https://www.tiktok.com/@yarnswithandypodcast">TikTok</a></li><li><a href="https://linktr.ee/">Linktree</a></li></ul></div>
+    </div>
+    <div class="bottom"><span>© 2025 StratApps. All rights reserved.</span><a class="sp" href="https://StrategicPlanning.co.nz" aria-label="Strategic Planning Co. website"><img src="../../../assets/hero/logo-spc-white.png" alt="Strategic Planning Co." width="569" height="80"><span>Creators of StratApps</span></a><nav><a href="../../privacy/index.html">Privacy Policy</a><a href="../../terms/index.html">Terms of Service</a></nav></div>
+  </div>
+</footer>
+<script>
+(function () {
+  const C = [{"title": "MPP to XER", "source": "mpp", "target": "xer", "note": ""}, {"title": "MPP to XML (MS Project)", "source": "mpp", "target": "xml", "note": "MS Project"}, {"title": "PDF to XML (MS Project)", "source": "pdf", "target": "xml", "note": "MS Project"}, {"title": "PMXML to XER", "source": "pmxml", "target": "xer", "note": ""}, {"title": "XER to PMXML", "source": "xer", "target": "pmxml", "note": ""}, {"title": "XER to XLSX", "source": "xer", "target": "xlsx", "note": ""}, {"title": "XER to XML (MS Project)", "source": "xer", "target": "xml", "note": "MS Project"}, {"title": "XER to CSV", "source": "xer", "target": "csv", "note": ""}];
+  const $ = s => document.querySelector(s), work = $("[data-work]"), input = $("[data-input]");
+  const show = (el, on) => { el.hidden = !on; };
+  const icon = '<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m-5-5 5 5-5 5"/></svg>';
+  const chip = x => `<span class="fc-fmt fc-${x}">${x.toUpperCase()}</span>`;
+  let cur = null, file = null, timer = 0;
+
+  function reset() {
+    clearTimeout(timer); file = null; input.value = "";
+    show($("[data-drop]"), true); show($("[data-file]"), false); show($("[data-err]"), false);
+    show($("[data-convert]"), false); show($("[data-busy]"), false); show($("[data-done]"), false); show($("[data-nodl]"), false);
+  }
+  function pick(i) {
+    cur = C[i];
+    document.querySelectorAll(".fc-opt").forEach(b => b.setAttribute("aria-pressed", String(+b.dataset.i === i)));
+    $("[data-pair]").innerHTML = chip(cur.source) + icon + chip(cur.target);
+    $("[data-title]").textContent = cur.title;
+    $("[data-note]").textContent = cur.note ? cur.target.toUpperCase() + " for " + cur.note : "";
+    $("[data-ext]").textContent = cur.source; input.accept = "." + cur.source;
+    show($("[data-empty]"), false); show($("[data-job]"), true); reset();
+    if (matchMedia("(max-width: 860px)").matches) scrollTo({ top: work.getBoundingClientRect().top + scrollY - 76, behavior: "smooth" });
+  }
+  const size = n => n < 1024 ? n + " B" : n < 1048576 ? (n / 1024).toFixed(1) + " KB" : (n / 1048576).toFixed(1) + " MB";
+  function choose(f) {
+    if (!f || !cur) return;
+    const dot = f.name.lastIndexOf("."), ext = dot <= 0 ? "" : f.name.slice(dot + 1).toLowerCase();
+    if (ext !== cur.source) {
+      const err = $("[data-err]"); err.querySelector("span").textContent = `This conversion needs a .${cur.source} file — got ${ext ? "." + ext : "a file with no extension"}.`;
+      show(err, true); return;
+    }
+    file = f; show($("[data-err]"), false);
+    $("[data-fname]").textContent = f.name; $("[data-fsize]").textContent = size(f.size);
+    show($("[data-drop]"), false); show($("[data-file]"), true); show($("[data-convert]"), true);
+  }
+  document.querySelectorAll(".fc-opt").forEach(b => b.addEventListener("click", () => pick(+b.dataset.i)));
+  const drop = $("[data-drop]");
+  drop.addEventListener("click", () => input.click());
+  input.addEventListener("change", () => choose(input.files[0]));
+  ["dragenter", "dragover"].forEach(t => drop.addEventListener(t, ev => { ev.preventDefault(); drop.classList.add("is-over"); }));
+  ["dragleave", "drop"].forEach(t => drop.addEventListener(t, ev => { ev.preventDefault(); drop.classList.remove("is-over"); }));
+  drop.addEventListener("drop", ev => choose(ev.dataTransfer.files[0]));
+  $("[data-remove]").addEventListener("click", reset);
+  $("[data-convert]").addEventListener("click", () => {
+    show($("[data-convert]"), false); show($("[data-file]"), false);
+    $("[data-busy-t]").textContent = "Converting to ." + cur.target.toUpperCase() + "…"; show($("[data-busy]"), true);
+    timer = setTimeout(() => {
+      const out = file.name.replace(/\.[^.]+$/, "") + "." + cur.target;
+      $("[data-done-t]").textContent = `Done — "${out}" is ready.`;
+      show($("[data-busy]"), false); show($("[data-file]"), true); $("[data-remove]").hidden = true; show($("[data-done]"), true);
+    }, 1400);
+  });
+  $("[data-download]").addEventListener("click", () => show($("[data-nodl]"), true));
+  $("[data-again]").addEventListener("click", () => { $("[data-remove]").hidden = false; reset(); });
+})();
+</script>
+<div style="position:fixed;bottom:8px;right:8px;z-index:99999;background:#222;color:#fff;font:12px sans-serif;padding:6px 10px;border-radius:6px;opacity:.85">Static demo copy &middot; names renamed &middot; <a style="color:#9cf" href="../../../all-pages.html">all pages</a></div>
+</body></html>

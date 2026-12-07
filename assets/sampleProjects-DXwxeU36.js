@@ -1,0 +1,1 @@
+const e=(e,a)=>!!e.sample_key&&e.owner_id===a,a=e=>!!(null==e?void 0:e.sample_key),o="This is a sample project, so files can't be added to it. Create a project of your own to upload.";export{o as S,a,e as i};

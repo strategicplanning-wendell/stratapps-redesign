@@ -1,0 +1,1 @@
+import{ae as e}from"./index-Ck-7wZYk.js";const o=[e.XER,e.MPP],s=e=>{var s;const i=null==(s=e.split(".").pop())?void 0:s.toLowerCase();return!!i&&o.includes(i)},i=e=>o.includes(String(e.file_extension).toLowerCase());export{s as i,i as o};

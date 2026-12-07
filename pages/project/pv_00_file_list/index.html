@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Projects Viewer for Harbour Point: load a group or open a schedule file.">
+<title>Projects Viewer · Harbour Point · StratApps</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Oswald:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../../assets/hero/sa-hero.css?v=1796561022">
+<link rel="stylesheet" href="../../../assets/hero/sa-page.css?v=1796561022">
+<link rel="stylesheet" href="../../../assets/hero/sa-projects.css?v=1796561022">
+<link rel="stylesheet" href="../../../assets/hero/sa-weather.css?v=1796561022">
+<link rel="stylesheet" href="../../../assets/hero/sa-filelist.css?v=1796561022">
+<link rel="stylesheet" href="../../../assets/hero/sa-drawer.css?v=1796561022"><script src="../../../assets/hero/sa-drawer.js?v=1796561022" defer></script>
+</head><body class="pj-body">
+<header class="sa-nav is-solid">
+  <a class="sa-logo" href="../../home/index.html" aria-label="StratApps home"><img src="../../../assets/hero/logo-stratapps-light.png" alt="StratApps"></a>
+  <nav class="sa-links" aria-label="Main"><a href="../../home/index.html">Home</a><a href="../../projects/index.html" aria-current="page">Projects</a><a href="../../pricing/index.html">Pricing</a><a href="../../about/index.html">About</a><a href="../../contact/index.html">Contact</a><a href="../../feedback/index.html">Feedback</a></nav>
+  <a class="pj-user" href="../../profile/index.html" title="Profile"><span class="pj-av" aria-hidden="true">AM</span><span class="pj-un">Alex Morgan</span></a>
+</header>
+
+<main class="sa-page pj ww fl">
+  <div class="sa-wrap">
+    <div class="ww-top">
+      <nav class="ww-crumb" aria-label="Breadcrumb"><a href="../../projects/index.html">Projects</a><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg><a href="../app_00_project_home/index.html">Harbour Point</a><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg><span aria-current="page">Projects Viewer</span></nav>
+      <div class="fl-head">
+        <div>
+          <div class="ww-title"><img src="../../../assets/apps/logo-program-viewer.png" alt="" width="28" height="28"><h1>Projects Viewer</h1></div>
+          <p class="fl-desc">Upload and explore Primavera and MS Project schedule files. Review activities, resources, calendars, costs, and compare updates over time.</p>
+          <span class="fl-badge">DCMA-14 point check incorporated as Schedule Health</span>
+        </div>
+        <div class="fl-hacts">
+          <button type="button" class="pj-btn primary" data-toast="Uploading a file"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 18a5 5 0 0 1-.6-9.96A6 6 0 0 1 18 9a4.5 4.5 0 0 1-.5 9"/><path d="M12 12v8m-3-5 3-3 3 3"/></svg>Upload New File</button>
+          <button type="button" class="pj-btn" data-toast="Creating a group"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>New Group</button>
+        </div>
+      </div>
+    </div>
+
+    <section class="fl-sec" aria-labelledby="fl-groups">
+      <div class="fl-sh"><h2 id="fl-groups">Groups</h2><p>Load a saved group or create a new one. Groups can carry a site plan — draw one in the <a href="../../map-builder/index.html">Site Plan Builder</a>, then add it to a group from the card&#x27;s site plan row.</p></div>
+      <div class="fl-groups"><article class="ww-card fl-group">
+        <div class="fl-cover"><img src="../../../assets/apps/logo-program-viewer.png" alt="" width="44" height="44">
+          <div class="fl-cover-acts"><button type="button" class="fl-chip" data-toast="Replacing the cover">Replace</button><button type="button" class="fl-chip" data-toast="Removing the cover">Remove</button></div></div>
+        <div class="fl-gbody">
+          <div class="fl-ghead"><div><h3 title="HARBOUR">HARBOUR</h3><span class="fl-meta">1 file</span></div>
+            <div class="fl-gacts"><button type="button" class="fl-ib" data-toast="Changing the cover image" aria-label="Change cover image" data-tip="Change cover image"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8h3l2-3h6l2 3h3v11H4z"/><circle cx="12" cy="13" r="3.5"/></svg></button><button type="button" class="fl-ib" data-toast="Editing a group" aria-label="Edit group" data-tip="Edit group"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20h4L19 9l-4-4L4 16z"/><path d="m13 7 4 4"/></svg></button><button type="button" class="fl-ib" data-toast="Deleting a group" aria-label="Delete group" data-tip="Delete group"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M9 7V4h6v3M6 7l1 13h10l1-13"/></svg></button></div></div>
+          <ul class="fl-gfiles"><li><span title="File-001.6).xer"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 3h7l5 5v13H7z"/><path d="M14 3v5h5"/></svg>File-001.6).xer</span><button type="button" class="fl-ib" data-toast="Download" aria-label="Download File-001.6).xer"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 18a5 5 0 0 1-.6-9.96A6 6 0 0 1 18 9a4.5 4.5 0 0 1-.5 9"/><path d="M12 11v9m-3-3 3 3 3-3"/></svg></button></li></ul>
+          <button type="button" class="fl-site" data-toast="Linking a site plan" aria-label="Site plan saved but not linked yet. Load this group and pick the column that names these areas." data-tip="Site plan saved but not linked yet. Load this group and pick the column that names these areas."><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="m3 6 6-2 6 2 6-2v14l-6 2-6-2-6 2z"/><path d="M9 4v14M15 6v14"/></svg><span>Site plan</span><em>Needs a column</em><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></button>
+          <a class="pj-btn primary fl-load" href="../pv_01_project_summary/index.html" data-group="HARBOUR"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>Load Group</a>
+        </div>
+      </article></div>
+    </section>
+
+    <section class="fl-sec" aria-labelledby="fl-files">
+      <div class="fl-sh"><h2 id="fl-files">Files</h2><p>Select a file to open, or upload a new schedule. Supports XER, MPP, and PDF Gantt charts.</p></div>
+      <div class="ww-card fl-files">
+        <div class="fl-tools">
+          <div class="fl-types" role="group" aria-label="File type"><button type="button" data-type="ALL" aria-pressed="true">ALL</button><button type="button" data-type="XER" aria-pressed="false">XER</button></div>
+          <label class="fl-search"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg><input type="search" placeholder="Search files…" data-q aria-label="Search files"></label>
+          <select class="fl-sel" data-sort aria-label="Sort files"><option value="custom">Custom order</option><option value="name">Name</option><option value="date">Upload date</option></select>
+          <button type="button" class="fl-ib fl-dir" data-dir hidden aria-label="Ascending" data-tip="Ascending"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V5m-6 6 6-6 6 6"/></svg></button>
+          <button type="button" class="pj-btn fl-view" data-view><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="7" height="7" rx="1"/><rect x="13" y="4" width="7" height="7" rx="1"/><rect x="4" y="13" width="7" height="7" rx="1"/><rect x="13" y="13" width="7" height="7" rx="1"/></svg><span>Grid View</span></button>
+        </div>
+        <div data-list></div>
+        <div class="fl-pager"><span>Rows per page:</span><select class="fl-sel" data-per aria-label="Rows per page"><option>5</option><option selected>10</option><option>25</option></select>
+          <span data-range></span><button type="button" class="fl-ib" data-page="-1" aria-label="Go to previous page" title="Go to previous page"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="m15 6-6 6 6 6"/></svg></button><button type="button" class="fl-ib" data-page="1" aria-label="Go to next page" title="Go to next page"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></button></div>
+      </div>
+    </section>
+  </div>
+</main>
+<div class="se-tip fl-tip" data-tipbox hidden></div>
+<div class="se-toast fl-toast" data-toastbox hidden></div>
+
+<footer class="sa-foot">
+  <div class="sa-wrap">
+    <div class="cols">
+      <div class="brand"><img src="../../../assets/hero/logo-stratapps-light.png" alt="StratApps">
+        <p>Empowering Strategic Planning through innovative applications. Transform your business strategy with our comprehensive suite of tools.</p></div>
+      <div><h5>Quick links</h5><ul><li><a href="../../home/index.html">Home</a></li><li><a href="../../projects/index.html">Projects</a></li><li><a href="../../pricing/index.html">Pricing</a></li><li><a href="../../about/index.html">About us</a></li><li><a href="../../contact/index.html">Contact</a></li><li><a href="../../feedback/index.html">Feedback</a></li></ul></div>
+      <div><h5>Contact</h5><ul><li><a href="mailto:andy@strategicplanning.nz">andy@strategicplanning.nz</a></li><li><a href="tel:0212179794">0212179794</a></li></ul></div>
+      <div><h5>Follow</h5><ul><li><a href="https://www.youtube.com/channel/UCpKV4vNUNE1ONb0zR9hn7qg">YouTube</a></li><li><a href="https://www.instagram.com/yarnswithandy/">Instagram</a></li><li><a href="https://www.linkedin.com/">LinkedIn</a></li><li><a href="https://www.tiktok.com/@yarnswithandypodcast">TikTok</a></li><li><a href="https://linktr.ee/">Linktree</a></li></ul></div>
+    </div>
+    <div class="bottom"><span>© 2025 StratApps. All rights reserved.</span><a class="sp" href="https://StrategicPlanning.co.nz" aria-label="Strategic Planning Co. website"><img src="../../../assets/hero/logo-spc-white.png" alt="Strategic Planning Co." width="569" height="80"><span>Creators of StratApps</span></a><nav><a href="../../privacy/index.html">Privacy Policy</a><a href="../../terms/index.html">Terms of Service</a></nav></div>
+  </div>
+</footer>
+<script>window.FL = {"files": [{"name": "File-001.6).xer", "type": "XER", "ver": "v1", "up": "13/10/2026", "project": "harbour", "order": 0, "href": "../pv_01_project_summary/index.html"}]};</script>
+<script src="../../../assets/hero/sa-filelist.js?v=1796561022"></script>
+<div style="position:fixed;bottom:8px;right:8px;z-index:99999;background:#222;color:#fff;font:12px sans-serif;padding:6px 10px;border-radius:6px;opacity:.85">Static demo copy &middot; names renamed &middot; <a style="color:#9cf" href="../../../all-pages.html">all pages</a></div>
+</body></html>

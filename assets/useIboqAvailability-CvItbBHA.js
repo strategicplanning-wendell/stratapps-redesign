@@ -1,0 +1,1 @@
+import{fI as r}from"./vendor-DPTdNrl4.js";import{H as e}from"./index-Ck-7wZYk.js";import{i}from"./stratBuild-BWH4aRj9.js";const t=(t,a=!0)=>{const o=r({queryKey:["iboq-availability",t],queryFn:()=>e.checkIboqAvailability(t),enabled:a&&!!t,staleTime:3e4,retry:1}),s=i(o.data,o.isError);return{...o,entry:s}};export{t as u};

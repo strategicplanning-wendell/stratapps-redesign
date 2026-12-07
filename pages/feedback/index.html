@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Send feedback about StratApps or one of its apps.">
+<title>Feedback · StratApps</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Oswald:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../assets/hero/sa-hero.css?v=1796554817">
+<link rel="stylesheet" href="../../assets/hero/sa-page.css?v=1796560171">
+<link rel="stylesheet" href="../../assets/hero/sa-projects.css?v=1796554817">
+<link rel="stylesheet" href="../../assets/hero/sa-weather.css?v=1796554817">
+<link rel="stylesheet" href="../../assets/hero/sa-profile.css?v=1796554817">
+<link rel="stylesheet" href="../../assets/hero/sa-feedback.css?v=1796554817">
+<link rel="stylesheet" href="../../assets/hero/sa-drawer.css?v=1796556682"><script src="../../assets/hero/sa-drawer.js?v=1796556682" defer></script>
+</head><body class="pj-body">
+<header class="sa-nav is-solid">
+  <a class="sa-logo" href="../home/index.html" aria-label="StratApps home"><img src="../../assets/hero/logo-stratapps-light.png" alt="StratApps"></a>
+  <nav class="sa-links" aria-label="Main"><a href="../home/index.html">Home</a><a href="../projects/index.html">Projects</a><a href="../pricing/index.html">Pricing</a><a href="../about/index.html">About</a><a href="../contact/index.html">Contact</a><a href="../feedback/index.html" aria-current="page">Feedback</a></nav>
+  <a class="pj-user" href="../profile/index.html" title="Profile"><span class="pj-av" aria-hidden="true">AM</span><span class="pj-un">Alex Morgan</span></a>
+</header>
+
+<main class="sa-page pj ww pf fb">
+  <div class="sa-wrap pf-wrap fb-wrap">
+    <div class="ww-top">
+      <nav class="ww-crumb" aria-label="Breadcrumb"><a href="../home/index.html">Home</a><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg><span aria-current="page">Feedback</span></nav>
+      <h1>Submit Feedback</h1>
+      <p class="fb-lead">Found a problem or have an idea? Tell us here. Pick what it is about, describe it, and we will look into it.</p>
+    </div>
+
+    <form class="pf-card fb-form" data-fb novalidate>
+      <label class="fb-field"><span>Category <b aria-hidden="true">*</b></span>
+        <span class="fb-select"><select name="category" required><option selected>Overall Website</option><option>Fix for 3D Model Viewer and Metadata Tables</option><option>Fix for Weather Wise</option><option>Fix for DCMA Schedule Scan</option></select><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="m7 10 5 5 5-5"/></svg></span>
+      </label>
+      <label class="fb-field"><span>Description <b aria-hidden="true">*</b></span>
+        <textarea name="description" rows="8" required placeholder="Please describe your feedback in detail..." aria-describedby="fb-count"></textarea>
+        <small id="fb-count" class="fb-count" aria-live="polite"></small>
+      </label>
+      <label class="fb-check"><input type="checkbox" name="notify"><span>Notify me via email when this is resolved</span></label>
+      <div class="fb-acts">
+        <a class="pf-btn ghost" href="../home/index.html" data-cancel>Cancel</a>
+        <button type="submit" class="pf-btn" data-submit disabled><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12 20 4l-6 16-3-7-7-1Z"/><path d="m11 13 9-9"/></svg>Submit Feedback</button>
+      </div>
+    </form>
+
+    <section class="pf-card fb-done" data-done hidden tabindex="-1" aria-live="polite">
+      <span class="fb-done-ic"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12 5 5 9-10"/></svg></span>
+      <div><h2>Feedback submitted successfully! Thank you for your input.</h2><p data-done-sum></p><p class="fb-note">This copy of the site does not send feedback anywhere.</p></div>
+      <button type="button" class="pf-btn ghost" data-again>Send more feedback</button>
+    </section>
+  </div>
+</main>
+
+<footer class="sa-foot">
+  <div class="sa-wrap">
+    <div class="cols">
+      <div class="brand"><img src="../../assets/hero/logo-stratapps-light.png" alt="StratApps">
+        <p>Empowering Strategic Planning through innovative applications. Transform your business strategy with our comprehensive suite of tools.</p></div>
+      <div><h5>Quick links</h5><ul><li><a href="../home/index.html">Home</a></li><li><a href="../projects/index.html">Projects</a></li><li><a href="../pricing/index.html">Pricing</a></li><li><a href="../about/index.html">About us</a></li><li><a href="../contact/index.html">Contact</a></li><li><a href="../feedback/index.html">Feedback</a></li></ul></div>
+      <div><h5>Contact</h5><ul><li><a href="mailto:andy@strategicplanning.nz">andy@strategicplanning.nz</a></li><li><a href="tel:0212179794">0212179794</a></li></ul></div>
+      <div><h5>Follow</h5><ul><li><a href="https://www.youtube.com/channel/UCpKV4vNUNE1ONb0zR9hn7qg">YouTube</a></li><li><a href="https://www.instagram.com/yarnswithandy/">Instagram</a></li><li><a href="https://www.linkedin.com/">LinkedIn</a></li><li><a href="https://www.tiktok.com/@yarnswithandypodcast">TikTok</a></li><li><a href="https://linktr.ee/">Linktree</a></li></ul></div>
+    </div>
+    <div class="bottom"><span>© 2025 StratApps. All rights reserved.</span><a class="sp" href="https://StrategicPlanning.co.nz" aria-label="Strategic Planning Co. website"><img src="../../assets/hero/logo-spc-white.png" alt="Strategic Planning Co." width="569" height="80"><span>Creators of StratApps</span></a><nav><a href="../privacy/index.html">Privacy Policy</a><a href="../terms/index.html">Terms of Service</a></nav></div>
+  </div>
+</footer>
+<script>
+(function () {
+  const form = document.querySelector("[data-fb]"), done = document.querySelector("[data-done]");
+  const ta = form.description, submit = form.querySelector("[data-submit]"), count = document.getElementById("fb-count");
+  const upd = () => { const n = ta.value.trim().length; submit.disabled = !n; count.textContent = n ? n + " characters" : ""; };
+  ta.addEventListener("input", upd); upd();
+  form.querySelector("[data-cancel]").addEventListener("click", ev => { if (history.length > 1) { ev.preventDefault(); history.back(); } });
+  form.addEventListener("submit", ev => {
+    ev.preventDefault(); if (!ta.value.trim()) return;
+    document.querySelector("[data-done-sum]").textContent = "Category: " + form.category.value + (form.notify.checked ? " · we will email you when it is resolved." : ".");
+    form.hidden = true; done.hidden = false; done.focus();
+  });
+  document.querySelector("[data-again]").addEventListener("click", () => { form.reset(); upd(); done.hidden = true; form.hidden = false; ta.focus(); });
+})();
+</script>
+<div style="position:fixed;bottom:8px;right:8px;z-index:99999;background:#222;color:#fff;font:12px sans-serif;padding:6px 10px;border-radius:6px;opacity:.85">Static demo copy &middot; names renamed &middot; <a style="color:#9cf" href="../../all-pages.html">all pages</a></div>
+</body></html>

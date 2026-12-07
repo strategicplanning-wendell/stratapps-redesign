@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Your StratApps profile and account details.">
+<title>Profile · StratApps</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Oswald:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../assets/hero/sa-hero.css?v=1796553541">
+<link rel="stylesheet" href="../../assets/hero/sa-page.css?v=1796560171">
+<link rel="stylesheet" href="../../assets/hero/sa-projects.css?v=1796553541">
+<link rel="stylesheet" href="../../assets/hero/sa-weather.css?v=1796553541">
+<link rel="stylesheet" href="../../assets/hero/sa-profile.css?v=1796553541">
+<link rel="stylesheet" href="../../assets/hero/sa-drawer.css?v=1796556682"><script src="../../assets/hero/sa-drawer.js?v=1796556682" defer></script>
+</head><body class="pj-body">
+<header class="sa-nav is-solid">
+  <a class="sa-logo" href="../home/index.html" aria-label="StratApps home"><img src="../../assets/hero/logo-stratapps-light.png" alt="StratApps"></a>
+  <nav class="sa-links" aria-label="Main"><a href="../home/index.html">Home</a><a href="../projects/index.html">Projects</a><a href="../pricing/index.html">Pricing</a><a href="../about/index.html">About</a><a href="../contact/index.html">Contact</a><a href="../feedback/index.html">Feedback</a></nav>
+  <a class="pj-user" href="./index.html" title="Profile" aria-current="page"><span class="pj-av" aria-hidden="true">AM</span><span class="pj-un">Alex Morgan</span></a>
+</header>
+
+<main class="sa-page pj ww pf">
+  <div class="sa-wrap pf-wrap">
+    <div class="ww-top">
+      <nav class="ww-crumb" aria-label="Breadcrumb"><a href="../home/index.html">Home</a><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg><span aria-current="page">Profile</span></nav>
+      <h1>User Profile</h1>
+    </div>
+
+    <form class="pf-card" data-profile novalidate>
+      <div class="pf-id">
+        <span class="pf-av" aria-hidden="true">AM</span>
+        <div class="pf-who"><p class="pf-name" data-val="name">Alex Morgan</p><p class="pf-handle">@<span data-val="username">Jordan</span></p></div>
+        <div class="pf-acts">
+          <button type="button" class="pf-btn ghost" data-edit><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20h4L19 9l-4-4L4 16v4Zm9-13 4 4"/></svg>Edit</button>
+          <button type="button" class="pf-btn ghost" data-cancel hidden>Cancel</button>
+          <button type="submit" class="pf-btn" data-save hidden><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12 5 5 9-10"/></svg>Save</button>
+        </div>
+      </div>
+      <dl class="pf-rows"><div class="pf-row" data-key="name"><dt><label for="pf-name">Full Name</label></dt>
+          <dd><span class="pf-val" data-val="name">Alex Morgan</span><input class="pf-input" id="pf-name" name="name" type="text" value="Alex Morgan" maxlength="100" hidden></dd></div><div class="pf-row" data-key="username"><dt><label for="pf-username">Username<span class="pf-req" aria-hidden="true"> *</span></label></dt>
+          <dd><span class="pf-val" data-val="username">Jordan</span><input class="pf-input" id="pf-username" name="username" type="text" value="Jordan" maxlength="50" required hidden></dd></div><div class="pf-row is-ro" data-key="email"><dt>Email</dt><dd><span class="pf-val">user1@example.com</span></dd></div><div class="pf-row is-ro" data-key="role"><dt>Role</dt><dd><span class="pf-val"><span class="pf-chip"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 5 6v5c0 4.5 3 8.3 7 10 4-1.7 7-5.5 7-10V6z"/></svg>admin</span></span></dd></div><div class="pf-row is-ro" data-key="status"><dt>Status</dt><dd><span class="pf-val"><span class="pf-status"><i aria-hidden="true"></i>active</span></span></dd></div><div class="pf-row is-ro" data-key="created"><dt>Account Created</dt><dd><span class="pf-val">26-Nov-25</span></dd></div><div class="pf-row is-ro" data-key="updated"><dt>Last Updated</dt><dd><span class="pf-val">25-Aug-26</span></dd></div></dl>
+      <p class="pf-msg" data-msg role="status"></p>
+    </form>
+
+    <section class="pf-card pf-hints" aria-labelledby="pf-hints-h">
+      <span class="pf-hint-ic"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-4 10.5c.6.6 1 1.4 1 2.5h6c0-1.1.4-1.9 1-2.5A6 6 0 0 0 12 3Z"/></svg></span>
+      <div><h2 id="pf-hints-h">Feature hints</h2><p>Each app shows a short hint the first time you open it.</p></div>
+      <button type="button" class="pf-btn ghost" data-hints>Show hints again</button>
+    </section>
+  </div>
+</main>
+
+<footer class="sa-foot">
+  <div class="sa-wrap">
+    <div class="cols">
+      <div class="brand"><img src="../../assets/hero/logo-stratapps-light.png" alt="StratApps">
+        <p>Empowering Strategic Planning through innovative applications. Transform your business strategy with our comprehensive suite of tools.</p></div>
+      <div><h5>Quick links</h5><ul><li><a href="../home/index.html">Home</a></li><li><a href="../projects/index.html">Projects</a></li><li><a href="../pricing/index.html">Pricing</a></li><li><a href="../about/index.html">About us</a></li><li><a href="../contact/index.html">Contact</a></li><li><a href="../feedback/index.html">Feedback</a></li></ul></div>
+      <div><h5>Contact</h5><ul><li><a href="mailto:andy@strategicplanning.nz">andy@strategicplanning.nz</a></li><li><a href="tel:0212179794">0212179794</a></li></ul></div>
+      <div><h5>Follow</h5><ul><li><a href="https://www.youtube.com/channel/UCpKV4vNUNE1ONb0zR9hn7qg">YouTube</a></li><li><a href="https://www.instagram.com/yarnswithandy/">Instagram</a></li><li><a href="https://www.linkedin.com/">LinkedIn</a></li><li><a href="https://www.tiktok.com/@yarnswithandypodcast">TikTok</a></li><li><a href="https://linktr.ee/">Linktree</a></li></ul></div>
+    </div>
+    <div class="bottom"><span>© 2025 StratApps. All rights reserved.</span><a class="sp" href="https://StrategicPlanning.co.nz" aria-label="Strategic Planning Co. website"><img src="../../assets/hero/logo-spc-white.png" alt="Strategic Planning Co." width="569" height="80"><span>Creators of StratApps</span></a><nav><a href="../privacy/index.html">Privacy Policy</a><a href="../terms/index.html">Terms of Service</a></nav></div>
+  </div>
+</footer>
+<script>
+(function () {
+  const form = document.querySelector("[data-profile]"), msg = document.querySelector("[data-msg]");
+  const inputs = [...form.querySelectorAll(".pf-input")], btn = k => form.querySelector(`[data-${k}]`);
+  let saved = Object.fromEntries(inputs.map(i => [i.name, i.value]));
+  function mode(edit) {
+    form.classList.toggle("is-edit", edit);
+    inputs.forEach(i => { i.hidden = !edit; form.querySelector(`.pf-row [data-val="${i.name}"]`).hidden = edit; });
+    btn("edit").hidden = edit; btn("cancel").hidden = !edit; btn("save").hidden = !edit;
+    if (edit) { msg.textContent = ""; inputs[0].focus(); }
+  }
+  btn("edit").addEventListener("click", () => mode(true));
+  btn("cancel").addEventListener("click", () => { inputs.forEach(i => i.value = saved[i.name]); mode(false); });
+  form.addEventListener("submit", ev => {
+    ev.preventDefault();
+    const u = form.username;
+    if (!/^[A-Za-z0-9_-]+$/.test(u.value.trim())) { msg.textContent = "Usernames can contain letters, numbers, underscores, and hyphens."; msg.classList.add("err"); u.focus(); return; }
+    inputs.forEach(i => { i.value = i.value.trim(); saved[i.name] = i.value; document.querySelectorAll(`[data-val="${i.name}"]`).forEach(n => n.textContent = i.value); });
+    document.querySelector(".pj-un").textContent = saved.name;
+    msg.classList.remove("err"); msg.textContent = "Profile updated in this copy only.";
+    mode(false);
+  });
+  form.addEventListener("keydown", ev => { if (ev.key === "Escape" && form.classList.contains("is-edit")) btn("cancel").click(); });
+  const hb = document.querySelector("[data-hints]");
+  hb.addEventListener("click", () => { hb.disabled = true; hb.textContent = "Hints will show again"; });
+})();
+</script>
+<div style="position:fixed;bottom:8px;right:8px;z-index:99999;background:#222;color:#fff;font:12px sans-serif;padding:6px 10px;border-radius:6px;opacity:.85">Static demo copy &middot; names renamed &middot; <a style="color:#9cf" href="../../all-pages.html">all pages</a></div>
+</body></html>

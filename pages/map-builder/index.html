@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Trace areas over a site plan image and link them to your schedule.">
+<title>Site Plan Builder · StratApps</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Oswald:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../assets/hero/sa-hero.css?v=1796553072">
+<link rel="stylesheet" href="../../assets/hero/sa-page.css?v=1796560171">
+<link rel="stylesheet" href="../../assets/hero/sa-projects.css?v=1796553072">
+<link rel="stylesheet" href="../../assets/hero/sa-weather.css?v=1796553072">
+<link rel="stylesheet" href="../../assets/hero/sa-map-builder.css?v=1796553072">
+<link rel="stylesheet" href="../../assets/hero/sa-drawer.css?v=1796556682"><script src="../../assets/hero/sa-drawer.js?v=1796556682" defer></script>
+</head><body class="pj-body">
+<header class="sa-nav is-solid">
+  <a class="sa-logo" href="../home/index.html" aria-label="StratApps home"><img src="../../assets/hero/logo-stratapps-light.png" alt="StratApps"></a>
+  <nav class="sa-links" aria-label="Main"><a href="../home/index.html">Home</a><a href="../projects/index.html">Projects</a><a href="../pricing/index.html">Pricing</a><a href="../about/index.html">About</a><a href="../contact/index.html">Contact</a><a href="../feedback/index.html">Feedback</a></nav>
+  <a class="pj-user" href="../profile/index.html" title="Profile"><span class="pj-av" aria-hidden="true">AM</span><span class="pj-un">Alex Morgan</span></a>
+</header>
+
+<main class="sa-page pj ww mb">
+  <div class="sa-wrap">
+    <div class="mb-top">
+      <a class="mb-back" href="../project/pv_00_file_list/index.html"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5m6-6-6 6 6 6"/></svg>Back</a>
+      <h1>Site Plan Builder</h1>
+      <p>Upload your site plan image, then trace areas over it: click to place points and click the first point again to close. Name each area to match a value in your schedule — that link is what colours the plan in Project Viewer. The image is saved inside the plan, so the viewer shows your areas over the same drawing.</p>
+    </div>
+
+    <div class="mb-work">
+      <div class="mb-stage" data-tool="polygon">
+        <svg class="mb-svg" viewBox="0 0 1000 700" preserveAspectRatio="xMidYMid meet" aria-label="Plan canvas">
+          <defs><pattern id="mb-grid" width="50" height="50" patternUnits="userSpaceOnUse"><path d="M50 0H0V50" fill="none" stroke="rgba(235,235,239,.06)" stroke-width="1"/></pattern></defs>
+          <g class="mb-view"><rect x="-5000" y="-5000" width="11000" height="11000" fill="url(#mb-grid)"/><g class="mb-imgs"></g><g class="mb-shapes"></g><g class="mb-draft"></g></g>
+        </svg>
+        <div class="mb-rail" role="toolbar" aria-label="Drawing tools">
+          <button type="button" class="mb-tool" data-tool="polygon" aria-pressed="true" title="Polygon" aria-label="Polygon"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 18 8 6l9 3 2 9z"/><circle cx="5" cy="18" r="1.6"/><circle cx="8" cy="6" r="1.6"/><circle cx="17" cy="9" r="1.6"/><circle cx="19" cy="18" r="1.6"/></svg></button><button type="button" class="mb-tool" data-tool="freehand" aria-pressed="false" title="Freehand" aria-label="Freehand"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 15c2-5 4-8 6-6s-1 6 2 7 4-6 6-8 2 3 2 3"/></svg></button><button type="button" class="mb-tool" data-tool="rect" aria-pressed="false" title="Rectangle" aria-label="Rectangle"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="6" width="16" height="12" rx="1"/></svg></button><button type="button" class="mb-tool" data-tool="circle" aria-pressed="false" title="Circle" aria-label="Circle"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8"/></svg></button><button type="button" class="mb-tool" data-tool="select" aria-pressed="false" title="Select" aria-label="Select"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="m5 4 14 6-6 2-2 6Z"/></svg></button><button type="button" class="mb-tool" data-tool="pan" aria-pressed="false" title="Pan" aria-label="Pan"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 13V6a1.5 1.5 0 0 1 3 0v5m0-6.5a1.5 1.5 0 0 1 3 0V11m0-4.5a1.5 1.5 0 0 1 3 0V12m0-3a1.5 1.5 0 0 1 3 0v5a7 7 0 0 1-7 7h-1a6 6 0 0 1-5-2.7L4.5 14a1.6 1.6 0 0 1 2.6-1.8L8 13"/></svg></button>
+          <span class="mb-sep" aria-hidden="true"></span>
+          <button type="button" class="mb-tool" data-act="image" title="Add a plan image to trace" aria-label="Add a plan image to trace"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="9" cy="10" r="1.8"/><path d="m4 18 5-5 4 4 3-3 4 4"/></svg></button>
+          <button type="button" class="mb-tool" data-act="fit" title="Fit everything on this floor into view" aria-label="Fit everything on this floor into view"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9V4h5M15 4h5v5M20 15v5h-5M9 20H4v-5"/></svg></button>
+          <button type="button" class="mb-tool" data-act="undo" title="Undo last change" aria-label="Undo last change" disabled><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 14 4 9l5-5"/><path d="M4 9h10a6 6 0 0 1 0 12h-3"/></svg></button>
+        </div>
+        <div class="mb-empty" data-empty>
+          <svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="9" cy="10" r="1.8"/><path d="m4 18 5-5 4 4 3-3 4 4"/></svg>
+          <button type="button" class="mb-btn" data-act="image"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 16V4m-5 5 5-5 5 5M5 20h14"/></svg>Upload plan image to trace</button>
+        </div>
+        <output class="mb-zoom" data-zoom>100%</output>
+        <input type="file" accept="image/*" hidden data-img-input>
+      </div>
+
+      <aside class="mb-side" aria-label="Plan">
+        <section class="mb-sec">
+          <label class="ww-field mb-name"><span>Plan name</span><input type="text" value="Site plan" data-plan-name></label>
+          <div class="mb-floors" data-floors>
+            <button type="button" class="mb-floor" aria-pressed="true">Floor 1</button>
+            <button type="button" class="ww-ib" data-act="floor" title="Add a floor — each has its own images and areas" aria-label="Add a floor — each has its own images and areas"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></button>
+          </div>
+          <button type="button" class="mb-btn ghost wide" data-act="image"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 16V4m-5 5 5-5 5 5M5 20h14"/></svg>Upload plan image to trace</button>
+        </section>
+
+        <section class="mb-sec">
+          <h2 data-tool-name>Polygon</h2>
+          <p class="mb-hint" data-tool-hint>Click to place points; click the first point again to close.</p>
+          <div class="mb-row" data-poly-acts>
+            <button type="button" class="mb-btn ghost" data-act="undo-point" disabled><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 14 4 9l5-5"/><path d="M4 9h10a6 6 0 0 1 0 12h-3"/></svg>Undo</button>
+            <button type="button" class="mb-btn ghost" data-act="close" disabled><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12 5 5 9-10"/></svg>Close area</button>
+          </div>
+        </section>
+
+        <section class="mb-sec grow">
+          <h2 data-areas-title>Areas (0)</h2>
+          <p class="mb-hint">Names must match a value in your schedule, or the area stays grey.</p>
+          <p class="mb-none" data-none>Nothing drawn yet.</p>
+          <ol class="mb-areas" data-areas></ol>
+        </section>
+
+        <section class="mb-sec end">
+          <div class="mb-row">
+            <button type="button" class="mb-btn" data-act="download"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v12m-5-5 5 5 5-5M5 20h14"/></svg>Download .geojson.json</button>
+            <button type="button" class="mb-btn ghost" data-act="open"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 3h7l5 5v13H7z"/><path d="M14 3v5h5"/></svg>Edit existing</button>
+          </div>
+          <p class="mb-hint">Upload the downloaded file to a group in Project Viewer, then pick the activity column that names these areas.</p>
+          <input type="file" accept=".json,.geojson,application/json" hidden data-json-input>
+        </section>
+      </aside>
+    </div>
+  </div>
+</main>
+
+<footer class="sa-foot">
+  <div class="sa-wrap">
+    <div class="cols">
+      <div class="brand"><img src="../../assets/hero/logo-stratapps-light.png" alt="StratApps">
+        <p>Empowering Strategic Planning through innovative applications. Transform your business strategy with our comprehensive suite of tools.</p></div>
+      <div><h5>Quick links</h5><ul><li><a href="../home/index.html">Home</a></li><li><a href="../projects/index.html">Projects</a></li><li><a href="../pricing/index.html">Pricing</a></li><li><a href="../about/index.html">About us</a></li><li><a href="../contact/index.html">Contact</a></li><li><a href="../feedback/index.html">Feedback</a></li></ul></div>
+      <div><h5>Contact</h5><ul><li><a href="mailto:andy@strategicplanning.nz">andy@strategicplanning.nz</a></li><li><a href="tel:0212179794">0212179794</a></li></ul></div>
+      <div><h5>Follow</h5><ul><li><a href="https://www.youtube.com/channel/UCpKV4vNUNE1ONb0zR9hn7qg">YouTube</a></li><li><a href="https://www.instagram.com/yarnswithandy/">Instagram</a></li><li><a href="https://www.linkedin.com/">LinkedIn</a></li><li><a href="https://www.tiktok.com/@yarnswithandypodcast">TikTok</a></li><li><a href="https://linktr.ee/">Linktree</a></li></ul></div>
+    </div>
+    <div class="bottom"><span>© 2025 StratApps. All rights reserved.</span><a class="sp" href="https://StrategicPlanning.co.nz" aria-label="Strategic Planning Co. website"><img src="../../assets/hero/logo-spc-white.png" alt="Strategic Planning Co." width="569" height="80"><span>Creators of StratApps</span></a><nav><a href="../privacy/index.html">Privacy Policy</a><a href="../terms/index.html">Terms of Service</a></nav></div>
+  </div>
+</footer>
+<script src="../../assets/hero/sa-map-builder.js?v=1796553072"></script>
+<div style="position:fixed;bottom:8px;right:8px;z-index:99999;background:#222;color:#fff;font:12px sans-serif;padding:6px 10px;border-radius:6px;opacity:.85">Static demo copy &middot; names renamed &middot; <a style="color:#9cf" href="../../all-pages.html">all pages</a></div>
+</body></html>
