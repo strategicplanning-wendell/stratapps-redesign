@@ -27,3 +27,9 @@
   .sa-nav .pj-user .pj-un { display: none; }
   .sa-nav .sa-apps .sa-app-ic { width: 30px; height: 30px; }
 }
+
+/* apps that aren't open: the bare symbol, no red tile */
+.sa-nav .sa-apps .sa-glyph { display: block; width: 24px; height: 24px; background: rgba(var(--ink), .72);
+  -webkit-mask: no-repeat center / contain; mask: no-repeat center / contain; transition: background .15s; }
+.sa-nav .sa-apps a.sa-app-ic:hover .sa-glyph, .sa-nav .sa-apps a.sa-app-ic:focus-visible .sa-glyph { background: rgba(var(--ink), 1); }
+.sa-nav .sa-apps .off .sa-glyph { background: rgba(var(--ink), .22); }
