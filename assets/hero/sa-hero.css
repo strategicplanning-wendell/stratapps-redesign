@@ -70,10 +70,15 @@
   font: 500 12px/1.6 ui-monospace, "Cascadia Mono", Consolas, monospace; letter-spacing: .08em; color: rgba(191,230,251,.85);
   opacity: 0; transition: opacity .4s; font-variant-numeric: tabular-nums; }
 #sa-hero .sa-hud b { color: #fff; font-weight: 600; }
-#sa-hero .sa-cue { position: absolute; left: 50%; bottom: 30px; transform: translateX(-50%); z-index: 3; display: flex; flex-direction: column; align-items: center; gap: 10px;
-  font: 600 11px/1 var(--sa-display); letter-spacing: .2em; text-transform: uppercase; color: rgba(235,235,239,.7); transition: opacity .4s; }
-#sa-hero .sa-cue span { width: 1px; height: 34px; background: linear-gradient(rgba(235,235,239,.8), rgba(235,235,239,0)); animation: sa-cue 1.8s ease-in-out infinite; transform-origin: top; }
+#sa-hero .sa-cue { position: absolute; left: 50%; bottom: 28px; transform: translateX(-50%); z-index: 3; display: flex; flex-direction: column; align-items: center; gap: 12px; transition: opacity .4s; pointer-events: none; }
+#sa-hero .sa-cue b { display: inline-flex; align-items: center; gap: 10px; padding: 10px 18px; border-radius: 999px; white-space: nowrap;
+  font: 600 13px/1 var(--sa-display); letter-spacing: .18em; text-transform: uppercase; color: #fff;
+  background: rgba(13,13,16,.72); border: 1px solid rgba(255,42,0,.55); box-shadow: 0 0 0 0 rgba(255,42,0,.45), 0 8px 30px rgba(0,0,0,.5);
+  backdrop-filter: blur(6px); animation: sa-cue-glow 2.4s ease-out infinite; }
+#sa-hero .sa-cue b i { width: 7px; height: 7px; border-radius: 50%; background: var(--sa-red); box-shadow: 0 0 10px var(--sa-red); }
+#sa-hero .sa-cue span { width: 2px; height: 40px; border-radius: 2px; background: linear-gradient(var(--sa-red), rgba(255,42,0,0)); animation: sa-cue 1.8s ease-in-out infinite; transform-origin: top; }
 @keyframes sa-cue { 0% { transform: scaleY(0); } 50% { transform: scaleY(1); } 100% { transform: scaleY(1); opacity: 0; } }
+@keyframes sa-cue-glow { 0% { box-shadow: 0 0 0 0 rgba(255,42,0,.45), 0 8px 30px rgba(0,0,0,.5); } 70%, 100% { box-shadow: 0 0 0 12px rgba(255,42,0,0), 0 8px 30px rgba(0,0,0,.5); } }
 #sa-hero .sa-loader { position: absolute; left: 0; bottom: 0; height: 2px; background: var(--sa-red); z-index: 4; transition: width .3s, opacity .6s; }
 
 /* new site nav (replaces the old MUI app bar): transparent over the hero, solid once past it */
@@ -113,7 +118,7 @@
 @media (prefers-reduced-motion: reduce) {
   #sa-hero { height: 100vh; }
   #sa-hero .sa-rail, #sa-hero .sa-hud, #sa-hero .sa-cue { display: none; }
-  #sa-hero .sa-cue span { animation: none; }
+  #sa-hero .sa-cue span, #sa-hero .sa-cue b { animation: none; }
   #sa-hero .sa-beat { transform: translateY(-50%); }
 }
 
