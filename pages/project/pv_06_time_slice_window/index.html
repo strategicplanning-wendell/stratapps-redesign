@@ -1,22 +1,24 @@
 <!doctype html>
 <html lang="en"><head>
-<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta charset="UTF-8">
+<link rel="stylesheet" href="../../../assets/hero/sa-theme.css?v=d9b2bc33"><link rel="stylesheet" href="../../../assets/hero/sa-theme-ui.css?v=c8ba7f01"><script src="../../../assets/hero/sa-theme.js?v=0a5f7ee7"></script>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="description" content="Time Slice Window Analysis for Harbour: how the critical path and forecast completion moved between consecutive updates.">
 <title>Time Slice Window Analysis · Harbour Point · StratApps</title>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Oswald:wght@500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../../../assets/hero/sa-hero.css?v=1796607766">
-<link rel="stylesheet" href="../../../assets/hero/sa-page.css?v=1796607766">
-<link rel="stylesheet" href="../../../assets/hero/sa-projects.css?v=1796607766">
-<link rel="stylesheet" href="../../../assets/hero/sa-weather.css?v=1796607766">
-<link rel="stylesheet" href="../../../assets/hero/sa-schedule.css?v=1796607766">
-<link rel="stylesheet" href="../../../assets/hero/sa-pvpages.css?v=1796607766">
-<link rel="stylesheet" href="../../../assets/hero/sa-drawer.css?v=1796607766"><script src="../../../assets/hero/sa-drawer.js?v=1796607766" defer></script>
-<link rel="stylesheet" href="../../../assets/hero/sa-projnav.css?v=1796620937">
+<link rel="stylesheet" href="../../../assets/hero/sa-hero.css?v=448edc99">
+<link rel="stylesheet" href="../../../assets/hero/sa-page.css?v=bbcaf7ae">
+<link rel="stylesheet" href="../../../assets/hero/sa-projects.css?v=172322ad">
+<link rel="stylesheet" href="../../../assets/hero/sa-weather.css?v=98f0a04f">
+<link rel="stylesheet" href="../../../assets/hero/sa-schedule.css?v=57bc216b">
+<link rel="stylesheet" href="../../../assets/hero/sa-pvpages.css?v=ccd0eb53">
+<link rel="stylesheet" href="../../../assets/hero/sa-drawer.css?v=a8a02533"><script src="../../../assets/hero/sa-drawer.js?v=d16a8541" defer></script>
+<link rel="stylesheet" href="../../../assets/hero/sa-projnav.css?v=6fc94502">
 </head><body class="pj-body">
 <header class="sa-nav is-solid">
   <a class="sa-logo" href="../../home/index.html" aria-label="StratApps home"><img src="../../../assets/hero/logo-stratapps-light.png" alt="StratApps"></a>
-  <nav class="sa-links sa-apps" aria-label="Project apps"><a class="sa-app-ic" href="../app_01_weatherwise/index.html" data-name="WeatherWise Contingency" aria-label="WeatherWise Contingency"><picture><source srcset="../../../assets/apps/logo-weather.webp" type="image/webp"><img src="../../../assets/apps/logo-weather.png" alt="" width="30" height="30"></picture></a><a class="sa-app-ic" href="../pv_00_file_list/index.html" data-name="Projects Viewer" aria-label="Projects Viewer" aria-current="page"><picture><source srcset="../../../assets/apps/logo-program-viewer.webp" type="image/webp"><img src="../../../assets/apps/logo-program-viewer.png" alt="" width="30" height="30"></picture></a><a class="sa-app-ic" href="../app_02_file_converter/index.html" data-name="File Converter" aria-label="File Converter"><picture><source srcset="../../../assets/apps/logo-pdf-to-mpp.webp" type="image/webp"><img src="../../../assets/apps/logo-pdf-to-mpp.png" alt="" width="30" height="30"></picture></a><a class="sa-app-ic" href="../app_05_ifc3d_browser/index.html" data-name="IFC-3D Browser" aria-label="IFC-3D Browser"><picture><source srcset="../../../assets/apps/logo-3d-browser.webp" type="image/webp"><img src="../../../assets/apps/logo-3d-browser.png" alt="" width="30" height="30"></picture></a><span class="sa-app-ic off" role="link" aria-disabled="true" data-name="iBOQ Browser — In beta — ask us for access" aria-label="iBOQ Browser — In beta — ask us for access"><picture><source srcset="../../../assets/apps/logo-iboq.webp" type="image/webp"><img src="../../../assets/apps/logo-iboq.png" alt="" width="30" height="30"></picture></span><a class="sa-app-ic" href="../app_04_model_checker/index.html" data-name="Model Checker" aria-label="Model Checker"><picture><source srcset="../../../assets/apps/logo-model-checker.webp" type="image/webp"><img src="../../../assets/apps/logo-model-checker.png" alt="" width="30" height="30"></picture></a></nav>
+  <nav class="sa-links sa-apps" aria-label="Project apps"><a class="sa-app-ic" href="../app_01_weatherwise/index.html" data-name="WeatherWise Contingency" aria-label="WeatherWise Contingency"><picture><source srcset="../../../assets/apps/logo-weather.webp" type="image/webp"><img src="../../../assets/apps/logo-weather.png" alt="" width="24" height="24"></picture></a><a class="sa-app-ic" href="../pv_00_file_list/index.html" data-name="Projects Viewer" aria-label="Projects Viewer" aria-current="page"><picture><source srcset="../../../assets/apps/logo-program-viewer.webp" type="image/webp"><img src="../../../assets/apps/logo-program-viewer.png" alt="" width="24" height="24"></picture></a><a class="sa-app-ic" href="../app_02_file_converter/index.html" data-name="File Converter" aria-label="File Converter"><picture><source srcset="../../../assets/apps/logo-pdf-to-mpp.webp" type="image/webp"><img src="../../../assets/apps/logo-pdf-to-mpp.png" alt="" width="24" height="24"></picture></a><a class="sa-app-ic" href="../app_05_ifc3d_browser/index.html" data-name="IFC-3D Browser" aria-label="IFC-3D Browser"><picture><source srcset="../../../assets/apps/logo-3d-browser.webp" type="image/webp"><img src="../../../assets/apps/logo-3d-browser.png" alt="" width="24" height="24"></picture></a><span class="sa-app-ic off" role="link" aria-disabled="true" data-name="iBOQ Browser — In beta — ask us for access" aria-label="iBOQ Browser — In beta — ask us for access"><picture><source srcset="../../../assets/apps/logo-iboq.webp" type="image/webp"><img src="../../../assets/apps/logo-iboq.png" alt="" width="24" height="24"></picture></span><a class="sa-app-ic" href="../app_04_model_checker/index.html" data-name="Model Checker" aria-label="Model Checker"><picture><source srcset="../../../assets/apps/logo-model-checker.webp" type="image/webp"><img src="../../../assets/apps/logo-model-checker.png" alt="" width="24" height="24"></picture></a></nav>
   <a class="pj-user" href="../../profile/index.html" title="Profile"><span class="pj-av" aria-hidden="true">AM</span><span class="pj-un">Alex Morgan</span></a>
 </header>
 
@@ -64,6 +66,6 @@
     <div class="bottom"><span>© 2025 StratApps. All rights reserved.</span><a class="sp" href="https://StrategicPlanning.co.nz" aria-label="Strategic Planning Co. website"><img src="../../../assets/hero/logo-spc-white.png" alt="Strategic Planning Co." width="569" height="80"><span>Creators of StratApps</span></a><nav><a href="../../privacy/index.html">Privacy Policy</a><a href="../../terms/index.html">Terms of Service</a></nav></div>
   </div>
 </footer>
-<script src="../../../assets/hero/sa-pv.js?v=1796607766"></script>
+<script src="../../../assets/hero/sa-pv.js?v=7e17f65d"></script>
 <div style="position:fixed;bottom:8px;right:8px;z-index:99999;background:#222;color:#fff;font:12px sans-serif;padding:6px 10px;border-radius:6px;opacity:.85">Static demo copy &middot; names renamed &middot; <a style="color:#9cf" href="../../../all-pages.html">all pages</a></div>
 </body></html>

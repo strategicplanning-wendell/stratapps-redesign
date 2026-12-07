@@ -4,10 +4,10 @@
 
 .pf-card { margin-top: 16px; border: 1px solid var(--panel-line); border-radius: 12px; background: var(--panel); }
 .pf-id { display: flex; align-items: center; gap: 14px; padding: 16px 18px; border-bottom: 1px solid var(--panel-line); }
-.pf-av { width: 48px; height: 48px; border-radius: 50%; flex: none; display: grid; place-items: center; font: 600 16px/1 var(--body); color: #fff;
-  background: linear-gradient(140deg, #FF4A1F, #B81F00); }
+.pf-av { width: 48px; height: 48px; border-radius: 50%; flex: none; display: grid; place-items: center; font: 600 16px/1 var(--body); color: var(--k-ffffff);
+  background: linear-gradient(140deg, var(--k-ff4a1f), var(--k-b81f00)); }
 .pf-who { min-width: 0; }
-.pf-name { font-size: 15px; font-weight: 600; color: #fff; }
+.pf-name { font-size: 15px; font-weight: 600; color: var(--k-ffffff); }
 .pf-handle { font-size: 12.5px; color: var(--soft); margin-top: 2px !important; }
 .pf-acts { margin-left: auto; display: flex; gap: 8px; }
 
@@ -15,10 +15,10 @@
   font: 500 12.5px/1 var(--body); color: #fff; background: var(--red); white-space: nowrap; }
 .pf-btn:hover { background: var(--red-hover); }
 .pf .pf-btn .i { width: 14px; height: 14px; }
-.pf-btn.ghost { background: none; color: var(--text); border: 1px solid rgba(235,235,239,.18); }
-.pf-btn.ghost:hover { border-color: rgba(235,235,239,.4); background: rgba(235,235,239,.04); }
-.pf-btn:disabled { cursor: default; color: var(--soft); border-color: rgba(235,235,239,.1); background: none; }
-.pf-btn:focus-visible { outline: 2px solid #fff; outline-offset: 2px; }
+.pf-btn.ghost { background: none; color: var(--text); border: 1px solid rgba(var(--ink), 0.18); }
+.pf-btn.ghost:hover { border-color: rgba(var(--ink), 0.4); background: rgba(var(--ink), 0.04); }
+.pf-btn:disabled { cursor: default; color: var(--soft); border-color: rgba(var(--ink), 0.1); background: none; }
+.pf-btn:focus-visible { outline: 2px solid var(--k-ffffff); outline-offset: 2px; }
 .pf-btn[hidden] { display: none; }
 
 .pf-rows { margin: 0; }
@@ -29,23 +29,23 @@
 .pf-row dd { margin: 0; font-size: 13.5px; color: var(--text); min-width: 0; overflow-wrap: anywhere; }
 .pf-val[hidden] { display: none; }
 .pf-input { box-sizing: border-box; width: min(100%, 360px); height: 32px; padding: 0 10px; border-radius: 7px; font: 400 13.5px/1 var(--body); color: var(--text);
-  background: rgba(235,235,239,.04); border: 1px solid rgba(235,235,239,.2); }
-.pf-input:focus { outline: none; border-color: rgba(235,235,239,.55); }
+  background: rgba(var(--ink), 0.04); border: 1px solid rgba(var(--ink), 0.2); }
+.pf-input:focus { outline: none; border-color: rgba(var(--ink), 0.55); }
 .pf-input[hidden] { display: none; }
 .pf.ww .pf-row .pf-input { margin: 7px 0; }
 .pf-card.is-edit .pf-row.is-ro { opacity: .55; }
 
 .pf-status { display: inline-flex; align-items: center; gap: 7px; text-transform: capitalize; }
-.pf-status i { width: 7px; height: 7px; border-radius: 50%; background: #34D399; box-shadow: 0 0 0 3px rgba(52,211,153,.15); }
-.pf-chip { display: inline-flex; align-items: center; gap: 5px; font-size: 12px; text-transform: capitalize; padding: 3px 8px 3px 6px; border-radius: 6px; border: 1px solid rgba(235,235,239,.16); }
+.pf-status i { width: 7px; height: 7px; border-radius: 50%; background: var(--k-34d399); box-shadow: 0 0 0 3px rgba(52,211,153,.15); }
+.pf-chip { display: inline-flex; align-items: center; gap: 5px; font-size: 12px; text-transform: capitalize; padding: 3px 8px 3px 6px; border-radius: 6px; border: 1px solid rgba(var(--ink), 0.16); }
 .pf .pf-chip .i { width: 13px; height: 13px; color: var(--soft); }
 
-.pf-msg { font-size: 12.5px; color: #34D399; padding: 0 18px; }
+.pf-msg { font-size: 12.5px; color: var(--k-34d399); padding: 0 18px; }
 .pf-msg:not(:empty) { padding: 10px 18px 12px; border-top: 1px solid var(--panel-line); }
-.pf-msg.err { color: #F87171; }
+.pf-msg.err { color: var(--k-f87171); }
 
 .pf-hints { display: flex; align-items: center; gap: 14px; padding: 14px 18px; }
-.pf-hint-ic { width: 32px; height: 32px; flex: none; border-radius: 8px; display: grid; place-items: center; color: #FBBF24; background: rgba(251,191,36,.1); }
+.pf-hint-ic { width: 32px; height: 32px; flex: none; border-radius: 8px; display: grid; place-items: center; color: var(--k-fbbf24); background: rgba(251,191,36,.1); }
 .pf .pf-hint-ic .i { width: 17px; height: 17px; }
 .pf-hints h2 { font-size: 13.5px; font-weight: 600; }
 .pf-hints p { font-size: 12.5px; color: var(--dim); margin-top: 2px !important; }

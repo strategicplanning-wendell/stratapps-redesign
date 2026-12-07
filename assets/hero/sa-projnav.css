@@ -1,36 +1,29 @@
 /* Project app bar: inside a project the top bar's site links become the project's apps (see 40_inject_project_nav.py). */
-.sa-nav .sa-apps { display: flex; align-items: center; gap: 4px; margin-left: auto; padding: 4px; border: 1px solid rgba(235,235,239,.12);
-  border-radius: 12px; background: rgba(235,235,239,.03); }
-.sa-nav .sa-apps .sa-app-ic { position: relative; display: grid; place-items: center; width: 40px; height: 40px; border-radius: 9px; opacity: 1;
+.sa-nav .sa-apps { display: flex; align-items: center; gap: 2px; margin-left: auto; padding: 3px; border: 1px solid rgba(var(--ink), 0.12);
+  border-radius: 10px; background: rgba(var(--ink), 0.03); }
+.sa-nav .sa-apps .sa-app-ic { position: relative; display: grid; place-items: center; width: 32px; height: 32px; border-radius: 7px; opacity: 1;
   transition: background .15s; }
-.sa-nav .sa-apps .sa-app-ic img { display: block; width: 30px; height: 30px; border-radius: 7px; }
-.sa-nav .sa-apps a.sa-app-ic:hover { background: rgba(235,235,239,.08); }
-.sa-nav .sa-apps a.sa-app-ic:focus-visible { outline: 2px solid #fff; outline-offset: 1px; }
+.sa-nav .sa-apps .sa-app-ic img { display: block; width: 24px; height: 24px; border-radius: 6px; }
+.sa-nav .sa-apps a.sa-app-ic:hover { background: rgba(var(--ink), 0.08); }
+.sa-nav .sa-apps a.sa-app-ic:focus-visible { outline: 2px solid var(--k-ffffff); outline-offset: 1px; }
 .sa-nav .sa-apps .sa-app-ic[aria-current] { background: rgba(255,42,0,.14); box-shadow: inset 0 0 0 1px rgba(255,42,0,.7); }
-.sa-nav .sa-apps .sa-app-ic[aria-current]::before { content: ""; position: absolute; left: 12px; right: 12px; bottom: -5px; height: 2px;
-  border-radius: 2px; background: #FF2A00; }
+.sa-nav .sa-apps .sa-app-ic[aria-current]::before { content: ""; position: absolute; left: 9px; right: 9px; bottom: -4px; height: 2px;
+  border-radius: 2px; background: var(--k-ff2a00); }
 .sa-nav .sa-apps .off { cursor: not-allowed; }
-.sa-nav .sa-apps .off img { filter: grayscale(1); opacity: .35; }
+.sa-nav .sa-apps .off img { filter: grayscale(1); opacity: .22; }
 /* the app's name under its icon on hover / focus */
 .sa-nav .sa-apps .sa-app-ic::after { content: attr(data-name); position: absolute; top: calc(100% + 10px); left: 50%; transform: translate(-50%, -3px);
-  white-space: nowrap; padding: 6px 9px; border-radius: 6px; background: #222127; border: 1px solid rgba(235,235,239,.16); color: #EBEBEF;
+  white-space: nowrap; padding: 6px 9px; border-radius: 6px; background: var(--k-222127); border: 1px solid rgba(var(--ink), 0.16); color: rgba(var(--ink), 1);
   font: 500 12px/1.3 "Inter", sans-serif; letter-spacing: 0; pointer-events: none; opacity: 0; transition: opacity .15s, transform .15s; z-index: 5; }
 .sa-nav .sa-apps .sa-app-ic:hover::after, .sa-nav .sa-apps .sa-app-ic:focus-visible::after { opacity: 1; transform: translate(-50%, 0); }
 .sa-nav .sa-apps .sa-app-ic:last-child::after { left: auto; right: 0; transform: translateY(-3px); }
 .sa-nav .sa-apps .sa-app-ic:last-child:hover::after, .sa-nav .sa-apps .sa-app-ic:last-child:focus-visible::after { transform: none; }
 
-@media (max-width: 900px) {
-  .sa-nav .sa-apps { display: flex; gap: 2px; padding: 3px; margin-left: auto; }
-  .sa-nav .sa-apps .sa-app-ic { width: 32px; height: 32px; border-radius: 7px; }
-  .sa-nav .sa-apps .sa-app-ic img { width: 24px; height: 24px; border-radius: 5px; }
-  .sa-nav .sa-apps .sa-app-ic[aria-current]::before { left: 9px; right: 9px; bottom: -4px; }
-}
 @media (max-width: 560px) {
   /* room for all six apps: the logo moves into the menu panel (it is at the top of sa-drawer's panel) */
   .sa-nav:has(.sa-apps) { gap: 10px; }
   .sa-nav:has(.sa-apps) .sa-logo { display: none; }
   .sa-nav .sa-apps { margin-left: 4px; margin-right: auto; }
   .sa-nav .pj-user .pj-un { display: none; }
-  .sa-nav .sa-apps .sa-app-ic { width: 28px; height: 28px; }
-  .sa-nav .sa-apps .sa-app-ic img { width: 22px; height: 22px; }
+  .sa-nav .sa-apps .sa-app-ic { width: 30px; height: 30px; }
 }

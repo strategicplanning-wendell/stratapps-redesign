@@ -13,21 +13,21 @@
 .lg-sec strong { color: var(--text); font-weight: 600; }
 .lg-sec ul { margin: 0 0 12px; padding: 0 0 0 18px; display: grid; gap: 5px; }
 .lg-sec li { font-size: 13.5px; line-height: 1.65; color: var(--muted); padding-left: 2px; }
-.lg-sec li::marker { color: rgba(235,235,239,.35); }
+.lg-sec li::marker { color: rgba(var(--ink), calc(0.35 * var(--tx))); }
 .lg-sec ul ul { margin: 6px 0 2px; gap: 3px; list-style: circle; }
 .lg-sec a { color: var(--text); text-underline-offset: 3px; }
-.lg-sec a:hover { color: #fff; }
+.lg-sec a:hover { color: var(--k-ffffff); }
 
 /* the plain-English summary */
 .lg-principles { list-style: none; padding: 0 !important; margin-top: 12px !important; border: 1px solid var(--panel-line); border-radius: 10px; background: var(--panel); gap: 0 !important; }
 .lg-principles li { position: relative; padding: 10px 14px 10px 38px; border-top: 1px solid var(--panel-line); font-size: 13px; }
 .lg-principles li:first-child { border-top: 0; }
-.lg-principles li::before { content: ""; position: absolute; left: 14px; top: 13px; width: 14px; height: 14px; background: currentColor; color: #34D399;
+.lg-principles li::before { content: ""; position: absolute; left: 14px; top: 13px; width: 14px; height: 14px; background: currentColor; color: var(--k-34d399);
   -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m5 12 5 5 9-10'/%3E%3C/svg%3E") center / contain no-repeat;
           mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m5 12 5 5 9-10'/%3E%3C/svg%3E") center / contain no-repeat; }
 
 .lg-intro { font-size: 14px; line-height: 1.7; color: var(--text); margin: 0 0 26px; padding-bottom: 24px; border-bottom: 1px solid var(--panel-line); }
-.lg-closing { font-size: 13px; line-height: 1.65; color: var(--dim); padding: 14px 16px; border-radius: 10px; border: 1px solid var(--panel-line); background: rgba(235,235,239,.03); margin: 0; }
+.lg-closing { font-size: 13px; line-height: 1.65; color: var(--dim); padding: 14px 16px; border-radius: 10px; border: 1px solid var(--panel-line); background: rgba(var(--ink), 0.03); margin: 0; }
 
 @media (max-width: 980px) {
   .lg-toc { display: none; }

@@ -1,0 +1,21 @@
+/* The light / dark switch in the top bar (sa-theme.js) and the few things light mode swaps. Colours: sa-theme.css. */
+.sa-nav .sa-mode { flex: none; width: 36px; height: 36px; display: grid; place-items: center; padding: 0; border-radius: 10px; cursor: pointer;
+  background: transparent; border: 1px solid rgba(var(--ink), .14); color: rgba(var(--ink), calc(.85 * var(--tx))); transition: background .15s, color .15s; }
+.sa-nav .sa-mode:hover { background: rgba(var(--ink), .08); color: rgba(var(--ink), 1); }
+.sa-nav .sa-mode:focus-visible { outline: 2px solid rgba(var(--ink), calc(.8 * var(--tx))); outline-offset: 2px; }
+.sa-nav .sa-mode svg { width: 18px; height: 18px; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+/* sits just before the profile / sign-up button; the links' auto margin keeps it on the right */
+.sa-nav .sa-mode + .pj-user, .sa-nav .sa-mode + .sa-cta { margin-left: 0; }
+/* phones: the site links are hidden, so the switch takes the free space's edge and sits closer to the button beside it */
+@media (max-width: 900px) { .sa-nav .sa-mode { margin-left: auto; margin-right: -22px; }
+  .sa-nav:has(.sa-apps) .sa-mode { margin-left: 0; margin-right: 0; } }   /* in a project the app icons take the space */
+@media (max-width: 560px) { .sa-nav .sa-mode { width: 32px; height: 32px; } }
+
+/* the logos' black lettering on light backgrounds: top bar, menu panel and footer (StratApps and Strategic Planning Co.) */
+:root[data-theme="light"] .sa-nav.is-solid .sa-logo img,
+:root[data-theme="light"] .sd-brand img,
+:root[data-theme="light"] .sa-foot img[src*="logo-stratapps-light"] { content: url("logo-stratapps-dark.png"); }
+:root[data-theme="light"] .sa-foot img[src*="logo-spc-white"] { content: url("logo-spc-dark.png"); }
+
+/* a smooth change when switching (not on page load) */
+:root.sa-mode-anim, :root.sa-mode-anim * { transition: background-color .25s, border-color .25s, color .25s !important; }

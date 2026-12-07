@@ -7,21 +7,21 @@
 .pr .i { width: 18px; height: 18px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; flex: none; }
 
 .pr .pr-news { display: inline-flex; align-items: center; gap: 8px; padding: 7px 14px 7px 11px; border-radius: 999px; margin: 0 0 22px;
-  font: 500 14px/1 var(--body); color: #FFB199; background: rgba(255,42,0,.1); border: 1px solid rgba(255,42,0,.3); }
-.pr .pr-news .i { width: 16px; height: 16px; color: #FF6A3D; }
+  font: 500 14px/1 var(--body); color: var(--k-ffb199); background: rgba(255,42,0,.1); border: 1px solid rgba(255,42,0,.3); }
+.pr .pr-news .i { width: 16px; height: 16px; color: var(--k-ff6a3d); }
 .pr .pr-copy h1 { font: 700 clamp(2.8rem, 6.4vw, 5.4rem)/.98 var(--display); letter-spacing: -.02em; text-transform: uppercase; color: var(--text); margin: 0 0 40px; }
 .pr-free { display: inline-block; color: var(--red); position: relative; }
-.pr-free::after { content: ""; position: absolute; left: 0; right: 0; bottom: -.16em; height: 4px; border-radius: 2px; background: linear-gradient(90deg, #FF2A00, #FF8A3D); }
+.pr-free::after { content: ""; position: absolute; left: 0; right: 0; bottom: -.16em; height: 4px; border-radius: 2px; background: linear-gradient(90deg, var(--k-ff2a00), var(--k-ff8a3d)); }
 .pr-lead { font-size: clamp(17px, 1.5vw, 20px); line-height: 1.6; color: var(--muted); margin: 0; max-width: 46ch; }
 
 .pr-card { position: relative; padding: clamp(28px, 3.2vw, 40px); border-radius: 22px; border: 1px solid rgba(255,42,0,.35);
-  background: linear-gradient(170deg, rgba(255,42,0,.09), rgba(255,42,0,0) 40%), #121115; box-shadow: 0 30px 80px rgba(0,0,0,.45), 0 0 0 1px rgba(255,255,255,.02) inset; }
-.pr-card::before { content: ""; position: absolute; left: 28px; right: 28px; top: -1px; height: 2px; border-radius: 2px; background: linear-gradient(90deg, rgba(255,42,0,0), #FF2A00, #FF8A3D, rgba(255,138,61,0)); }
+  background: linear-gradient(170deg, rgba(255,42,0,.09), rgba(255,42,0,0) 40%), var(--k-121115); box-shadow: 0 30px 80px rgba(0, 0, 0, calc(0.45 * var(--shade))), 0 0 0 1px rgba(255,255,255,.02) inset; }
+.pr-card::before { content: ""; position: absolute; left: 28px; right: 28px; top: -1px; height: 2px; border-radius: 2px; background: linear-gradient(90deg, rgba(255,42,0,0), var(--k-ff2a00), var(--k-ff8a3d), rgba(255,138,61,0)); }
 .pr .pr-card h2 { font: 700 clamp(22px, 2vw, 26px)/1.1 var(--display); text-transform: uppercase; letter-spacing: .01em; color: var(--text); margin: 0 0 22px; }
 .pr-list { list-style: none; margin: 0; padding: 0; display: grid; gap: 4px; }
 .pr-list li { display: flex; align-items: center; gap: 14px; padding: 13px 0; font-size: 16px; line-height: 1.4; color: var(--text); border-bottom: 1px solid var(--line); }
 .pr-list li:last-child { border-bottom: 0; }
-.pr-tick { width: 26px; height: 26px; border-radius: 50%; flex: none; display: grid; place-items: center; color: #34D399; background: rgba(52,211,153,.12); }
+.pr-tick { width: 26px; height: 26px; border-radius: 50%; flex: none; display: grid; place-items: center; color: var(--k-34d399); background: rgba(52,211,153,.12); }
 .pr .pr-tick .i { width: 15px; height: 15px; stroke-width: 2.4; }
 .pr-go { display: flex; align-items: center; justify-content: center; gap: 10px; margin-top: 26px; }
 .pr-go .i { transition: transform .2s; }

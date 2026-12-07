@@ -1,6 +1,6 @@
 /* Project Summary: card grid on top of sa-schedule.css (top bar, menus, tooltip, toast) and sa-weather.css (.ww-card).
    Colours: forecast #3B82F6, completed #34D399, planned #3B82F6, actual #F59E0B, forecast (S-curve) #10B981, data date #F59E0B. */
-.ps { --pl: #3B82F6; --ac: #F59E0B; --fo: #10B981; }
+.ps { --pl: var(--k-3b82f6); --ac: var(--k-f59e0b); --fo: var(--k-10b981); }
 .ps-grid { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 12px; }
 .ps-card { margin: 0 !important; padding: 0 !important; display: flex; flex-direction: column; min-width: 0; position: relative; }
 .ps-card.s1 { grid-column: span 1; } .ps-card.s2 { grid-column: span 2; } .ps-card.s4 { grid-column: span 4; }
@@ -12,11 +12,11 @@
 .ps-ch h2 { flex: 1; min-width: 0; display: flex; align-items: center; gap: 7px; font-size: 12.5px; font-weight: 600; color: var(--text); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 .ps .ps-ch h2 .i { width: 14px; height: 14px; color: var(--soft); flex: none; }
 .ps-grip { width: 18px; height: 24px; display: grid; place-items: center; color: var(--soft); cursor: grab; border-radius: 5px; flex: none; opacity: .6; }
-.ps-grip:hover { opacity: 1; background: rgba(235,235,239,.06); }
+.ps-grip:hover { opacity: 1; background: rgba(var(--ink), 0.06); }
 .ps .ps-grip .i { width: 14px; height: 14px; fill: currentColor; stroke: none; }
 .ps-x { all: unset; cursor: pointer; width: 24px; height: 24px; display: grid; place-items: center; border-radius: 6px; color: var(--soft); flex: none; }
-.ps-x:hover { color: var(--text); background: rgba(235,235,239,.08); }
-.ps-x:focus-visible, .ps-go:focus-visible { outline: 2px solid #fff; outline-offset: 1px; }
+.ps-x:hover { color: var(--text); background: rgba(var(--ink), 0.08); }
+.ps-x:focus-visible, .ps-go:focus-visible { outline: 2px solid var(--k-ffffff); outline-offset: 1px; }
 .ps .ps-x .i { width: 13px; height: 13px; }
 .ps-body { padding: 12px 14px 14px; flex: 1; min-width: 0; position: relative; }
 
@@ -24,11 +24,11 @@
 .ps-ki { position: absolute; top: 12px; right: 12px; color: var(--soft); }
 .ps .ps-ki .i { width: 15px; height: 15px; }
 .ps-kv { font: 600 26px/1.1 var(--body); color: var(--text); font-variant-numeric: tabular-nums; }
-.ps-kv.bad { color: #F87171; } .ps-kv.warn { color: #FBBF24; } .ps-kv.good { color: #34D399; }
+.ps-kv.bad { color: var(--k-f87171); } .ps-kv.warn { color: var(--k-fbbf24); } .ps-kv.good { color: var(--k-34d399); }
 .ps-kl { font-size: 12px; font-weight: 500; color: var(--dim); margin-top: 6px !important; }
 .ps-ks { font-size: 11.5px; color: var(--soft); margin-top: 2px !important; padding-right: 26px; }
 .ps-go { position: absolute; right: 10px; bottom: 10px; width: 24px; height: 24px; display: grid; place-items: center; border-radius: 6px; color: var(--soft); border: 1px solid var(--panel-line); }
-.ps-go:hover { color: #FF6A3D; border-color: rgba(255,42,0,.5); background: rgba(255,42,0,.08); }
+.ps-go:hover { color: var(--k-ff6a3d); border-color: rgba(255,42,0,.5); background: rgba(255,42,0,.08); }
 .ps .ps-go .i { width: 13px; height: 13px; }
 
 /* legends */
@@ -39,7 +39,7 @@
 .k-lp { height: 0 !important; border-top: 2px solid var(--pl); border-radius: 0 !important; }
 .k-la { height: 0 !important; border-top: 2px solid var(--ac); border-radius: 0 !important; }
 .k-lf { height: 0 !important; border-top: 2px dashed var(--fo); border-radius: 0 !important; }
-.k-ldd { width: 0 !important; height: 12px !important; border-left: 1.5px dashed rgba(235,235,239,.5); margin: 0 6px; border-radius: 0 !important; }
+.k-ldd { width: 0 !important; height: 12px !important; border-left: 1.5px dashed rgba(var(--ink), 0.5); margin: 0 6px; border-radius: 0 !important; }
 .ps-leg .k-dd { width: 0 !important; height: 12px !important; border-left: 1.5px dashed var(--ddc); margin: 0 6px; background: none; }
 .ps-leg .k-td { width: 2px !important; height: 12px !important; margin: 0 5px; }
 
@@ -62,7 +62,7 @@
 .ps-wq { border-bottom: 1px solid var(--panel-line); }
 .ps-wq em { position: absolute; top: 1px; font-style: normal; font-size: 10px; color: var(--soft); padding-left: 4px; }
 .ps-wq i { position: absolute; bottom: 0; height: 5px; border-left: 1px solid var(--panel-line); }
-.ps-wq i.y { height: 30px; border-left-color: rgba(235,235,239,.18); }
+.ps-wq i.y { height: 30px; border-left-color: rgba(var(--ink), 0.18); }
 .ps-wrows { position: relative; }
 .ps-wr { display: grid; grid-template-columns: var(--lab) 1fr 42px 40px; gap: 8px; align-items: center; height: 26px; }
 .ps-wr p { font-size: 12px; color: var(--text); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
@@ -73,15 +73,15 @@
 .ps-wm { position: absolute; top: 6px; width: 10px; height: 10px; margin-left: -5px; background: var(--fc); transform: rotate(45deg); border-radius: 1px; }
 .ps-wd { font-size: 11.5px; color: var(--dim); text-align: right; font-variant-numeric: tabular-nums; }
 .ps-wv { font-size: 11.5px; color: var(--soft); text-align: right; font-variant-numeric: tabular-nums; }
-.ps-wv.late { color: #F87171; } .ps-wv.early { color: #34D399; }
+.ps-wv.late { color: var(--k-f87171); } .ps-wv.early { color: var(--k-34d399); }
 .ps-wlines { position: absolute; top: -4px; bottom: 0; left: calc(var(--lab) + 8px); right: calc(42px + 40px + 16px); pointer-events: none; }
 .ps-wlines span { position: absolute; top: 0; bottom: 0; width: 0; pointer-events: auto; }
 .ps-wlines .ps-dd { border-left: 1.5px dashed var(--ddc); }
-.ps-wlines .ps-today { border-left: 1.5px solid rgba(235,235,239,.75); }
+.ps-wlines .ps-today { border-left: 1.5px solid rgba(var(--ink), 0.75); }
 
 /* Duration Complete */
 .ps-dur { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; height: 100%; }
-.ps-dur > div { border: 1px solid var(--panel-line); border-radius: 9px; padding: 14px; display: flex; flex-direction: column; justify-content: space-between; gap: 16px; background: rgba(235,235,239,.02); }
+.ps-dur > div { border: 1px solid var(--panel-line); border-radius: 9px; padding: 14px; display: flex; flex-direction: column; justify-content: space-between; gap: 16px; background: rgba(var(--ink), 0.02); }
 .ps-dt { display: flex; align-items: center; gap: 8px; font-size: 12px; font-weight: 500; color: var(--dim); }
 .ps-dt i { width: 8px; height: 8px; border-radius: 50%; flex: none; }
 .ps-dv { font: 600 40px/1 var(--body); color: var(--text); font-variant-numeric: tabular-nums; }
@@ -92,18 +92,18 @@
 .ps .ps-sc { width: 100%; min-width: 640px; height: auto; display: block; fill: initial; stroke: none; }
 .ps-sc text { font: 400 10px/1 var(--body); fill: var(--soft); }
 .ps-sc .ax { font-size: 10.5px; font-weight: 500; fill: var(--dim); }
-.ps-sc .g { stroke: rgba(235,235,239,.07); stroke-width: 1; }
+.ps-sc .g { stroke: rgba(var(--ink), calc(0.07 * var(--tx))); stroke-width: 1; }
 .ps-sc .bp { fill: var(--pl); } .ps-sc .ba { fill: var(--ac); } .ps-sc .bf { fill: var(--fo); }
 .ps-sc .lp, .ps-sc .la, .ps-sc .lf { fill: none; stroke-width: 2; stroke-linejoin: round; stroke-linecap: round; }
 .ps-sc .lp { stroke: var(--pl); } .ps-sc .la { stroke: var(--ac); } .ps-sc .lf { stroke: var(--fo); stroke-dasharray: 6 4; }
-.ps-sc .dd { stroke: rgba(235,235,239,.5); stroke-width: 1.2; stroke-dasharray: 4 3; }
+.ps-sc .dd { stroke: rgba(var(--ink), calc(0.5 * var(--tx))); stroke-width: 1.2; stroke-dasharray: 4 3; }
 .ps-sc .ddl { font-size: 9.5px; fill: var(--dim); }
-.ps-sc .gap { fill: none; stroke: #F87171; stroke-width: 1.5; }
-.ps-sc .gapt { font-size: 10.5px; font-weight: 600; fill: #F87171; }
-.ps-sc .dp { fill: var(--pl); stroke: var(--panel, #1A181D); stroke-width: 2; } .ps-sc .da { fill: var(--ac); stroke: var(--panel, #1A181D); stroke-width: 2; }
+.ps-sc .gap { fill: none; stroke: var(--k-f87171); stroke-width: 1.5; }
+.ps-sc .gapt { font-size: 10.5px; font-weight: 600; fill: var(--k-f87171); }
+.ps-sc .dp { fill: var(--pl); stroke: var(--panel, var(--k-1a181d)); stroke-width: 2; } .ps-sc .da { fill: var(--ac); stroke: var(--panel, var(--k-1a181d)); stroke-width: 2; }
 .ps-sc .dv { font-size: 10.5px; font-weight: 600; fill: var(--text); }
 .ps-sc .hit rect { fill: transparent; }
-.ps-sc .hit rect:hover { fill: rgba(235,235,239,.05); }
+.ps-sc .hit rect:hover { fill: rgba(var(--ink), calc(0.05 * var(--tx))); }
 
 @media (max-width: 1280px) {
   .ps-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
