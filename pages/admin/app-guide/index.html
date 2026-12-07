@@ -1,562 +1,125 @@
 <!doctype html>
-<html lang="en" data-theme="day" style="color-scheme: light; --beta-dock-w: 0px;"><head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="theme-color" content="#000000">
-    <meta name="description" content="StratApps is a platform for Strategic Planning and decision-making.">
-    <meta http-equiv="Cross-Origin-Embedder-Policy" content="unsafe-none">
-    <link rel="icon" href="../../../index.html">
-    <link rel="manifest" href="../../../index.html">
+<html lang="en"><head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Complete guide to managing StratApps as an administrator">
+<title>Admin App Guide · Admin · StratApps</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Oswald:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../../assets/hero/sa-hero.css?v=1796608767">
+<link rel="stylesheet" href="../../../assets/hero/sa-page.css?v=1796608767">
+<link rel="stylesheet" href="../../../assets/hero/sa-projects.css?v=1796608767">
+<link rel="stylesheet" href="../../../assets/hero/sa-weather.css?v=1796608767">
+<link rel="stylesheet" href="../../../assets/hero/sa-project-home.css?v=1796608767">
+<link rel="stylesheet" href="../../../assets/hero/sa-admin.css?v=1796608767">
+<link rel="stylesheet" href="../../../assets/hero/sa-admin-pages.css?v=1796608767">
+<link rel="stylesheet" href="../../../assets/hero/sa-app-guide.css?v=1796608767">
+<link rel="stylesheet" href="../../../assets/hero/sa-drawer.css?v=1796608767"><script src="../../../assets/hero/sa-drawer.js?v=1796608767" defer></script>
+</head><body class="pj-body">
+<header class="sa-nav is-solid">
+  <a class="sa-logo" href="../../home/index.html" aria-label="StratApps home"><img src="../../../assets/hero/logo-stratapps-light.png" alt="StratApps"></a>
+  <nav class="sa-links" aria-label="Main"><a href="../../home/index.html">Home</a><a href="../../projects/index.html">Projects</a><a href="../../pricing/index.html">Pricing</a><a href="../../about/index.html">About</a><a href="../../contact/index.html">Contact</a><a href="../../feedback/index.html">Feedback</a></nav>
+  <a class="pj-user" href="../../profile/index.html" title="Profile"><span class="pj-av" aria-hidden="true">AM</span><span class="pj-un">Alex Morgan</span></a>
+</header>
 
-    <meta property="og:title" content="StratApps - Construction Planning Made Easy">
-    <meta property="og:description" content="One platform, integrate your project data, automate analysis and provide critical insight - Smarter, faster, better!">
-    <meta property="og:image" content="https://joinstratapps.qgenx.co.nz/og-image.png">
-    <meta property="og:url" content="https://joinstratapps.qgenx.co.nz">
-    <meta property="og:type" content="website">
-    <meta property="og:site_name" content="StratApps">
+<main class="sa-page pj ww ad ap ag aag">
+  <div class="sa-wrap">
+    <div class="ww-top">
+      <nav class="ww-crumb" aria-label="Breadcrumb"><a href="../../home/index.html">Home</a><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg><span>Admin</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg><span aria-current="page">Admin App Guide</span></nav>
+      <div class="ad-title">
+        <div><h1>Admin App Guide</h1><p>Complete guide to managing StratApps as an administrator</p></div>
+        <div class="ad-tools"></div>
+      </div>
+    </div>
+    <div class="ag-layout">
+      <nav class="ag-toc" aria-label="Table of Contents"><p>Table of Contents</p><ol><li><a href="#overview"><span class="ag-tm"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v6M12 7.5v.01"/></svg></span>Overview</a></li><li><a href="#admin-roles"><span class="ag-tm"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 4 6v6c0 4.5 3.4 8 8 9 4.6-1 8-4.5 8-9V6z"/></svg></span>Admin Roles and Permissions</a></li><li><a href="#user-approval"><span class="ag-tm"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3.5"/><path d="M3 20a6 6 0 0 1 11-3.3M15 17l2 2 4-4"/></svg></span>User Approval</a></li><li><a href="#all-users"><span class="ag-tm"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3.5"/><path d="M3 20a6 6 0 0 1 12 0"/><path d="M16 4.5a3.5 3.5 0 0 1 0 7M18 14.5A6 6 0 0 1 21 20"/></svg></span>All Users Management</a></li><li><a href="#feedback-management"><span class="ag-tm"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v11H9l-5 4z"/><path d="M12 8v3M12 13v.01"/></svg></span>Feedback Management</a></li><li><a href="#google-analytics"><span class="ag-tm"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg></span>Google Analytics Dashboard</a></li><li><a href="#best-practices"><span class="ag-tm"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="m12 4 2.4 5 5.4.6-4 3.7 1.1 5.3L12 16l-4.9 2.6 1.1-5.3-4-3.7 5.4-.6Z"/></svg></span>Best Practices</a></li><li><a href="#quick-links"><span class="ag-tm"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1-1"/></svg></span>Quick Links</a></li></ol></nav>
+      <div class="ag-body">
+      <section class="ag-sec" id="overview" aria-labelledby="overview-h">
+        <h2 id="overview-h"><span class="ag-mark"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v6M12 7.5v.01"/></svg></span>Overview</h2>
+        <p class="ag-p">As an administrator, you have access to powerful tools for managing users, reviewing feedback, and monitoring platform analytics. This guide will walk you through each admin feature and how to use them effectively.</p>
+<aside class="ag-note"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v6M12 7.5v.01"/></svg><p><strong>Note:</strong> Some features require Super Admin privileges. If you don&#x27;t see certain options, contact a Super Admin for assistance.</p></aside>
+      </section>
+      <section class="ag-sec" id="admin-roles" aria-labelledby="admin-roles-h">
+        <h2 id="admin-roles-h"><span class="ag-mark"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 4 6v6c0 4.5 3.4 8 8 9 4.6-1 8-4.5 8-9V6z"/></svg></span>Admin Roles and Permissions</h2>
+        <p class="ag-p">StratApps uses a role-based access control system with the following admin roles:</p>
+<dl class="ag-rows"><div><dt>Admin</dt><dd>Can view and manage users, feedback, and analytics. Can edit user details but cannot approve new users or assign admin roles.</dd></div><div><dt>Super Admin</dt><dd>Full administrative access. Can approve users, assign any role (including admin/superadmin), disable users, and perform all admin functions.</dd></div></dl>
+      </section>
+      <section class="ag-sec" id="user-approval" aria-labelledby="user-approval-h">
+        <h2 id="user-approval-h"><span class="ag-mark"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3.5"/><path d="M3 20a6 6 0 0 1 11-3.3M15 17l2 2 4-4"/></svg></span>User Approval</h2>
+        <p class="ag-p">The User Approval page allows you to review and approve pending user registration requests. Access it from the navigation drawer under &quot;Admin&quot; → &quot;User Approval&quot; or navigate to <a class="ag-path" href="../approval/index.html">/admin/approval</a>.</p>
+<h3>Features</h3>
+<dl class="ag-rows"><div><dt>View Pending Users</dt><dd>See all users waiting for approval with their email, name, current status, and role.</dd></div><div><dt>Search Functionality</dt><dd>Use the search bar to find users by email or full name. The search updates results in real-time.</dd></div><div><dt>Approve Users (Super Admin Only)</dt><dd>Click the &#x27;Approve&#x27; button to set user status to &#x27;active&#x27;, assign a role (guest, viewer, editor, admin, or superadmin), and send an approval email.</dd></div><div><dt>Pagination</dt><dd>Navigate through multiple pages of pending users using Previous/Next buttons.</dd></div></dl>
+<aside class="ag-note warn"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 2 20h20z"/><path d="M12 10v4M12 17v.01"/></svg><p><strong>Super Admin Only:</strong> Only Super Admins can approve users. Regular Admins can view pending users but cannot approve them.</p></aside>
+<h3>User Roles Explained</h3>
+<div class="ag-table"><table><thead><tr><th scope=col>Role</th><th scope=col>Description</th></tr></thead><tbody><tr><td>Guest</td><td>Limited access, typically for trial or evaluation purposes.</td></tr><tr><td>Viewer</td><td>Can view projects and files but cannot make changes.</td></tr><tr><td>Editor</td><td>Can create projects, upload files, and make edits. This is the default role for most users.</td></tr><tr><td>Admin</td><td>Can manage users and access admin features. Can be assigned by Super Admin only.</td></tr><tr><td>Super Admin</td><td>Full system access including user approval and role assignment. Can only be assigned by existing Super Admins.</td></tr></tbody></table></div>
+      </section>
+      <section class="ag-sec" id="all-users" aria-labelledby="all-users-h">
+        <h2 id="all-users-h"><span class="ag-mark"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3.5"/><path d="M3 20a6 6 0 0 1 12 0"/><path d="M16 4.5a3.5 3.5 0 0 1 0 7M18 14.5A6 6 0 0 1 21 20"/></svg></span>All Users Management</h2>
+        <p class="ag-p">The All Users page provides comprehensive user management capabilities. Access it from the navigation drawer under &quot;Admin&quot; → &quot;All Users&quot; or navigate to <a class="ag-path" href="../users/index.html">/admin/users</a>.</p>
+<h3>Features</h3>
+<dl class="ag-rows"><div><dt>View All Users</dt><dd>See a complete list of all registered users with their email, full name, status, and role.</dd></div><div><dt>Search and Filter</dt><dd>Search by email or name. Filter by status (Active, Pending, Disabled) using the dropdown filter.</dd></div><div><dt>Edit User Details</dt><dd>Click &#x27;Edit&#x27; to modify a user&#x27;s full name, status, or role. You cannot edit your own account unless you&#x27;re a Super Admin.</dd></div><div><dt>Disable Users (Super Admin Only)</dt><dd>Super Admins can disable users, preventing them from accessing the platform. Disabled users can be re-enabled later.</dd></div><div><dt>Pagination</dt><dd>Navigate through pages of users. Each page displays 10 users by default.</dd></div></dl>
+<aside class="ag-note"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-4 10.5c.6.6 1 1.4 1 2.5h6c0-1.1.4-1.9 1-2.5A6 6 0 0 0 12 3Z"/></svg><p><strong>Tip:</strong> Use the status filter to quickly find users who need attention (e.g., pending approvals) or to view disabled accounts.</p></aside>
+      </section>
+      <section class="ag-sec" id="feedback-management" aria-labelledby="feedback-management-h">
+        <h2 id="feedback-management-h"><span class="ag-mark"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v11H9l-5 4z"/><path d="M12 8v3M12 13v.01"/></svg></span>Feedback Management</h2>
+        <p class="ag-p">The Feedback page allows you to review and manage user feedback submissions. Access it from the navigation drawer under &quot;Admin&quot; → &quot;Feedback&quot; or navigate to <a class="ag-path" href="../feedback/index.html">/admin/feedback</a>.</p>
+<h3>Features</h3>
+<dl class="ag-rows"><div><dt>View All Feedback</dt><dd>See all user feedback submissions with status, category, description, email, and submission timestamp.</dd></div><div><dt>Filter by Status</dt><dd>Filter feedback by status: Received, In Progress, Resolved, or Closed.</dd></div><div><dt>Filter by Category</dt><dd>Filter by feedback category: Overall Website, Fix for 3D Model Viewer and Metadata Tables, Fix for Weather Wise, or Fix for DCMA Schedule Scan.</dd></div><div><dt>View Modes</dt><dd>Switch between Grid view (card-based) and Table view (detailed list) using the toggle button.</dd></div><div><dt>BCF Data and Snapshots</dt><dd>View 3D model snapshots and Building Collaboration Format (BCF) data when available. Click on any feedback item to see full details including snapshots.</dd></div><div><dt>Update Status</dt><dd>Quickly update feedback status using action buttons or the detail dialog. Statuses include: Received, In Progress, Resolved, and Closed.</dd></div></dl>
+<h3>Feedback Status Workflow</h3>
+<div class="ag-table"><table><thead><tr><th scope=col>Status</th><th scope=col>Description</th></tr></thead><tbody><tr><td><span class="ap-chip info">Received</span></td><td>Initial status when feedback is submitted</td></tr><tr><td><span class="ap-chip warn">In Progress</span></td><td>Feedback is being actively worked on</td></tr><tr><td><span class="ap-chip ok">Resolved</span></td><td>Issue has been fixed or addressed</td></tr><tr><td><span class="ap-chip ">Closed</span></td><td>Feedback is closed (no further action needed)</td></tr></tbody></table></div>
+      </section>
+      <section class="ag-sec" id="google-analytics" aria-labelledby="google-analytics-h">
+        <h2 id="google-analytics-h"><span class="ag-mark"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg></span>Google Analytics Dashboard</h2>
+        <p class="ag-p">Access platform analytics and usage statistics through the embedded Google Analytics dashboard. Navigate to <a class="ag-path" href="../google-analytics/index.html">/admin/google-analytics</a> from the navigation drawer under &quot;Admin&quot; → &quot;Google Analytics&quot;.</p>
+<p class="ag-p">The dashboard provides insights into:</p>
+<ul class="ag-bullets"><li>User activity and engagement metrics</li><li>Page views and navigation patterns</li><li>Feature usage statistics</li><li>User demographics and behavior</li></ul>
+      </section>
+      <section class="ag-sec" id="best-practices" aria-labelledby="best-practices-h">
+        <h2 id="best-practices-h"><span class="ag-mark"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="m12 4 2.4 5 5.4.6-4 3.7 1.1 5.3L12 16l-4.9 2.6 1.1-5.3-4-3.7 5.4-.6Z"/></svg></span>Best Practices</h2>
+        <h3>User Management</h3>
+<dl class="ag-rows"><div><dt>Review pending users regularly</dt><dd>Check the User Approval page frequently to ensure new users aren&#x27;t waiting too long for access.</dd></div><div><dt>Assign appropriate roles</dt><dd>Grant users the minimum permissions they need. Start with &#x27;Editor&#x27; for most users and only promote to Admin when necessary.</dd></div><div><dt>Use search and filters</dt><dd>Leverage search and status filters to quickly find specific users or groups of users.</dd></div></dl>
+<h3>Feedback Management</h3>
+<dl class="ag-rows"><div><dt>Respond promptly</dt><dd>Update feedback status to &#x27;In Progress&#x27; when you start working on it, and mark as &#x27;Resolved&#x27; when complete.</dd></div><div><dt>Review BCF data</dt><dd>Check 3D model snapshots and BCF data to better understand user-reported issues in context.</dd></div><div><dt>Use categories effectively</dt><dd>Filter by category to prioritize feedback by feature area or urgency.</dd></div></dl>
+<h3>Security</h3>
+<dl class="ag-rows"><div><dt>Protect admin accounts</dt><dd>Never share admin credentials. Use strong passwords and enable two-factor authentication when available.</dd></div><div><dt>Audit user changes</dt><dd>Regularly review user role changes and account modifications to ensure they&#x27;re authorized.</dd></div><div><dt>Disable inactive accounts</dt><dd>Disable accounts for users who are no longer active or authorized to access the platform.</dd></div></dl>
+      </section>
+      <section class="ag-sec" id="quick-links" aria-labelledby="quick-links-h">
+        <h2 id="quick-links-h"><span class="ag-mark"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1-1"/></svg></span>Quick Links</h2>
+        <ul class="ag-links"><li><a href="../approval/index.html"><span class="ag-ql"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3.5"/><path d="M3 20a6 6 0 0 1 11-3.3M15 17l2 2 4-4"/></svg></span><span>User Approval</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m-5-5 5 5-5 5"/></svg></a></li><li><a href="../users/index.html"><span class="ag-ql"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3.5"/><path d="M3 20a6 6 0 0 1 12 0"/><path d="M16 4.5a3.5 3.5 0 0 1 0 7M18 14.5A6 6 0 0 1 21 20"/></svg></span><span>All Users</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m-5-5 5 5-5 5"/></svg></a></li><li><a href="../feedback/index.html"><span class="ag-ql"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v11H9l-5 4z"/><path d="M12 8v3M12 13v.01"/></svg></span><span>Feedback Management</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m-5-5 5 5-5 5"/></svg></a></li><li><a href="../google-analytics/index.html"><span class="ag-ql"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg></span><span>Google Analytics</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m-5-5 5 5-5 5"/></svg></a></li></ul>
+<aside class="ag-note"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M9.5 9.5a2.5 2.5 0 1 1 3.5 2.3c-.7.3-1 .9-1 1.7M12 17v.01"/></svg><p><strong>Need Help?</strong> If you have questions about admin features or encounter any issues, contact a Super Admin or refer to the main App Guide for general platform usage.</p></aside>
+      </section>
+      </div>
+    </div>
+<script>
+(function () {
+  const links = [...document.querySelectorAll(".ag-toc a")];
+  const secs = links.map(a => document.querySelector(a.getAttribute("href")));
+  const sc = document.scrollingElement;
+  function spy() {
+    const y = innerHeight * 0.45; let cur = 0;
+    secs.forEach((s, i) => { if (s.getBoundingClientRect().top <= y) cur = i; });
+    if (sc.scrollTop + innerHeight >= sc.scrollHeight - 4) cur = secs.length - 1;
+    links.forEach((a, i) => a.toggleAttribute("aria-current", i === cur));
+  }
+  addEventListener("scroll", spy, { passive: true }); addEventListener("resize", spy); spy();
+})();
+</script>
+  </div>
+</main>
+<div class="ap-tip" data-tipbox hidden></div>
+<div class="ap-toast" data-toastbox role="status" hidden></div>
 
-    <title>StratApps</title>
-
-    <!-- Google tag (gtag.js) -->
-    
-    
-    
-    
-    
-    
-  <style>:root { --app-navbar-h: 80px; --beta-dock-w: 0px; }
-html, body { margin: 0px; padding: 0px; width: 100vw; height: 100vh; box-sizing: border-box; overflow-x: hidden; }
-html, body { scrollbar-width: thin; scrollbar-color: rgba(26, 26, 31, 0.18) transparent; }
-html::-webkit-scrollbar, body::-webkit-scrollbar { width: 6px; height: 6px; }
-html::-webkit-scrollbar-track, body::-webkit-scrollbar-track { background: transparent; }
-html::-webkit-scrollbar-thumb, body::-webkit-scrollbar-thumb { background-color: rgba(26, 26, 31, 0.18); border-radius: 3px; }
-html::-webkit-scrollbar-thumb:hover, body::-webkit-scrollbar-thumb:hover { background-color: rgba(247, 36, 8, 0.55); }
-html[data-theme="night"], html[data-theme="night"] body { scrollbar-color: rgba(255, 255, 255, 0.28) transparent; }
-html[data-theme="night"]::-webkit-scrollbar-thumb, html[data-theme="night"] body::-webkit-scrollbar-thumb { background-color: rgba(255, 255, 255, 0.28); }
-html[data-theme="night"]::-webkit-scrollbar-thumb:hover, html[data-theme="night"] body::-webkit-scrollbar-thumb:hover { background-color: rgba(247, 36, 8, 0.65); }
-body { background-color: rgb(255, 255, 255); transition: background-color 0.3s; }
-body.iboq-fullscreen-active header, body.iboq-fullscreen-active [class*="MuiAppBar-root"] { display: none !important; }
-html { -webkit-font-smoothing: antialiased; box-sizing: border-box; text-size-adjust: 100%; }
-*, ::before, ::after { box-sizing: inherit; }
-strong, b { font-weight: 700; }
-body { margin: 0px; color: rgb(55, 65, 81); font-size: 18px; font-weight: 400; font-family: Roboto, Arial, sans-serif; line-height: 1.5; background-color: rgb(255, 255, 255); }
-@media print {
-  body { background-color: rgb(255, 255, 255); }
-}
-body::backdrop { background-color: rgb(255, 255, 255); }
-.css-ue6sde { display: flex; -webkit-box-pack: center; justify-content: center; -webkit-box-align: center; align-items: center; min-height: 100vh; }
-.css-1w3qnyi { display: inline-block; color: rgb(247, 36, 8); animation: 1.4s linear 0s infinite normal none running animation-61bdi0; }
-@-webkit-keyframes animation-61bdi0 { 
-  0% { transform: rotate(0deg); }
-  100% { transform: rotate(360deg); }
-}
-@keyframes animation-61bdi0 { 
-  0% { transform: rotate(0deg); }
-  100% { transform: rotate(360deg); }
-}
-.css-13o7eu2 { display: block; }
-.css-14891ef { stroke: currentcolor; stroke-dasharray: 80px, 200px; stroke-dashoffset: 0; animation: 1.4s ease-in-out 0s infinite normal none running animation-1p2h4ri; }
-@-webkit-keyframes animation-1p2h4ri { 
-  0% { stroke-dasharray: 1px, 200px; stroke-dashoffset: 0; }
-  50% { stroke-dasharray: 100px, 200px; stroke-dashoffset: -15px; }
-  100% { stroke-dasharray: 100px, 200px; stroke-dashoffset: -125px; }
-}
-@keyframes animation-1p2h4ri { 
-  0% { stroke-dasharray: 1px, 200px; stroke-dashoffset: 0; }
-  50% { stroke-dasharray: 100px, 200px; stroke-dashoffset: -15px; }
-  100% { stroke-dasharray: 100px, 200px; stroke-dashoffset: -125px; }
-}
-.css-1e4n9fz { display: flex; flex-direction: column; width: 100%; box-sizing: border-box; flex-shrink: 0; position: fixed; top: 0px; left: auto; right: 0px; box-shadow: none; background-color: white; color: inherit; z-index: 1100; border-radius: 0px; }
-@media print {
-  .css-1e4n9fz { position: absolute; }
-}
-.css-o6qp99 { transition: box-shadow 300ms cubic-bezier(0.4, 0, 0.2, 1); display: flex; flex-direction: column; width: 100%; box-sizing: border-box; flex-shrink: 0; position: fixed; top: 0px; left: auto; right: 0px; box-shadow: none; background-color: white; color: inherit; z-index: 1100; border-radius: 0px; }
-@media print {
-  .css-o6qp99 { position: absolute; }
-}
-.css-7h9swz { position: relative; display: flex; padding-left: 16px; padding-right: 16px; -webkit-box-pack: justify; justify-content: space-between; -webkit-box-align: center; align-items: center; min-height: var(--app-navbar-h); }
-@media (min-width: 600px) {
-  .css-7h9swz { padding-left: 24px; padding-right: 24px; }
-}
-@media (min-width: 0px) {
-  @media (orientation: landscape) {
-  .css-7h9swz { min-height: 48px; }
-}
-}
-@media (min-width: 600px) {
-  .css-7h9swz { min-height: 64px; }
-}
-.css-3ye0ev { display: flex; -webkit-box-align: center; align-items: center; min-width: 0px; }
-.css-19pbseu { text-align: center; flex: 0 0 auto; border-radius: 50%; overflow: visible; transition: background-color 150ms cubic-bezier(0.4, 0, 0.2, 1); margin-left: -12px; color: rgb(247, 36, 8); padding: 12px; font-size: 1.75rem; margin-right: 16px; }
-.css-19pbseu:hover { background-color: rgba(0, 0, 0, 0.04); }
-@media (hover: none) {
-  .css-19pbseu:hover { background-color: transparent; }
-}
-.css-19pbseu:hover { background-color: rgba(247, 36, 8, 0.04); }
-@media (hover: none) {
-  .css-19pbseu:hover { background-color: transparent; }
-}
-.css-19pbseu.Mui-disabled { background-color: transparent; color: rgba(0, 0, 0, 0.26); }
-@media (min-width: 0px) {
-  .css-19pbseu { display: none; }
-}
-@media (min-width: 600px) {
-  .css-19pbseu { display: none; }
-}
-@media (min-width: 900px) {
-  .css-19pbseu { display: flex; }
-}
-.css-st8eik { display: inline-flex; -webkit-box-align: center; align-items: center; -webkit-box-pack: center; justify-content: center; position: relative; box-sizing: border-box; -webkit-tap-highlight-color: transparent; background-color: transparent; outline: 0px; border: 0px; margin: 0px 16px 0px -12px; cursor: pointer; user-select: none; vertical-align: middle; appearance: none; text-decoration: none; text-align: center; flex: 0 0 auto; border-radius: 50%; overflow: visible; transition: background-color 150ms cubic-bezier(0.4, 0, 0.2, 1); color: rgb(247, 36, 8); padding: 12px; font-size: 1.75rem; }
-.css-st8eik.Mui-disabled { pointer-events: none; cursor: default; }
-@media print {
-  .css-st8eik { print-color-adjust: exact; }
-}
-.css-st8eik:hover { background-color: rgba(0, 0, 0, 0.04); }
-@media (hover: none) {
-  .css-st8eik:hover { background-color: transparent; }
-}
-.css-st8eik:hover { background-color: rgba(247, 36, 8, 0.04); }
-@media (hover: none) {
-  .css-st8eik:hover { background-color: transparent; }
-}
-.css-st8eik.Mui-disabled { background-color: transparent; color: rgba(0, 0, 0, 0.26); }
-@media (min-width: 0px) {
-  .css-st8eik { display: none; }
-}
-@media (min-width: 600px) {
-  .css-st8eik { display: none; }
-}
-@media (min-width: 900px) {
-  .css-st8eik { display: flex; }
-}
-.css-vubbuv { user-select: none; width: 1em; height: 1em; display: inline-block; fill: currentcolor; flex-shrink: 0; transition: fill 200ms cubic-bezier(0.4, 0, 0.2, 1); font-size: 1.5rem; }
-.css-bn95gt { height: 80px; cursor: pointer; }
-.css-1mflcb0 { -webkit-box-flex: 1; flex-grow: 1; -webkit-box-pack: center; justify-content: center; }
-@media (min-width: 0px) {
-  .css-1mflcb0 { display: none; }
-}
-@media (min-width: 600px) {
-  .css-1mflcb0 { display: none; }
-}
-@media (min-width: 900px) {
-  .css-1mflcb0 { display: flex; }
-}
-.css-gm7gln { display: flex; gap: 8px; -webkit-box-align: center; align-items: center; -webkit-box-flex: 1; flex-grow: 1; -webkit-box-pack: center; justify-content: center; }
-.css-1c6zo7d { font-family: Roboto, Arial, sans-serif; font-size: 0.875rem; line-height: 1.75; min-width: 64px; transition: background-color 250ms cubic-bezier(0.4, 0, 0.2, 1), box-shadow 250ms cubic-bezier(0.4, 0, 0.2, 1), border-color 250ms cubic-bezier(0.4, 0, 0.2, 1), color 250ms cubic-bezier(0.4, 0, 0.2, 1); border-color: currentcolor; border-radius: 8px; padding: 8px 16px; color: rgb(55, 65, 81); font-weight: 400; text-transform: none; }
-.css-1c6zo7d:hover { text-decoration: none; background-color: rgba(55, 65, 81, 0.04); }
-@media (hover: none) {
-  .css-1c6zo7d:hover { background-color: transparent; }
-}
-.css-1c6zo7d.Mui-disabled { color: rgba(0, 0, 0, 0.26); }
-.css-1gn9ada { display: inline-flex; -webkit-box-align: center; align-items: center; -webkit-box-pack: center; justify-content: center; position: relative; box-sizing: border-box; -webkit-tap-highlight-color: transparent; background-color: transparent; outline: 0px; border: 0px currentcolor; margin: 0px; cursor: pointer; user-select: none; vertical-align: middle; appearance: none; text-decoration: none; font-family: Roboto, Arial, sans-serif; font-size: 0.875rem; line-height: 1.75; min-width: 64px; transition: background-color 250ms cubic-bezier(0.4, 0, 0.2, 1), box-shadow 250ms cubic-bezier(0.4, 0, 0.2, 1), border-color 250ms cubic-bezier(0.4, 0, 0.2, 1), color 250ms cubic-bezier(0.4, 0, 0.2, 1); border-radius: 8px; padding: 8px 16px; color: rgb(55, 65, 81); font-weight: 400; text-transform: none; }
-.css-1gn9ada.Mui-disabled { pointer-events: none; cursor: default; }
-@media print {
-  .css-1gn9ada { print-color-adjust: exact; }
-}
-.css-1gn9ada:hover { text-decoration: none; background-color: rgba(55, 65, 81, 0.04); }
-@media (hover: none) {
-  .css-1gn9ada:hover { background-color: transparent; }
-}
-.css-1gn9ada.Mui-disabled { color: rgba(0, 0, 0, 0.26); }
-.css-4can86 { font-family: Roboto, Arial, sans-serif; font-size: 0.875rem; line-height: 1.75; min-width: 64px; transition: background-color 250ms cubic-bezier(0.4, 0, 0.2, 1), box-shadow 250ms cubic-bezier(0.4, 0, 0.2, 1), border-color 250ms cubic-bezier(0.4, 0, 0.2, 1), color 250ms cubic-bezier(0.4, 0, 0.2, 1); border-color: currentcolor; border-radius: 8px; padding: 8px 16px; color: rgb(55, 65, 81); font-weight: 400; text-transform: none; opacity: 0.5; cursor: not-allowed; }
-.css-4can86:hover { text-decoration: none; background-color: rgba(55, 65, 81, 0.04); }
-@media (hover: none) {
-  .css-4can86:hover { background-color: transparent; }
-}
-.css-4can86.Mui-disabled { color: rgba(0, 0, 0, 0.26); }
-.css-ouh65c { display: inline-flex; -webkit-box-align: center; align-items: center; -webkit-box-pack: center; justify-content: center; position: relative; box-sizing: border-box; -webkit-tap-highlight-color: transparent; background-color: transparent; outline: 0px; border: 0px currentcolor; margin: 0px; user-select: none; vertical-align: middle; appearance: none; text-decoration: none; font-family: Roboto, Arial, sans-serif; font-size: 0.875rem; line-height: 1.75; min-width: 64px; transition: background-color 250ms cubic-bezier(0.4, 0, 0.2, 1), box-shadow 250ms cubic-bezier(0.4, 0, 0.2, 1), border-color 250ms cubic-bezier(0.4, 0, 0.2, 1), color 250ms cubic-bezier(0.4, 0, 0.2, 1); border-radius: 8px; padding: 8px 16px; color: rgb(55, 65, 81); font-weight: 400; text-transform: none; opacity: 0.5; cursor: not-allowed; }
-.css-ouh65c.Mui-disabled { pointer-events: none; cursor: default; }
-@media print {
-  .css-ouh65c { print-color-adjust: exact; }
-}
-.css-ouh65c:hover { text-decoration: none; background-color: rgba(55, 65, 81, 0.04); }
-@media (hover: none) {
-  .css-ouh65c:hover { background-color: transparent; }
-}
-.css-ouh65c.Mui-disabled { color: rgba(0, 0, 0, 0.26); }
-.css-h6tf8r { text-transform: none; font-family: Roboto, Arial, sans-serif; font-size: 0.875rem; line-height: 1.75; min-width: 64px; transition: background-color 250ms cubic-bezier(0.4, 0, 0.2, 1), box-shadow 250ms cubic-bezier(0.4, 0, 0.2, 1), border-color 250ms cubic-bezier(0.4, 0, 0.2, 1), color 250ms cubic-bezier(0.4, 0, 0.2, 1); border-color: currentcolor; border-radius: 8px; padding: 8px 16px; background-color: transparent; color: rgb(55, 65, 81); font-weight: 400; opacity: 0.5; cursor: help; }
-.css-h6tf8r:hover { text-decoration: none; background-color: rgba(55, 65, 81, 0.04); }
-@media (hover: none) {
-  .css-h6tf8r:hover { background-color: transparent; }
-}
-.css-h6tf8r.Mui-disabled { color: rgba(0, 0, 0, 0.26); }
-.css-51gxp2 { display: inline-flex; -webkit-box-align: center; align-items: center; -webkit-box-pack: center; justify-content: center; position: relative; box-sizing: border-box; -webkit-tap-highlight-color: transparent; outline: 0px; border: 0px currentcolor; margin: 0px; user-select: none; vertical-align: middle; appearance: none; text-decoration: none; text-transform: none; font-family: Roboto, Arial, sans-serif; font-size: 0.875rem; line-height: 1.75; min-width: 64px; transition: background-color 250ms cubic-bezier(0.4, 0, 0.2, 1), box-shadow 250ms cubic-bezier(0.4, 0, 0.2, 1), border-color 250ms cubic-bezier(0.4, 0, 0.2, 1), color 250ms cubic-bezier(0.4, 0, 0.2, 1); border-radius: 8px; padding: 8px 16px; background-color: transparent; color: rgb(55, 65, 81); font-weight: 400; opacity: 0.5; cursor: help; }
-.css-51gxp2.Mui-disabled { pointer-events: none; cursor: default; }
-@media print {
-  .css-51gxp2 { print-color-adjust: exact; }
-}
-.css-51gxp2:hover { text-decoration: none; background-color: rgba(55, 65, 81, 0.04); }
-@media (hover: none) {
-  .css-51gxp2:hover { background-color: transparent; }
-}
-.css-51gxp2.Mui-disabled { color: rgba(0, 0, 0, 0.26); }
-.css-axw7ok { display: flex; -webkit-box-align: center; align-items: center; gap: 8px; }
-.css-t3j8mq { text-align: center; flex: 0 0 auto; font-size: 1.5rem; padding: 8px; border-radius: 50%; overflow: visible; transition: background-color 150ms cubic-bezier(0.4, 0, 0.2, 1); color: inherit; }
-.css-t3j8mq:hover { background-color: rgba(0, 0, 0, 0.04); }
-@media (hover: none) {
-  .css-t3j8mq:hover { background-color: transparent; }
-}
-.css-t3j8mq.Mui-disabled { background-color: transparent; color: rgba(0, 0, 0, 0.26); }
-.css-t3j8mq:hover { background-color: rgba(0, 0, 0, 0.04); }
-.css-1hliaeh { display: inline-flex; -webkit-box-align: center; align-items: center; -webkit-box-pack: center; justify-content: center; position: relative; box-sizing: border-box; -webkit-tap-highlight-color: transparent; background-color: transparent; outline: 0px; border: 0px; margin: 0px; cursor: pointer; user-select: none; vertical-align: middle; appearance: none; text-decoration: none; text-align: center; flex: 0 0 auto; font-size: 1.5rem; padding: 8px; border-radius: 50%; overflow: visible; transition: background-color 150ms cubic-bezier(0.4, 0, 0.2, 1); color: inherit; }
-.css-1hliaeh.Mui-disabled { pointer-events: none; cursor: default; }
-@media print {
-  .css-1hliaeh { print-color-adjust: exact; }
-}
-.css-1hliaeh:hover { background-color: rgba(0, 0, 0, 0.04); }
-@media (hover: none) {
-  .css-1hliaeh:hover { background-color: transparent; }
-}
-.css-1hliaeh.Mui-disabled { background-color: transparent; color: rgba(0, 0, 0, 0.26); }
-.css-1hliaeh:hover { background-color: rgba(0, 0, 0, 0.04); }
-.css-1e2dcm1 { z-index: 1500; pointer-events: none; }
-.css-okvapm { z-index: 1500; pointer-events: none; }
-@media (min-width: 0px) {
-  .css-5w4cce { display: none; }
-}
-@media (min-width: 600px) {
-  .css-5w4cce { display: none; }
-}
-@media (min-width: 900px) {
-  .css-5w4cce { display: block; }
-}
-.css-7cpi4c { display: flex; -webkit-box-align: center; align-items: center; cursor: pointer; padding: 8px 12px; border-radius: 8px; border: 1px solid transparent; transition: 0.2s ease-in-out; }
-.css-7cpi4c:hover { background-color: rgba(0, 0, 0, 0.04); border: 1px solid rgba(0, 0, 0, 0.1); }
-.css-3k6e80 { user-select: none; width: 1em; height: 1em; display: inline-block; fill: currentcolor; flex-shrink: 0; transition: fill 200ms cubic-bezier(0.4, 0, 0.2, 1); font-size: 40px; color: rgb(247, 36, 8); margin-right: 12px; }
-.css-1xvhlxa { display: flex; flex-direction: column; align-items: flex-start; margin-right: 8px; }
-.css-1wj97zm { margin: 0px; font-size: 18px; font-family: Roboto, Arial, sans-serif; color: rgb(55, 65, 81); font-weight: 500; line-height: 1.2; }
-.css-bcqov4 { margin: 0px; font-family: Roboto, Arial, sans-serif; font-weight: 400; font-size: 0.75rem; color: rgb(107, 114, 128); line-height: 1.2; }
-.css-nj6s4j { user-select: none; width: 1em; height: 1em; display: inline-block; fill: currentcolor; flex-shrink: 0; transition: fill 200ms cubic-bezier(0.4, 0, 0.2, 1); font-size: 20px; color: rgb(107, 114, 128); }
-.css-3bwal { z-index: 1200; }
-.css-3bwal .MuiDrawer-paper { width: 280px; box-sizing: border-box; background-color: rgb(255, 255, 255); border-right: 1px solid rgb(229, 231, 235); border-top-color: rgb(229, 231, 235); border-bottom-color: rgb(229, 231, 235); border-left-color: rgb(229, 231, 235); }
-@media print {
-  .css-1k371a6 { position: absolute !important; }
-}
-.css-wvetx { min-height: 100vh; padding-right: var(--beta-dock-w, 0px); }
-.css-1wr8vpx { display: flex; -webkit-box-pack: center; justify-content: center; -webkit-box-align: center; align-items: center; min-height: 50vh; }
-.css-xuzscv { position: fixed; z-index: 1300; inset: 0px; visibility: hidden; }
-.css-1mbdz04 { z-index: -1; }
-.css-esi9ax { position: fixed; display: flex; -webkit-box-align: center; align-items: center; -webkit-box-pack: center; justify-content: center; inset: 0px; background-color: transparent; -webkit-tap-highlight-color: transparent; z-index: -1; }
-.css-rujkvz { position: absolute; min-height: 16px; max-width: calc(100% - 32px); outline: 0px; max-height: calc(100% - 96px); min-width: 200px; box-shadow: rgba(0, 0, 0, 0.15) 0px 4px 20px; border: 1px solid rgba(0, 0, 0, 0.08); border-radius: 12px; overflow: hidden; background-color: rgb(255, 255, 255); }
-.css-1p939fl { color: rgb(55, 65, 81); transition: box-shadow 300ms cubic-bezier(0.4, 0, 0.2, 1); position: absolute; min-height: 16px; max-width: calc(100% - 32px); outline: 0px; max-height: calc(100% - 96px); min-width: 200px; box-shadow: rgba(0, 0, 0, 0.15) 0px 4px 20px; border: 1px solid rgba(0, 0, 0, 0.08); border-radius: 12px; overflow: hidden; background-color: rgb(255, 255, 255); }
-.css-1jj07fx { outline: 0px; }
-.css-r8u8y9 { list-style: none; margin: 0px; padding: 8px 0px; position: relative; outline: 0px; }
-.css-1p04vk9 { font-family: Roboto, Arial, sans-serif; line-height: 1.5; display: flex; -webkit-box-pack: start; justify-content: flex-start; -webkit-box-align: center; align-items: center; position: relative; text-decoration: none; min-height: 48px; padding: 6px 16px; box-sizing: border-box; white-space: nowrap; font-size: 14px; font-weight: 500; }
-.css-1p04vk9:hover { text-decoration: none; background-color: rgba(0, 0, 0, 0.04); }
-@media (hover: none) {
-  .css-1p04vk9:hover { background-color: transparent; }
-}
-.css-1p04vk9.Mui-selected { background-color: rgba(247, 36, 8, 0.08); }
-.css-1p04vk9.Mui-selected.Mui-focusVisible { background-color: rgba(247, 36, 8, 0.2); }
-.css-1p04vk9.Mui-selected:hover { background-color: rgba(247, 36, 8, 0.12); }
-@media (hover: none) {
-  .css-1p04vk9.Mui-selected:hover { background-color: rgba(247, 36, 8, 0.08); }
-}
-.css-1p04vk9.Mui-focusVisible { background-color: rgba(0, 0, 0, 0.12); }
-.css-1p04vk9.Mui-disabled { opacity: 0.38; }
-.css-1p04vk9 + .MuiDivider-root { margin-top: 8px; margin-bottom: 8px; }
-.css-1p04vk9 + .MuiDivider-inset { margin-left: 52px; }
-.css-1p04vk9 .MuiListItemText-root { margin-top: 0px; margin-bottom: 0px; }
-.css-1p04vk9 .MuiListItemText-inset { padding-left: 36px; }
-.css-1p04vk9 .MuiListItemIcon-root { min-width: 36px; }
-@media (min-width: 600px) {
-  .css-1p04vk9 { min-height: auto; }
-}
-.css-1p04vk9:hover { background-color: rgba(0, 0, 0, 0.04); }
-.css-1p04vk9:first-of-type { border-top-left-radius: 12px; border-top-right-radius: 12px; }
-.css-1p04vk9:last-of-type { border-bottom-left-radius: 12px; border-bottom-right-radius: 12px; }
-.css-1p04vk9 .MuiListItemText-primary { font-size: 14px; font-weight: inherit; line-height: 1.5; }
-.css-1p04vk9 .MuiListItemIcon-root { min-width: 32px; }
-.css-1p04vk9 .MuiListItemIcon-root .MuiSvgIcon-root { font-size: 18px; }
-.css-1p04vk9.MuiMenuItem-destructive { }
-.css-1p04vk9.MuiMenuItem-destructive:hover { background-color: rgba(211, 47, 47, 0.08); }
-.css-akoef2 { -webkit-tap-highlight-color: transparent; background-color: transparent; outline: 0px; border: 0px; margin: 0px; border-radius: 0px; cursor: pointer; user-select: none; vertical-align: middle; appearance: none; color: inherit; font-family: Roboto, Arial, sans-serif; line-height: 1.5; display: flex; -webkit-box-pack: start; justify-content: flex-start; -webkit-box-align: center; align-items: center; position: relative; text-decoration: none; min-height: 48px; padding: 6px 16px; box-sizing: border-box; white-space: nowrap; font-size: 14px; font-weight: 500; }
-.css-akoef2.Mui-disabled { pointer-events: none; cursor: default; }
-@media print {
-  .css-akoef2 { print-color-adjust: exact; }
-}
-.css-akoef2:hover { text-decoration: none; background-color: rgba(0, 0, 0, 0.04); }
-@media (hover: none) {
-  .css-akoef2:hover { background-color: transparent; }
-}
-.css-akoef2.Mui-selected { background-color: rgba(247, 36, 8, 0.08); }
-.css-akoef2.Mui-selected.Mui-focusVisible { background-color: rgba(247, 36, 8, 0.2); }
-.css-akoef2.Mui-selected:hover { background-color: rgba(247, 36, 8, 0.12); }
-@media (hover: none) {
-  .css-akoef2.Mui-selected:hover { background-color: rgba(247, 36, 8, 0.08); }
-}
-.css-akoef2.Mui-focusVisible { background-color: rgba(0, 0, 0, 0.12); }
-.css-akoef2.Mui-disabled { opacity: 0.38; }
-.css-akoef2 + .MuiDivider-root { margin-top: 8px; margin-bottom: 8px; }
-.css-akoef2 + .MuiDivider-inset { margin-left: 52px; }
-.css-akoef2 .MuiListItemText-root { margin-top: 0px; margin-bottom: 0px; }
-.css-akoef2 .MuiListItemText-inset { padding-left: 36px; }
-.css-akoef2 .MuiListItemIcon-root { min-width: 36px; }
-@media (min-width: 600px) {
-  .css-akoef2 { min-height: auto; }
-}
-.css-akoef2:hover { background-color: rgba(0, 0, 0, 0.04); }
-.css-akoef2:first-of-type { border-top-left-radius: 12px; border-top-right-radius: 12px; }
-.css-akoef2:last-of-type { border-bottom-left-radius: 12px; border-bottom-right-radius: 12px; }
-.css-akoef2 .MuiListItemText-primary { font-size: 14px; font-weight: inherit; line-height: 1.5; }
-.css-akoef2 .MuiListItemIcon-root { min-width: 32px; }
-.css-akoef2 .MuiListItemIcon-root .MuiSvgIcon-root { font-size: 18px; }
-.css-akoef2.MuiMenuItem-destructive { }
-.css-akoef2.MuiMenuItem-destructive:hover { background-color: rgba(211, 47, 47, 0.08); }
-.css-7pf6at { display: flex; -webkit-box-align: center; align-items: center; width: 100%; }
-.css-110opmb { user-select: none; width: 1em; height: 1em; display: inline-block; fill: currentcolor; flex-shrink: 0; transition: fill 200ms cubic-bezier(0.4, 0, 0.2, 1); font-size: 20px; margin-right: 12px; color: rgb(107, 114, 128); }
-.css-6th9zw { width: 20px; height: 20px; margin-right: 12px; display: flex; -webkit-box-align: center; align-items: center; -webkit-box-pack: center; justify-content: center; color: rgb(239, 68, 68); }
-.css-1rmrtrx { width: 16px; height: 2px; background-color: currentcolor; position: relative; }
-.css-1rmrtrx::before { content: ""; position: absolute; width: 2px; height: 16px; background-color: currentcolor; left: 50%; top: 50%; transform: translate(-50%, -50%); }
-.css-w0pj6f { overflow: hidden; pointer-events: none; position: absolute; z-index: 0; inset: 0px; border-radius: inherit; }
-.css-l08qzv { font-family: Roboto, Arial, sans-serif; font-size: 0.875rem; line-height: 1.75; min-width: 64px; transition: background-color 250ms cubic-bezier(0.4, 0, 0.2, 1), box-shadow 250ms cubic-bezier(0.4, 0, 0.2, 1), border-color 250ms cubic-bezier(0.4, 0, 0.2, 1), color 250ms cubic-bezier(0.4, 0, 0.2, 1); border-color: currentcolor; border-radius: 8px; padding: 8px 16px; color: rgb(55, 65, 81); font-weight: 400; text-transform: none; opacity: 1; cursor: pointer; }
-.css-l08qzv:hover { text-decoration: none; background-color: rgba(55, 65, 81, 0.04); }
-@media (hover: none) {
-  .css-l08qzv:hover { background-color: transparent; }
-}
-.css-l08qzv.Mui-disabled { color: rgba(0, 0, 0, 0.26); }
-.css-1l8yffa { display: inline-flex; -webkit-box-align: center; align-items: center; -webkit-box-pack: center; justify-content: center; position: relative; box-sizing: border-box; -webkit-tap-highlight-color: transparent; background-color: transparent; outline: 0px; border: 0px currentcolor; margin: 0px; user-select: none; vertical-align: middle; appearance: none; text-decoration: none; font-family: Roboto, Arial, sans-serif; font-size: 0.875rem; line-height: 1.75; min-width: 64px; transition: background-color 250ms cubic-bezier(0.4, 0, 0.2, 1), box-shadow 250ms cubic-bezier(0.4, 0, 0.2, 1), border-color 250ms cubic-bezier(0.4, 0, 0.2, 1), color 250ms cubic-bezier(0.4, 0, 0.2, 1); border-radius: 8px; padding: 8px 16px; color: rgb(55, 65, 81); font-weight: 400; text-transform: none; opacity: 1; cursor: pointer; }
-.css-1l8yffa.Mui-disabled { pointer-events: none; cursor: default; }
-@media print {
-  .css-1l8yffa { print-color-adjust: exact; }
-}
-.css-1l8yffa:hover { text-decoration: none; background-color: rgba(55, 65, 81, 0.04); }
-@media (hover: none) {
-  .css-1l8yffa:hover { background-color: transparent; }
-}
-.css-1l8yffa.Mui-disabled { color: rgba(0, 0, 0, 0.26); }
-.css-1mo0bkz { padding-top: var(--app-navbar-h); }
-.css-19qxlfc { display: flex; flex-direction: column; width: 100%; gap: 20px; padding: 32px; }
-.css-19idom { margin-bottom: 8px; }
-.css-2bjd1a { margin: 0px 0px 8px; font-size: 18px; font-weight: 400; font-family: Roboto, Arial, sans-serif; line-height: 1.5; color: rgb(107, 114, 128); }
-.css-nhb8h9 { display: flex; flex-wrap: wrap; -webkit-box-align: center; align-items: center; padding: 0px; margin: 0px; list-style: none; }
-.css-rp4h6q { text-decoration: none; display: flex; -webkit-box-align: center; align-items: center; font-size: 12px; color: rgb(55, 65, 81); }
-.css-rp4h6q:hover { text-decoration-color: inherit; }
-.css-rp4h6q:hover { text-decoration: underline; }
-.css-rp4h6q:hover { color: rgb(247, 36, 8); }
-.css-185jyib { margin: 0px; font-style: inherit; font-variant: inherit; font-weight: inherit; font-stretch: inherit; line-height: inherit; font-family: inherit; font-optical-sizing: inherit; font-size-adjust: inherit; font-kerning: inherit; font-feature-settings: inherit; font-variation-settings: inherit; font-language-override: inherit; text-decoration: none; display: flex; -webkit-box-align: center; align-items: center; font-size: 12px; color: rgb(55, 65, 81); }
-.css-185jyib:hover { text-decoration-color: inherit; }
-.css-185jyib:hover { text-decoration: underline; }
-.css-185jyib:hover { color: rgb(247, 36, 8); }
-.css-5xigzu { user-select: none; width: 1em; height: 1em; display: inline-block; fill: currentcolor; flex-shrink: 0; transition: fill 200ms cubic-bezier(0.4, 0, 0.2, 1); font-size: inherit; margin-right: 4px; }
-.css-3mf706 { display: flex; user-select: none; margin-left: 8px; margin-right: 8px; }
-.css-zd16c { margin: 0px; font-weight: 400; font-family: Roboto, Arial, sans-serif; line-height: 1.5; color: rgb(55, 65, 81); display: flex; -webkit-box-align: center; align-items: center; font-size: 12px; }
-.css-1652yal { max-width: 720px; }
-.css-js09bo { margin: 0px 0px 8px; font-size: 36px; font-family: Roboto, Arial, sans-serif; line-height: 1.167; font-weight: 700; }
-.css-p1cssu { margin: 0px; font-size: 18px; font-weight: 400; font-family: Roboto, Arial, sans-serif; line-height: 1.5; color: rgb(107, 114, 128); }
-.css-ewk078 { color: rgb(55, 65, 81); transition: box-shadow 300ms cubic-bezier(0.4, 0, 0.2, 1); box-shadow: none; border-radius: 12px; padding: 32px; background-color: rgb(255, 255, 255); }
-.css-iouqxs { margin-bottom: 32px; padding: 24px; background-color: rgb(249, 250, 251); border-radius: 8px; }
-.css-sqauwy { margin: 0px 0px 16px; font-family: Roboto, Arial, sans-serif; font-size: 1.25rem; line-height: 1.6; font-weight: 600; }
-.css-1ontqvh { list-style: none; margin: 0px; padding: 8px 0px; position: relative; }
-.css-br057h { display: flex; -webkit-box-pack: start; justify-content: flex-start; -webkit-box-align: center; align-items: center; position: relative; text-decoration: none; width: 100%; box-sizing: border-box; text-align: left; padding: 4px 16px; }
-.css-br057h.Mui-focusVisible { background-color: rgba(0, 0, 0, 0.12); }
-.css-br057h.Mui-selected { background-color: rgba(247, 36, 8, 0.08); }
-.css-br057h.Mui-selected.Mui-focusVisible { background-color: rgba(247, 36, 8, 0.2); }
-.css-br057h.Mui-disabled { opacity: 0.38; }
-.css-d4tuig { text-decoration: none; color: rgb(247, 36, 8); cursor: pointer; }
-.css-d4tuig:hover { text-decoration-color: inherit; }
-.css-d4tuig:hover { text-decoration: underline; }
-.css-d4tuig:hover { text-decoration: underline; }
-.css-zvfoc4 { margin: 0px; font: inherit; text-decoration: none; color: rgb(247, 36, 8); cursor: pointer; }
-.css-zvfoc4:hover { text-decoration-color: inherit; }
-.css-zvfoc4:hover { text-decoration: underline; }
-.css-zvfoc4:hover { text-decoration: underline; }
-.css-snv8 { margin-bottom: 32px; scroll-margin-top: 100px; }
-.css-1vzl5jj { margin: 0px 0px 16px; font-family: Roboto, Arial, sans-serif; font-size: 1.5rem; line-height: 1.334; font-weight: 600; }
-.css-1fzs21j { margin: 0px 0px 16px; font-size: 18px; font-weight: 400; font-family: Roboto, Arial, sans-serif; line-height: 1.5; }
-.css-70p8ks { font-size: 16px; font-weight: 400; font-family: Roboto, Arial, sans-serif; line-height: 1.43; display: flex; padding: 6px 16px; color: rgb(30, 40, 69); background-color: rgb(237, 239, 246); margin-top: 16px; }
-.css-70p8ks .MuiAlert-icon { color: rgb(33, 64, 154); }
-.css-vohp28 { transition: box-shadow 300ms cubic-bezier(0.4, 0, 0.2, 1); box-shadow: none; border-radius: 12px; font-size: 16px; font-weight: 400; font-family: Roboto, Arial, sans-serif; line-height: 1.43; display: flex; padding: 6px 16px; color: rgb(30, 40, 69); background-color: rgb(237, 239, 246); margin-top: 16px; }
-.css-vohp28 .MuiAlert-icon { color: rgb(33, 64, 154); }
-.css-1l54tgj { margin-right: 12px; padding: 7px 0px; display: flex; font-size: 22px; opacity: 0.9; }
-.css-1cw4hi4 { user-select: none; width: 1em; height: 1em; display: inline-block; fill: currentcolor; flex-shrink: 0; transition: fill 200ms cubic-bezier(0.4, 0, 0.2, 1); font-size: inherit; }
-.css-1xsto0d { padding: 8px 0px; min-width: 0px; overflow: auto; }
-.css-1p20dfk { display: flex; -webkit-box-pack: start; justify-content: flex-start; -webkit-box-align: center; align-items: center; position: relative; text-decoration: none; width: 100%; box-sizing: border-box; text-align: left; padding: 8px 16px; }
-.css-1p20dfk.Mui-focusVisible { background-color: rgba(0, 0, 0, 0.12); }
-.css-1p20dfk.Mui-selected { background-color: rgba(247, 36, 8, 0.08); }
-.css-1p20dfk.Mui-selected.Mui-focusVisible { background-color: rgba(247, 36, 8, 0.2); }
-.css-1p20dfk.Mui-disabled { opacity: 0.38; }
-.css-1xar93x { flex: 1 1 auto; min-width: 0px; margin-top: 6px; margin-bottom: 6px; }
-.css-jior6g { margin: 0px; font-size: 18px; font-weight: 400; font-family: Roboto, Arial, sans-serif; line-height: 1.5; display: block; }
-.css-g6n0pm { max-width: 100%; font-family: Roboto, Arial, sans-serif; font-size: 0.8125rem; display: inline-flex; -webkit-box-align: center; align-items: center; -webkit-box-pack: center; justify-content: center; height: 24px; color: rgb(255, 255, 255); background-color: rgb(237, 108, 2); white-space: nowrap; transition: background-color 300ms cubic-bezier(0.4, 0, 0.2, 1), box-shadow 300ms cubic-bezier(0.4, 0, 0.2, 1); cursor: unset; outline: 0px; text-decoration: none; border: 0px; padding: 0px; vertical-align: middle; box-sizing: border-box; border-radius: 8px; }
-.css-g6n0pm.Mui-disabled { opacity: 0.38; pointer-events: none; }
-.css-g6n0pm .MuiChip-avatar { margin-left: 5px; margin-right: -6px; width: 24px; height: 24px; color: rgb(55, 65, 81); font-size: 0.75rem; }
-.css-g6n0pm .MuiChip-avatarColorPrimary { color: rgb(255, 255, 255); background-color: rgb(172, 25, 5); }
-.css-g6n0pm .MuiChip-avatarColorSecondary { color: rgb(255, 255, 255); background-color: rgb(172, 103, 20); }
-.css-g6n0pm .MuiChip-avatarSmall { margin-left: 4px; margin-right: -4px; width: 18px; height: 18px; font-size: 0.625rem; }
-.css-g6n0pm .MuiChip-icon { margin-left: 4px; margin-right: -4px; font-size: 18px; color: inherit; }
-.css-g6n0pm .MuiChip-deleteIcon { -webkit-tap-highlight-color: transparent; color: rgba(255, 255, 255, 0.7); font-size: 16px; cursor: pointer; margin: 0px 4px 0px -4px; }
-.css-g6n0pm .MuiChip-deleteIcon:hover { color: rgba(55, 65, 81, 0.4); }
-.css-g6n0pm .MuiChip-deleteIcon:hover, .css-g6n0pm .MuiChip-deleteIcon:active { color: rgb(255, 255, 255); }
-.css-tavflp { overflow: hidden; text-overflow: ellipsis; padding-left: 8px; padding-right: 8px; white-space: nowrap; }
-.css-1pihxn7 { margin: 0px; font-size: 18px; font-family: Roboto, Arial, sans-serif; line-height: 1.5; font-weight: 600; }
-.css-q9yjvv { margin: 0px; font-size: 16px; font-weight: 400; font-family: Roboto, Arial, sans-serif; line-height: 1.43; color: rgb(107, 114, 128); display: block; }
-.css-1xwv8ac { max-width: 100%; font-family: Roboto, Arial, sans-serif; font-size: 0.8125rem; display: inline-flex; -webkit-box-align: center; align-items: center; -webkit-box-pack: center; justify-content: center; height: 24px; color: rgb(255, 255, 255); background-color: rgb(239, 68, 68); white-space: nowrap; transition: background-color 300ms cubic-bezier(0.4, 0, 0.2, 1), box-shadow 300ms cubic-bezier(0.4, 0, 0.2, 1); cursor: unset; outline: 0px; text-decoration: none; border: 0px; padding: 0px; vertical-align: middle; box-sizing: border-box; border-radius: 8px; }
-.css-1xwv8ac.Mui-disabled { opacity: 0.38; pointer-events: none; }
-.css-1xwv8ac .MuiChip-avatar { margin-left: 5px; margin-right: -6px; width: 24px; height: 24px; color: rgb(55, 65, 81); font-size: 0.75rem; }
-.css-1xwv8ac .MuiChip-avatarColorPrimary { color: rgb(255, 255, 255); background-color: rgb(172, 25, 5); }
-.css-1xwv8ac .MuiChip-avatarColorSecondary { color: rgb(255, 255, 255); background-color: rgb(172, 103, 20); }
-.css-1xwv8ac .MuiChip-avatarSmall { margin-left: 4px; margin-right: -4px; width: 18px; height: 18px; font-size: 0.625rem; }
-.css-1xwv8ac .MuiChip-icon { margin-left: 4px; margin-right: -4px; font-size: 18px; color: inherit; }
-.css-1xwv8ac .MuiChip-deleteIcon { -webkit-tap-highlight-color: transparent; color: rgba(255, 255, 255, 0.7); font-size: 16px; cursor: pointer; margin: 0px 4px 0px -4px; }
-.css-1xwv8ac .MuiChip-deleteIcon:hover { color: rgba(55, 65, 81, 0.4); }
-.css-1xwv8ac .MuiChip-deleteIcon:hover, .css-1xwv8ac .MuiChip-deleteIcon:active { color: rgb(255, 255, 255); }
-.css-xplbtp { position: relative; -webkit-tap-highlight-color: transparent; background-color: transparent; outline: 0px; border: 0px; margin: 0px; border-radius: 0px; padding: 0px; user-select: none; vertical-align: middle; appearance: none; color: rgb(247, 36, 8); text-decoration: underline; cursor: pointer; }
-.css-xplbtp:hover { text-decoration-color: inherit; }
-.css-xplbtp.Mui-focusVisible { outline: auto; }
-.css-xplbtp:hover { text-decoration: underline; }
-.css-1hyu2yf { font-size: 18px; font-weight: 400; font-family: Roboto, Arial, sans-serif; line-height: 1.5; position: relative; -webkit-tap-highlight-color: transparent; background-color: transparent; outline: 0px; border: 0px; margin: 0px; border-radius: 0px; padding: 0px; user-select: none; vertical-align: middle; appearance: none; color: rgb(247, 36, 8); text-decoration: underline; cursor: pointer; }
-.css-1hyu2yf:hover { text-decoration-color: inherit; }
-.css-1hyu2yf.Mui-focusVisible { outline: auto; }
-.css-1hyu2yf:hover { text-decoration: underline; }
-.css-m3om4n { margin: 24px 0px 8px; font-family: Roboto, Arial, sans-serif; font-size: 1.25rem; line-height: 1.6; font-weight: 600; }
-.css-s264rb { font-size: 16px; font-weight: 400; font-family: Roboto, Arial, sans-serif; line-height: 1.43; display: flex; padding: 6px 16px; color: rgb(102, 60, 0); background-color: rgb(255, 244, 229); margin-top: 16px; }
-.css-s264rb .MuiAlert-icon { color: rgb(237, 108, 2); }
-.css-pe12ee { transition: box-shadow 300ms cubic-bezier(0.4, 0, 0.2, 1); box-shadow: none; border-radius: 12px; font-size: 16px; font-weight: 400; font-family: Roboto, Arial, sans-serif; line-height: 1.43; display: flex; padding: 6px 16px; color: rgb(102, 60, 0); background-color: rgb(255, 244, 229); margin-top: 16px; }
-.css-pe12ee .MuiAlert-icon { color: rgb(237, 108, 2); }
-.css-letlzu { overflow-x: auto; margin-bottom: 16px; }
-.css-kge0eu { width: 100%; overflow-x: auto; }
-.css-8tsk9q { background-color: rgb(255, 255, 255); color: rgb(55, 65, 81); transition: box-shadow 300ms cubic-bezier(0.4, 0, 0.2, 1); border: 1px solid rgba(0, 0, 0, 0.12); border-radius: 12px; width: 100%; overflow-x: auto; }
-.css-137ml45 { display: table; width: 100%; border-collapse: collapse; border-spacing: 0px; }
-.css-137ml45 caption { font-size: 16px; font-weight: 400; font-family: Roboto, Arial, sans-serif; line-height: 1.43; padding: 16px; color: rgb(107, 114, 128); text-align: left; caption-side: bottom; }
-.css-1wbz3t9 { display: table-header-group; }
-.css-s1phug { color: inherit; display: table-row; vertical-align: middle; outline: 0px; }
-.css-s1phug.MuiTableRow-hover:hover { background-color: rgba(0, 0, 0, 0.04); }
-.css-s1phug.Mui-selected { background-color: rgba(247, 36, 8, 0.08); }
-.css-s1phug.Mui-selected:hover { background-color: rgba(247, 36, 8, 0.12); }
-.css-1cbagbx { font-size: 16px; font-family: Roboto, Arial, sans-serif; line-height: 1.5rem; display: table-cell; vertical-align: inherit; border-bottom: 1px solid rgb(224, 224, 224); text-align: left; padding: 6px 16px; color: rgb(55, 65, 81); font-weight: 700; }
-.css-1cbagbx.MuiTableCell-paddingCheckbox { width: 24px; padding: 0px 12px 0px 16px; }
-.css-1cbagbx.MuiTableCell-paddingCheckbox > * { padding: 0px; }
-.css-1xnox0e { display: table-row-group; }
-.css-d7f310 { font-size: 16px; font-weight: 400; font-family: Roboto, Arial, sans-serif; line-height: 1.43; display: table-cell; vertical-align: inherit; border-bottom: 1px solid rgb(224, 224, 224); text-align: left; padding: 6px 16px; color: rgb(55, 65, 81); }
-.css-d7f310.MuiTableCell-paddingCheckbox { width: 24px; padding: 0px 12px 0px 16px; }
-.css-d7f310.MuiTableCell-paddingCheckbox > * { padding: 0px; }
-.css-zdsfez { user-select: none; width: 1em; height: 1em; display: inline-block; fill: currentcolor; flex-shrink: 0; transition: fill 200ms cubic-bezier(0.4, 0, 0.2, 1); font-size: 16px; vertical-align: middle; margin-right: 4px; }
-.css-1otsuv5 { max-width: 100%; font-family: Roboto, Arial, sans-serif; font-size: 0.8125rem; display: inline-flex; -webkit-box-align: center; align-items: center; -webkit-box-pack: center; justify-content: center; height: 24px; color: rgb(255, 255, 255); background-color: rgb(33, 64, 154); white-space: nowrap; transition: background-color 300ms cubic-bezier(0.4, 0, 0.2, 1), box-shadow 300ms cubic-bezier(0.4, 0, 0.2, 1); cursor: unset; outline: 0px; text-decoration: none; border: 0px; padding: 0px; vertical-align: middle; box-sizing: border-box; border-radius: 8px; }
-.css-1otsuv5.Mui-disabled { opacity: 0.38; pointer-events: none; }
-.css-1otsuv5 .MuiChip-avatar { margin-left: 5px; margin-right: -6px; width: 24px; height: 24px; color: rgb(55, 65, 81); font-size: 0.75rem; }
-.css-1otsuv5 .MuiChip-avatarColorPrimary { color: rgb(255, 255, 255); background-color: rgb(172, 25, 5); }
-.css-1otsuv5 .MuiChip-avatarColorSecondary { color: rgb(255, 255, 255); background-color: rgb(172, 103, 20); }
-.css-1otsuv5 .MuiChip-avatarSmall { margin-left: 4px; margin-right: -4px; width: 18px; height: 18px; font-size: 0.625rem; }
-.css-1otsuv5 .MuiChip-icon { margin-left: 4px; margin-right: -4px; font-size: 18px; color: inherit; }
-.css-1otsuv5 .MuiChip-deleteIcon { -webkit-tap-highlight-color: transparent; color: rgba(255, 255, 255, 0.7); font-size: 16px; cursor: pointer; margin: 0px 4px 0px -4px; }
-.css-1otsuv5 .MuiChip-deleteIcon:hover { color: rgba(55, 65, 81, 0.4); }
-.css-1otsuv5 .MuiChip-deleteIcon:hover, .css-1otsuv5 .MuiChip-deleteIcon:active { color: rgb(255, 255, 255); }
-.css-1hh291m { max-width: 100%; font-family: Roboto, Arial, sans-serif; font-size: 0.8125rem; display: inline-flex; -webkit-box-align: center; align-items: center; -webkit-box-pack: center; justify-content: center; height: 24px; color: rgb(255, 255, 255); background-color: rgb(43, 182, 115); white-space: nowrap; transition: background-color 300ms cubic-bezier(0.4, 0, 0.2, 1), box-shadow 300ms cubic-bezier(0.4, 0, 0.2, 1); cursor: unset; outline: 0px; text-decoration: none; border: 0px; padding: 0px; vertical-align: middle; box-sizing: border-box; border-radius: 8px; }
-.css-1hh291m.Mui-disabled { opacity: 0.38; pointer-events: none; }
-.css-1hh291m .MuiChip-avatar { margin-left: 5px; margin-right: -6px; width: 24px; height: 24px; color: rgb(55, 65, 81); font-size: 0.75rem; }
-.css-1hh291m .MuiChip-avatarColorPrimary { color: rgb(255, 255, 255); background-color: rgb(172, 25, 5); }
-.css-1hh291m .MuiChip-avatarColorSecondary { color: rgb(255, 255, 255); background-color: rgb(172, 103, 20); }
-.css-1hh291m .MuiChip-avatarSmall { margin-left: 4px; margin-right: -4px; width: 18px; height: 18px; font-size: 0.625rem; }
-.css-1hh291m .MuiChip-icon { margin-left: 4px; margin-right: -4px; font-size: 18px; color: inherit; }
-.css-1hh291m .MuiChip-deleteIcon { -webkit-tap-highlight-color: transparent; color: rgba(255, 255, 255, 0.7); font-size: 16px; cursor: pointer; margin: 0px 4px 0px -4px; }
-.css-1hh291m .MuiChip-deleteIcon:hover { color: rgba(55, 65, 81, 0.4); }
-.css-1hh291m .MuiChip-deleteIcon:hover, .css-1hh291m .MuiChip-deleteIcon:active { color: rgb(255, 255, 255); }
-.css-1tsvksn { flex: 1 1 auto; min-width: 0px; margin-top: 4px; margin-bottom: 4px; }
-.css-6rolfk { margin: 16px 0px 8px; font-family: Roboto, Arial, sans-serif; font-size: 1.25rem; line-height: 1.6; font-weight: 600; }
-.css-1dqpc7h { display: flex; flex-wrap: wrap; gap: 16px; }
-.css-19so4qm { margin: 32px 0px; flex-shrink: 0; border-width: 0px 0px thin; border-style: solid; border-color: rgba(0, 0, 0, 0.12); }
-.css-lfm23 { font-size: 16px; font-weight: 400; font-family: Roboto, Arial, sans-serif; line-height: 1.43; display: flex; padding: 6px 16px; color: rgb(30, 40, 69); background-color: rgb(237, 239, 246); }
-.css-lfm23 .MuiAlert-icon { color: rgb(33, 64, 154); }
-.css-16rvqlx { transition: box-shadow 300ms cubic-bezier(0.4, 0, 0.2, 1); box-shadow: none; border-radius: 12px; font-size: 16px; font-weight: 400; font-family: Roboto, Arial, sans-serif; line-height: 1.43; display: flex; padding: 6px 16px; color: rgb(30, 40, 69); background-color: rgb(237, 239, 246); }
-.css-16rvqlx .MuiAlert-icon { color: rgb(33, 64, 154); }
-.css-mu4xcn { margin: 0px; font-size: 16px; font-weight: 400; font-family: Roboto, Arial, sans-serif; line-height: 1.43; }
-.qJTHM { user-select: none; color: rgb(32, 33, 36); direction: ltr; font-family: Roboto-Regular, arial, sans-serif; -webkit-font-smoothing: antialiased; font-weight: 400; margin: 0px; overflow: hidden; text-size-adjust: 100%; }
-.ynRLnc { left: -9999px; position: absolute; top: -9999px; }
-.L6cTce { display: none; }
-.bltWBb { overflow-wrap: break-word; word-break: break-word; }
-.hSRGPd { color: rgb(26, 115, 232); cursor: pointer; font-weight: 500; text-decoration: none; }
-.Bz112c-W3lGp { height: 16px; width: 16px; }
-.Bz112c-E3DyYd { height: 20px; width: 20px; }
-.Bz112c-r9oPif { height: 24px; width: 24px; }
-.Bz112c-u2z5K { height: 36px; width: 36px; }
-.Bz112c-uaxL4e { border-radius: 10px; }
-.LgbsSe-Bz112c { display: block; }
-.S9gUrf-YoZ4jf { border: none; margin: 0px; padding: 0px; }
-.S9gUrf-YoZ4jf * { border: none; margin: 0px; padding: 0px; }
-.fFW7wc-ibnC6b > .aZ2wEe > div { border-color: rgb(66, 133, 244); }
-.P1ekSe-ZMv3u { transition: height 0.2s linear; }
-.P1ekSe-ZMv3u > div:first-child { transition: width 0.3s linear; background-color: rgb(26, 115, 232) !important; }
-.P1ekSe-ZMv3u > div:nth-child(2) { background-image: linear-gradient(90deg, rgba(255, 255, 255, 0.7), rgba(255, 255, 255, 0.7)), linear-gradient(90deg, rgb(26, 115, 232), rgb(26, 115, 232)) !important; }
-.P1ekSe-ZMv3u > div:nth-child(3) { background-image: linear-gradient(90deg, rgba(255, 255, 255, 0.7), rgba(255, 255, 255, 0.7)), linear-gradient(90deg, rgb(26, 115, 232), rgb(26, 115, 232)) !important; }
-.haAclf { display: inline-block; }
-.nsm7Bb-HzV7m-LgbsSe { border-radius: 4px; box-sizing: border-box; transition: background-color 0.218s, border-color 0.218s; user-select: none; appearance: none; background-color: rgb(255, 255, 255); background-image: none; border: 1px solid rgb(218, 220, 224); color: rgb(60, 64, 67); cursor: pointer; font-family: "Google Sans", arial, sans-serif; font-size: 0.875rem; height: 40px; letter-spacing: 0.25px; outline: none; overflow: hidden; padding: 0px 12px; position: relative; text-align: center; vertical-align: middle; white-space: nowrap; width: auto; }
-.nsm7Bb-HzV7m-LgbsSe.TzA9Ye-LgbsSe { font-size: 14px; }
-@media screen and (-ms-high-contrast:active) {
-  .nsm7Bb-HzV7m-LgbsSe { border: 2px solid windowtext; color: windowtext; }
-}
-@media screen and (preferes-contrast:more) {
-  .nsm7Bb-HzV7m-LgbsSe { color: rgb(0, 0, 0); }
-}
-.nsm7Bb-HzV7m-LgbsSe.pSzOP-SxQuSe { font-size: 0.875rem; height: 32px; letter-spacing: 0.25px; padding: 0px 10px; }
-.nsm7Bb-HzV7m-LgbsSe.pSzOP-SxQuSe.TzA9Ye-LgbsSe { font-size: 14px; }
-.nsm7Bb-HzV7m-LgbsSe.purZT-SxQuSe { font-size: 0.6875rem; height: 20px; letter-spacing: 0.3px; padding: 0px 8px; }
-.nsm7Bb-HzV7m-LgbsSe.purZT-SxQuSe.TzA9Ye-LgbsSe { font-size: 11px; }
-.nsm7Bb-HzV7m-LgbsSe.Bz112c-LgbsSe { padding: 0px; width: 40px; }
-.nsm7Bb-HzV7m-LgbsSe.Bz112c-LgbsSe.pSzOP-SxQuSe { width: 32px; }
-.nsm7Bb-HzV7m-LgbsSe.Bz112c-LgbsSe.purZT-SxQuSe { width: 20px; }
-.nsm7Bb-HzV7m-LgbsSe.JGcpL-RbRzK { border-radius: 20px; }
-.nsm7Bb-HzV7m-LgbsSe.JGcpL-RbRzK.pSzOP-SxQuSe { border-radius: 16px; }
-.nsm7Bb-HzV7m-LgbsSe.JGcpL-RbRzK.purZT-SxQuSe { border-radius: 10px; }
-.nsm7Bb-HzV7m-LgbsSe.i5vt6e-to915-Ia7Qfc { border: 1px solid rgb(142, 145, 143); background-color: rgb(19, 19, 20); color: rgb(227, 227, 227); }
-.nsm7Bb-HzV7m-LgbsSe.MFS4be-Ia7Qfc { border: none; color: rgb(255, 255, 255); }
-.nsm7Bb-HzV7m-LgbsSe.MFS4be-v3pZbf-Ia7Qfc { background-color: rgb(26, 115, 232); }
-.nsm7Bb-HzV7m-LgbsSe.MFS4be-JaPV2b-Ia7Qfc { background-color: rgb(32, 33, 36); color: rgb(232, 234, 237); }
-@media screen and (prefers-contrast: more) {
-  .nsm7Bb-HzV7m-LgbsSe.MFS4be-JaPV2b-Ia7Qfc { color: rgb(255, 255, 255); }
-}
-.nsm7Bb-HzV7m-LgbsSe .nsm7Bb-HzV7m-LgbsSe-Bz112c { height: 18px; margin-right: 8px; min-width: 18px; width: 18px; }
-.nsm7Bb-HzV7m-LgbsSe.pSzOP-SxQuSe .nsm7Bb-HzV7m-LgbsSe-Bz112c { height: 14px; min-width: 14px; width: 14px; }
-.nsm7Bb-HzV7m-LgbsSe.purZT-SxQuSe .nsm7Bb-HzV7m-LgbsSe-Bz112c { height: 10px; min-width: 10px; width: 10px; }
-.nsm7Bb-HzV7m-LgbsSe.jVeSEe .nsm7Bb-HzV7m-LgbsSe-Bz112c { margin-left: 8px; margin-right: -4px; }
-.nsm7Bb-HzV7m-LgbsSe.Bz112c-LgbsSe .nsm7Bb-HzV7m-LgbsSe-Bz112c { margin: 0px; padding: 10px; }
-.nsm7Bb-HzV7m-LgbsSe.Bz112c-LgbsSe.pSzOP-SxQuSe .nsm7Bb-HzV7m-LgbsSe-Bz112c { padding: 8px; }
-.nsm7Bb-HzV7m-LgbsSe.Bz112c-LgbsSe.purZT-SxQuSe .nsm7Bb-HzV7m-LgbsSe-Bz112c { padding: 4px; }
-.nsm7Bb-HzV7m-LgbsSe .nsm7Bb-HzV7m-LgbsSe-Bz112c-haAclf { border-top-left-radius: 3px; border-bottom-left-radius: 3px; display: flex; justify-content: center; align-items: center; background-color: rgb(255, 255, 255); height: 36px; margin-left: -10px; margin-right: 12px; min-width: 36px; width: 36px; }
-.nsm7Bb-HzV7m-LgbsSe .nsm7Bb-HzV7m-LgbsSe-Bz112c-haAclf .nsm7Bb-HzV7m-LgbsSe-Bz112c, .nsm7Bb-HzV7m-LgbsSe.Bz112c-LgbsSe .nsm7Bb-HzV7m-LgbsSe-Bz112c-haAclf .nsm7Bb-HzV7m-LgbsSe-Bz112c { margin: 0px; padding: 0px; }
-.nsm7Bb-HzV7m-LgbsSe.pSzOP-SxQuSe .nsm7Bb-HzV7m-LgbsSe-Bz112c-haAclf { height: 28px; margin-left: -8px; margin-right: 10px; min-width: 28px; width: 28px; }
-.nsm7Bb-HzV7m-LgbsSe.purZT-SxQuSe .nsm7Bb-HzV7m-LgbsSe-Bz112c-haAclf { height: 16px; margin-left: -6px; margin-right: 8px; min-width: 16px; width: 16px; }
-.nsm7Bb-HzV7m-LgbsSe.Bz112c-LgbsSe .nsm7Bb-HzV7m-LgbsSe-Bz112c-haAclf { border-radius: 3px; margin-left: 2px; margin-right: 0px; padding: 0px; }
-.nsm7Bb-HzV7m-LgbsSe.JGcpL-RbRzK .nsm7Bb-HzV7m-LgbsSe-Bz112c-haAclf { border-radius: 18px; }
-.nsm7Bb-HzV7m-LgbsSe.pSzOP-SxQuSe.JGcpL-RbRzK .nsm7Bb-HzV7m-LgbsSe-Bz112c-haAclf { border-radius: 14px; }
-.nsm7Bb-HzV7m-LgbsSe.purZT-SxQuSe.JGcpL-RbRzK .nsm7Bb-HzV7m-LgbsSe-Bz112c-haAclf { border-radius: 8px; }
-.nsm7Bb-HzV7m-LgbsSe .nsm7Bb-HzV7m-LgbsSe-bN97Pc-sM5MNb { display: flex; align-items: center; flex-flow: row; justify-content: space-between; height: 100%; position: relative; width: 100%; }
-.nsm7Bb-HzV7m-LgbsSe .oXtfBe-l4eHX { justify-content: center; }
-.nsm7Bb-HzV7m-LgbsSe .nsm7Bb-HzV7m-LgbsSe-BPrWId { flex-grow: 1; font-family: "Google Sans", arial, sans-serif; font-weight: 500; overflow: hidden; text-overflow: ellipsis; vertical-align: top; }
-.nsm7Bb-HzV7m-LgbsSe.purZT-SxQuSe .nsm7Bb-HzV7m-LgbsSe-BPrWId { font-weight: 300; }
-.nsm7Bb-HzV7m-LgbsSe .oXtfBe-l4eHX .nsm7Bb-HzV7m-LgbsSe-BPrWId { flex-grow: 0; }
-.nsm7Bb-HzV7m-LgbsSe .nsm7Bb-HzV7m-LgbsSe-MJoBVe { transition: background-color 0.218s; inset: 0px; position: absolute; }
-.nsm7Bb-HzV7m-LgbsSe:focus, .nsm7Bb-HzV7m-LgbsSe:hover { box-shadow: none; border-color: rgb(210, 227, 252); outline: none; }
-.nsm7Bb-HzV7m-LgbsSe:focus-within { outline: rgb(0, 99, 155) solid 2px; border-color: transparent; }
-.nsm7Bb-HzV7m-LgbsSe:hover .nsm7Bb-HzV7m-LgbsSe-MJoBVe { background: rgba(66, 133, 244, 0.08); }
-.nsm7Bb-HzV7m-LgbsSe:active .nsm7Bb-HzV7m-LgbsSe-MJoBVe, .nsm7Bb-HzV7m-LgbsSe:focus .nsm7Bb-HzV7m-LgbsSe-MJoBVe { background: rgba(66, 133, 244, 0.1); }
-.nsm7Bb-HzV7m-LgbsSe.i5vt6e-to915-Ia7Qfc:hover .nsm7Bb-HzV7m-LgbsSe-MJoBVe { background: rgba(255, 255, 255, 0.08); }
-.nsm7Bb-HzV7m-LgbsSe.i5vt6e-to915-Ia7Qfc:active .nsm7Bb-HzV7m-LgbsSe-MJoBVe, .nsm7Bb-HzV7m-LgbsSe.i5vt6e-to915-Ia7Qfc:focus .nsm7Bb-HzV7m-LgbsSe-MJoBVe { background: rgba(255, 255, 255, 0.12); }
-.nsm7Bb-HzV7m-LgbsSe.MFS4be-Ia7Qfc:hover .nsm7Bb-HzV7m-LgbsSe-MJoBVe { background: rgba(255, 255, 255, 0.24); }
-.nsm7Bb-HzV7m-LgbsSe.MFS4be-Ia7Qfc:active .nsm7Bb-HzV7m-LgbsSe-MJoBVe, .nsm7Bb-HzV7m-LgbsSe.MFS4be-Ia7Qfc:focus .nsm7Bb-HzV7m-LgbsSe-MJoBVe { background: rgba(255, 255, 255, 0.32); }
-.nsm7Bb-HzV7m-LgbsSe .n1UuX-DkfjY { border-radius: 50%; display: flex; height: 20px; margin-left: -4px; margin-right: 8px; min-width: 20px; width: 20px; }
-.nsm7Bb-HzV7m-LgbsSe.jVeSEe .nsm7Bb-HzV7m-LgbsSe-BPrWId { font-family: Roboto; font-size: 12px; text-align: left; }
-.nsm7Bb-HzV7m-LgbsSe.jVeSEe .nsm7Bb-HzV7m-LgbsSe-BPrWId .K4efff .fmcmS, .nsm7Bb-HzV7m-LgbsSe.jVeSEe .nsm7Bb-HzV7m-LgbsSe-BPrWId .ssJRIf { overflow: hidden; text-overflow: ellipsis; }
-.nsm7Bb-HzV7m-LgbsSe.jVeSEe .nsm7Bb-HzV7m-LgbsSe-BPrWId .K4efff { display: flex; align-items: center; color: rgb(95, 99, 104); fill: rgb(95, 99, 104); font-size: 11px; font-weight: 400; }
-.nsm7Bb-HzV7m-LgbsSe.jVeSEe.i5vt6e-to915-Ia7Qfc .nsm7Bb-HzV7m-LgbsSe-BPrWId .K4efff { color: rgb(196, 199, 197); fill: rgb(196, 199, 197); }
-.nsm7Bb-HzV7m-LgbsSe.jVeSEe.MFS4be-Ia7Qfc .nsm7Bb-HzV7m-LgbsSe-BPrWId .K4efff { color: rgb(232, 234, 237); fill: rgb(232, 234, 237); }
-@media screen and (prefers-contrast: more) {
-  .nsm7Bb-HzV7m-LgbsSe.jVeSEe .nsm7Bb-HzV7m-LgbsSe-BPrWId .K4efff, .nsm7Bb-HzV7m-LgbsSe.jVeSEe.MFS4be-Ia7Qfc .nsm7Bb-HzV7m-LgbsSe-BPrWId .K4efff { color: rgb(0, 0, 0); fill: rgb(0, 0, 0); }
-}
-.nsm7Bb-HzV7m-LgbsSe.jVeSEe .nsm7Bb-HzV7m-LgbsSe-BPrWId .K4efff .Bz112c { height: 18px; margin: -3px -3px -3px 2px; min-width: 18px; width: 18px; }
-.nsm7Bb-HzV7m-LgbsSe.jVeSEe .nsm7Bb-HzV7m-LgbsSe-Bz112c-haAclf { border-radius: 0px 3px 3px 0px; margin-left: 12px; margin-right: -10px; }
-.nsm7Bb-HzV7m-LgbsSe.jVeSEe.JGcpL-RbRzK .nsm7Bb-HzV7m-LgbsSe-Bz112c-haAclf { border-radius: 18px; }
-.L5Fo6c-sM5MNb { border: 0px; display: block; left: 0px; position: relative; top: 0px; }
-.L5Fo6c-bF1uUb { border-radius: 4px; inset: 0px; cursor: pointer; position: absolute; }
-.L5Fo6c-bF1uUb:focus { border: none; outline: none; }
-sentinel { }
-</style></head>
-  <body>
-    <div id="root"><div class="MuiBox-root css-0"><header class="MuiPaper-root MuiPaper-elevation MuiPaper-elevation4 MuiAppBar-root MuiAppBar-colorPrimary MuiAppBar-positionFixed mui-fixed css-o6qp99"><div class="MuiToolbar-root MuiToolbar-gutters MuiToolbar-regular css-7h9swz"><div class="MuiBox-root css-3ye0ev"><button class="MuiButtonBase-root MuiIconButton-root MuiIconButton-colorPrimary MuiIconButton-edgeStart MuiIconButton-sizeLarge css-st8eik" tabindex="0" type="button" aria-label="menu"><svg class="MuiSvgIcon-root MuiSvgIcon-fontSizeMedium css-vubbuv" focusable="false" aria-hidden="true" viewBox="0 0 24 24" data-testid="MenuIcon"><path d="M3 18h18v-2H3zm0-5h18v-2H3zm0-7v2h18V6z"></path></svg><span class="MuiTouchRipple-root css-w0pj6f"></span></button><img class="MuiBox-root css-bn95gt" src="../../../assets/StratApps%20Logo%205.3-BHFeXh_x.png" alt="StratApps"></div><div class="MuiBox-root css-1mflcb0"><div class="MuiBox-root css-gm7gln"><button class="MuiButtonBase-root MuiButton-root MuiButton-text MuiButton-textInherit MuiButton-sizeMedium MuiButton-textSizeMedium MuiButton-colorInherit MuiButton-root MuiButton-text MuiButton-textInherit MuiButton-sizeMedium MuiButton-textSizeMedium MuiButton-colorInherit css-1gn9ada" tabindex="0" type="button">Home<span class="MuiTouchRipple-root css-w0pj6f"></span></button><button class="MuiButtonBase-root MuiButton-root MuiButton-text MuiButton-textInherit MuiButton-sizeMedium MuiButton-textSizeMedium MuiButton-colorInherit MuiButton-root MuiButton-text MuiButton-textInherit MuiButton-sizeMedium MuiButton-textSizeMedium MuiButton-colorInherit css-1l8yffa" tabindex="0" type="button">Projects<span class="MuiTouchRipple-root css-w0pj6f"></span></button><button class="MuiButtonBase-root MuiButton-root MuiButton-text MuiButton-textInherit MuiButton-sizeMedium MuiButton-textSizeMedium MuiButton-colorInherit MuiButton-root MuiButton-text MuiButton-textInherit MuiButton-sizeMedium MuiButton-textSizeMedium MuiButton-colorInherit css-1gn9ada" tabindex="0" type="button">Pricing<span class="MuiTouchRipple-root css-w0pj6f"></span></button><button class="MuiButtonBase-root MuiButton-root MuiButton-text MuiButton-textInherit MuiButton-sizeMedium MuiButton-textSizeMedium MuiButton-colorInherit MuiButton-root MuiButton-text MuiButton-textInherit MuiButton-sizeMedium MuiButton-textSizeMedium MuiButton-colorInherit css-1gn9ada" tabindex="0" type="button">About<span class="MuiTouchRipple-root css-w0pj6f"></span></button><button class="MuiButtonBase-root MuiButton-root MuiButton-text MuiButton-textInherit MuiButton-sizeMedium MuiButton-textSizeMedium MuiButton-colorInherit MuiButton-root MuiButton-text MuiButton-textInherit MuiButton-sizeMedium MuiButton-textSizeMedium MuiButton-colorInherit css-1gn9ada" tabindex="0" type="button">Contact<span class="MuiTouchRipple-root css-w0pj6f"></span></button><button class="MuiButtonBase-root MuiButton-root MuiButton-text MuiButton-textInherit MuiButton-sizeMedium MuiButton-textSizeMedium MuiButton-colorInherit MuiButton-root MuiButton-text MuiButton-textInherit MuiButton-sizeMedium MuiButton-textSizeMedium MuiButton-colorInherit css-1gn9ada" tabindex="0" type="button">Feedback<span class="MuiTouchRipple-root css-w0pj6f"></span></button><button class="MuiButtonBase-root MuiButton-root MuiButton-text MuiButton-textInherit MuiButton-sizeMedium MuiButton-textSizeMedium MuiButton-colorInherit Mui-disabled MuiButton-root MuiButton-text MuiButton-textInherit MuiButton-sizeMedium MuiButton-textSizeMedium MuiButton-colorInherit css-51gxp2" tabindex="-1" type="button" disabled="" title="Waiting for browser to allow installation. Click for debug info.">Install</button></div></div><div class="MuiBox-root css-axw7ok"><button class="MuiButtonBase-root MuiIconButton-root MuiIconButton-colorInherit MuiIconButton-sizeMedium css-1hliaeh" tabindex="0" type="button" aria-label="toggle theme"><svg class="MuiSvgIcon-root MuiSvgIcon-fontSizeMedium css-vubbuv" focusable="false" aria-hidden="true" viewBox="0 0 24 24" data-testid="Brightness4Icon"><path d="M20 8.69V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12zM12 18c-.89 0-1.74-.2-2.5-.55C11.56 16.5 13 14.42 13 12s-1.44-4.5-3.5-5.45C10.26 6.2 11.11 6 12 6c3.31 0 6 2.69 6 6s-2.69 6-6 6"></path></svg><span class="MuiTouchRipple-root css-w0pj6f"></span></button><div class="MuiBox-root css-5w4cce"><div class="MuiBox-root css-7cpi4c" aria-label="account of current user" aria-controls="menu-appbar" aria-haspopup="true"><svg class="MuiSvgIcon-root MuiSvgIcon-fontSizeMedium css-3k6e80" focusable="false" aria-hidden="true" viewBox="0 0 24 24" data-testid="AccountCircleIcon"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2m0 4c1.93 0 3.5 1.57 3.5 3.5S13.93 13 12 13s-3.5-1.57-3.5-3.5S10.07 6 12 6m0 14c-2.03 0-4.43-.82-6.14-2.88C7.55 15.8 9.68 15 12 15s4.45.8 6.14 2.12C16.43 19.18 14.03 20 12 20"></path></svg><div class="MuiBox-root css-1xvhlxa"><p class="MuiTypography-root MuiTypography-body1 css-1wj97zm">Alex Morgan</p><span class="MuiTypography-root MuiTypography-caption css-bcqov4">user1@example.com</span></div><svg class="MuiSvgIcon-root MuiSvgIcon-fontSizeMedium css-nj6s4j" focusable="false" aria-hidden="true" viewBox="0 0 24 24" data-testid="KeyboardArrowDownIcon"><path d="M7.41 8.59 12 13.17l4.59-4.58L18 10l-6 6-6-6z"></path></svg></div></div></div></div></header></div><div class="MuiBox-root css-wvetx"><div class="MuiBox-root css-1mo0bkz"><div class="MuiBox-root css-19qxlfc"><nav class="MuiTypography-root MuiTypography-body1 MuiBreadcrumbs-root css-2bjd1a"><ol class="MuiBreadcrumbs-ol css-nhb8h9"><li class="MuiBreadcrumbs-li"><a class="MuiTypography-root MuiTypography-inherit MuiLink-root MuiLink-underlineAlways css-185jyib" href="../../../pages/home/index.html"><span style="margin-right: 4px;"><svg class="MuiSvgIcon-root MuiSvgIcon-fontSizeInherit css-5xigzu" focusable="false" aria-hidden="true" viewBox="0 0 24 24" data-testid="HomeIcon"><path d="M10 20v-6h4v6h5v-8h3L12 3 2 12h3v8z"></path></svg></span>Home</a></li><li aria-hidden="true" class="MuiBreadcrumbs-separator css-3mf706">/</li><li class="MuiBreadcrumbs-li"><a class="MuiTypography-root MuiTypography-inherit MuiLink-root MuiLink-underlineAlways css-185jyib" href="#"><span style="margin-right: 4px;"><svg class="MuiSvgIcon-root MuiSvgIcon-fontSizeInherit css-5xigzu" focusable="false" aria-hidden="true" viewBox="0 0 24 24" data-testid="AdminPanelSettingsIcon"><path d="M17 11c.34 0 .67.04 1 .09V6.27L10.5 3 3 6.27v4.91c0 4.54 3.2 8.79 7.5 9.82.55-.13 1.08-.32 1.6-.55-.69-.98-1.1-2.17-1.1-3.45 0-3.31 2.69-6 6-6"></path><path d="M17 13c-2.21 0-4 1.79-4 4s1.79 4 4 4 4-1.79 4-4-1.79-4-4-4m0 1.38c.62 0 1.12.51 1.12 1.12s-.51 1.12-1.12 1.12-1.12-.51-1.12-1.12.5-1.12 1.12-1.12m0 5.37c-.93 0-1.74-.46-2.24-1.17.05-.72 1.51-1.08 2.24-1.08s2.19.36 2.24 1.08c-.5.71-1.31 1.17-2.24 1.17"></path></svg></span>Admin</a></li><li aria-hidden="true" class="MuiBreadcrumbs-separator css-3mf706">/</li><li class="MuiBreadcrumbs-li"><p class="MuiTypography-root MuiTypography-body1 css-zd16c"><span style="margin-right: 4px;"><svg class="MuiSvgIcon-root MuiSvgIcon-fontSizeInherit css-5xigzu" focusable="false" aria-hidden="true" viewBox="0 0 24 24" data-testid="MenuBookIcon"><path d="M21 5c-1.11-.35-2.33-.5-3.5-.5-1.95 0-4.05.4-5.5 1.5-1.45-1.1-3.55-1.5-5.5-1.5S2.45 4.9 1 6v14.65c0 .25.25.5.5.5.1 0 .15-.05.25-.05C3.1 20.45 5.05 20 6.5 20c1.95 0 4.05.4 5.5 1.5 1.35-.85 3.8-1.5 5.5-1.5 1.65 0 3.35.3 4.75 1.05.1.05.15.05.25.05.25 0 .5-.25.5-.5V6c-.6-.45-1.25-.75-2-1m0 13.5c-1.1-.35-2.3-.5-3.5-.5-1.7 0-4.15.65-5.5 1.5V8c1.35-.85 3.8-1.5 5.5-1.5 1.2 0 2.4.15 3.5.5z"></path><path d="M17.5 10.5c.88 0 1.73.09 2.5.26V9.24c-.79-.15-1.64-.24-2.5-.24-1.7 0-3.24.29-4.5.83v1.66c1.13-.64 2.7-.99 4.5-.99M13 12.49v1.66c1.13-.64 2.7-.99 4.5-.99.88 0 1.73.09 2.5.26V11.9c-.79-.15-1.64-.24-2.5-.24-1.7 0-3.24.3-4.5.83m4.5 1.84c-1.7 0-3.24.29-4.5.83v1.66c1.13-.64 2.7-.99 4.5-.99.88 0 1.73.09 2.5.26v-1.52c-.79-.16-1.64-.24-2.5-.24"></path></svg></span>Admin app guide</p></li></ol></nav><div class="MuiBox-root css-1652yal"><h3 class="MuiTypography-root MuiTypography-h3 css-js09bo">Admin App Guide</h3><p class="MuiTypography-root MuiTypography-body1 css-p1cssu">Complete guide to managing StratApps as an administrator</p></div><div class="MuiPaper-root MuiPaper-elevation MuiPaper-rounded MuiPaper-elevation0 css-ewk078"><div class="MuiBox-root css-iouqxs"><h6 class="MuiTypography-root MuiTypography-h6 css-sqauwy">Table of Contents</h6><ul class="MuiList-root MuiList-padding MuiList-dense css-1ontqvh"><li class="MuiListItem-root MuiListItem-dense MuiListItem-gutters MuiListItem-padding css-br057h"><a class="MuiTypography-root MuiTypography-inherit MuiLink-root MuiLink-underlineAlways css-zvfoc4" href="#overview">Overview</a></li><li class="MuiListItem-root MuiListItem-dense MuiListItem-gutters MuiListItem-padding css-br057h"><a class="MuiTypography-root MuiTypography-inherit MuiLink-root MuiLink-underlineAlways css-zvfoc4" href="#admin-roles">Admin Roles and Permissions</a></li><li class="MuiListItem-root MuiListItem-dense MuiListItem-gutters MuiListItem-padding css-br057h"><a class="MuiTypography-root MuiTypography-inherit MuiLink-root MuiLink-underlineAlways css-zvfoc4" href="#user-approval">User Approval</a></li><li class="MuiListItem-root MuiListItem-dense MuiListItem-gutters MuiListItem-padding css-br057h"><a class="MuiTypography-root MuiTypography-inherit MuiLink-root MuiLink-underlineAlways css-zvfoc4" href="#all-users">All Users Management</a></li><li class="MuiListItem-root MuiListItem-dense MuiListItem-gutters MuiListItem-padding css-br057h"><a class="MuiTypography-root MuiTypography-inherit MuiLink-root MuiLink-underlineAlways css-zvfoc4" href="#feedback-management">Feedback Management</a></li><li class="MuiListItem-root MuiListItem-dense MuiListItem-gutters MuiListItem-padding css-br057h"><a class="MuiTypography-root MuiTypography-inherit MuiLink-root MuiLink-underlineAlways css-zvfoc4" href="#google-analytics">Google Analytics Dashboard</a></li><li class="MuiListItem-root MuiListItem-dense MuiListItem-gutters MuiListItem-padding css-br057h"><a class="MuiTypography-root MuiTypography-inherit MuiLink-root MuiLink-underlineAlways css-zvfoc4" href="#best-practices">Best Practices</a></li><li class="MuiListItem-root MuiListItem-dense MuiListItem-gutters MuiListItem-padding css-br057h"><a class="MuiTypography-root MuiTypography-inherit MuiLink-root MuiLink-underlineAlways css-zvfoc4" href="#quick-links">Quick Links</a></li></ul></div><div class="MuiBox-root css-snv8" id="overview"><h5 class="MuiTypography-root MuiTypography-h5 MuiTypography-gutterBottom css-1vzl5jj">Overview</h5><p class="MuiTypography-root MuiTypography-body1 MuiTypography-paragraph css-1fzs21j">As an administrator, you have access to powerful tools for managing users, reviewing feedback, and monitoring platform analytics. This guide will walk you through each admin feature and how to use them effectively.</p><div class="MuiPaper-root MuiPaper-elevation MuiPaper-rounded MuiPaper-elevation0 MuiAlert-root MuiAlert-colorInfo MuiAlert-standardInfo MuiAlert-standard css-vohp28" role="alert"><div class="MuiAlert-icon css-1l54tgj"><svg class="MuiSvgIcon-root MuiSvgIcon-fontSizeInherit css-1cw4hi4" focusable="false" aria-hidden="true" viewBox="0 0 24 24" data-testid="InfoOutlinedIcon"><path d="M11,9H13V7H11M12,20C7.59,20 4,16.41 4,12C4,7.59 7.59,4 12,4C16.41,4 20,7.59 20, 12C20,16.41 16.41,20 12,20M12,2A10,10 0 0,0 2,12A10,10 0 0,0 12,22A10,10 0 0,0 22,12A10, 10 0 0,0 12,2M11,17H13V11H11V17Z"></path></svg></div><div class="MuiAlert-message css-1xsto0d"><strong>Note:</strong> Some features require Super Admin privileges. If you don't see certain options, contact a Super Admin for assistance.</div></div></div><div class="MuiBox-root css-snv8" id="admin-roles"><h5 class="MuiTypography-root MuiTypography-h5 MuiTypography-gutterBottom css-1vzl5jj">Admin Roles and Permissions</h5><p class="MuiTypography-root MuiTypography-body1 MuiTypography-paragraph css-1fzs21j">StratApps uses a role-based access control system with the following admin roles:</p><ul class="MuiList-root MuiList-padding css-1ontqvh"><li class="MuiListItem-root MuiListItem-gutters MuiListItem-padding css-1p20dfk"><div class="MuiListItemText-root MuiListItemText-multiline css-1xar93x"><span class="MuiTypography-root MuiTypography-body1 MuiListItemText-primary css-jior6g"><div class="MuiBox-root css-axw7ok"><div class="MuiChip-root MuiChip-filled MuiChip-sizeSmall MuiChip-colorWarning MuiChip-filledWarning css-g6n0pm"><span class="MuiChip-label MuiChip-labelSmall css-tavflp">Admin</span></div><p class="MuiTypography-root MuiTypography-body1 css-1pihxn7">Admin</p></div></span><p class="MuiTypography-root MuiTypography-body2 MuiListItemText-secondary css-q9yjvv">Can view and manage users, feedback, and analytics. Can edit user details but cannot approve new users or assign admin roles.</p></div></li><li class="MuiListItem-root MuiListItem-gutters MuiListItem-padding css-1p20dfk"><div class="MuiListItemText-root MuiListItemText-multiline css-1xar93x"><span class="MuiTypography-root MuiTypography-body1 MuiListItemText-primary css-jior6g"><div class="MuiBox-root css-axw7ok"><div class="MuiChip-root MuiChip-filled MuiChip-sizeSmall MuiChip-colorError MuiChip-filledError css-1xwv8ac"><span class="MuiChip-label MuiChip-labelSmall css-tavflp">Super Admin</span></div><p class="MuiTypography-root MuiTypography-body1 css-1pihxn7">Super Admin</p></div></span><p class="MuiTypography-root MuiTypography-body2 MuiListItemText-secondary css-q9yjvv">Full administrative access. Can approve users, assign any role (including admin/superadmin), disable users, and perform all admin functions.</p></div></li></ul></div><div class="MuiBox-root css-snv8" id="user-approval"><h5 class="MuiTypography-root MuiTypography-h5 MuiTypography-gutterBottom css-1vzl5jj">User Approval</h5><p class="MuiTypography-root MuiTypography-body1 MuiTypography-paragraph css-1fzs21j">The User Approval page allows you to review and approve pending user registration requests. Access it from the navigation drawer under "Admin" → "User Approval" or navigate to <button class="MuiTypography-root MuiTypography-body1 MuiLink-root MuiLink-underlineAlways MuiLink-button css-1hyu2yf">/admin/approval</button>.</p><h6 class="MuiTypography-root MuiTypography-h6 css-m3om4n">Features:</h6><ul class="MuiList-root MuiList-padding css-1ontqvh"><li class="MuiListItem-root MuiListItem-gutters MuiListItem-padding css-1p20dfk"><div class="MuiListItemText-root MuiListItemText-multiline css-1xar93x"><span class="MuiTypography-root MuiTypography-body1 MuiListItemText-primary css-jior6g">View Pending Users</span><p class="MuiTypography-root MuiTypography-body2 MuiListItemText-secondary css-q9yjvv">See all users waiting for approval with their email, name, current status, and role.</p></div></li><li class="MuiListItem-root MuiListItem-gutters MuiListItem-padding css-1p20dfk"><div class="MuiListItemText-root MuiListItemText-multiline css-1xar93x"><span class="MuiTypography-root MuiTypography-body1 MuiListItemText-primary css-jior6g">Search Functionality</span><p class="MuiTypography-root MuiTypography-body2 MuiListItemText-secondary css-q9yjvv">Use the search bar to find users by email or full name. The search updates results in real-time.</p></div></li><li class="MuiListItem-root MuiListItem-gutters MuiListItem-padding css-1p20dfk"><div class="MuiListItemText-root MuiListItemText-multiline css-1xar93x"><span class="MuiTypography-root MuiTypography-body1 MuiListItemText-primary css-jior6g">Approve Users (Super Admin Only)</span><p class="MuiTypography-root MuiTypography-body2 MuiListItemText-secondary css-q9yjvv">Click the 'Approve' button to set user status to 'active', assign a role (guest, viewer, editor, admin, or superadmin), and send an approval email.</p></div></li><li class="MuiListItem-root MuiListItem-gutters MuiListItem-padding css-1p20dfk"><div class="MuiListItemText-root MuiListItemText-multiline css-1xar93x"><span class="MuiTypography-root MuiTypography-body1 MuiListItemText-primary css-jior6g">Pagination</span><p class="MuiTypography-root MuiTypography-body2 MuiListItemText-secondary css-q9yjvv">Navigate through multiple pages of pending users using Previous/Next buttons.</p></div></li></ul><div class="MuiPaper-root MuiPaper-elevation MuiPaper-rounded MuiPaper-elevation0 MuiAlert-root MuiAlert-colorWarning MuiAlert-standardWarning MuiAlert-standard css-pe12ee" role="alert"><div class="MuiAlert-icon css-1l54tgj"><svg class="MuiSvgIcon-root MuiSvgIcon-fontSizeInherit css-1cw4hi4" focusable="false" aria-hidden="true" viewBox="0 0 24 24" data-testid="ReportProblemOutlinedIcon"><path d="M12 5.99L19.53 19H4.47L12 5.99M12 2L1 21h22L12 2zm1 14h-2v2h2v-2zm0-6h-2v4h2v-4z"></path></svg></div><div class="MuiAlert-message css-1xsto0d"><strong>Super Admin Only:</strong> Only Super Admins can approve users. Regular Admins can view pending users but cannot approve them.</div></div><h6 class="MuiTypography-root MuiTypography-h6 css-m3om4n">User Roles Explained:</h6><div class="MuiBox-root css-letlzu"><div class="MuiPaper-root MuiPaper-outlined MuiPaper-rounded MuiTableContainer-root css-8tsk9q"><table class="MuiTable-root css-137ml45"><thead class="MuiTableHead-root css-1wbz3t9"><tr class="MuiTableRow-root MuiTableRow-head css-s1phug"><th class="MuiTableCell-root MuiTableCell-head MuiTableCell-sizeSmall css-1cbagbx" scope="col">Role</th><th class="MuiTableCell-root MuiTableCell-head MuiTableCell-sizeSmall css-1cbagbx" scope="col">Description</th></tr></thead><tbody class="MuiTableBody-root css-1xnox0e"><tr class="MuiTableRow-root css-s1phug"><td class="MuiTableCell-root MuiTableCell-body MuiTableCell-sizeSmall css-d7f310">Guest</td><td class="MuiTableCell-root MuiTableCell-body MuiTableCell-sizeSmall css-d7f310">Limited access, typically for trial or evaluation purposes.</td></tr><tr class="MuiTableRow-root css-s1phug"><td class="MuiTableCell-root MuiTableCell-body MuiTableCell-sizeSmall css-d7f310">Viewer</td><td class="MuiTableCell-root MuiTableCell-body MuiTableCell-sizeSmall css-d7f310">Can view projects and files but cannot make changes.</td></tr><tr class="MuiTableRow-root css-s1phug"><td class="MuiTableCell-root MuiTableCell-body MuiTableCell-sizeSmall css-d7f310">Editor</td><td class="MuiTableCell-root MuiTableCell-body MuiTableCell-sizeSmall css-d7f310">Can create projects, upload files, and make edits. This is the default role for most users.</td></tr><tr class="MuiTableRow-root css-s1phug"><td class="MuiTableCell-root MuiTableCell-body MuiTableCell-sizeSmall css-d7f310">Admin</td><td class="MuiTableCell-root MuiTableCell-body MuiTableCell-sizeSmall css-d7f310">Can manage users and access admin features. Can be assigned by Super Admin only.</td></tr><tr class="MuiTableRow-root css-s1phug"><td class="MuiTableCell-root MuiTableCell-body MuiTableCell-sizeSmall css-d7f310">Super Admin</td><td class="MuiTableCell-root MuiTableCell-body MuiTableCell-sizeSmall css-d7f310">Full system access including user approval and role assignment. Can only be assigned by existing Super Admins.</td></tr></tbody></table></div></div></div><div class="MuiBox-root css-snv8" id="all-users"><h5 class="MuiTypography-root MuiTypography-h5 MuiTypography-gutterBottom css-1vzl5jj">All Users Management</h5><p class="MuiTypography-root MuiTypography-body1 MuiTypography-paragraph css-1fzs21j">The All Users page provides comprehensive user management capabilities. Access it from the navigation drawer under "Admin" → "All Users" or navigate to <button class="MuiTypography-root MuiTypography-body1 MuiLink-root MuiLink-underlineAlways MuiLink-button css-1hyu2yf">/admin/users</button>.</p><h6 class="MuiTypography-root MuiTypography-h6 css-m3om4n">Features:</h6><ul class="MuiList-root MuiList-padding css-1ontqvh"><li class="MuiListItem-root MuiListItem-gutters MuiListItem-padding css-1p20dfk"><div class="MuiListItemText-root MuiListItemText-multiline css-1xar93x"><span class="MuiTypography-root MuiTypography-body1 MuiListItemText-primary css-jior6g">View All Users</span><p class="MuiTypography-root MuiTypography-body2 MuiListItemText-secondary css-q9yjvv">See a complete list of all registered users with their email, full name, status, and role.</p></div></li><li class="MuiListItem-root MuiListItem-gutters MuiListItem-padding css-1p20dfk"><div class="MuiListItemText-root MuiListItemText-multiline css-1xar93x"><span class="MuiTypography-root MuiTypography-body1 MuiListItemText-primary css-jior6g">Search and Filter</span><p class="MuiTypography-root MuiTypography-body2 MuiListItemText-secondary css-q9yjvv"><svg class="MuiSvgIcon-root MuiSvgIcon-fontSizeMedium css-zdsfez" focusable="false" aria-hidden="true" viewBox="0 0 24 24" data-testid="SearchIcon"><path d="M15.5 14h-.79l-.28-.27C15.41 12.59 16 11.11 16 9.5 16 5.91 13.09 3 9.5 3S3 5.91 3 9.5 5.91 16 9.5 16c1.61 0 3.09-.59 4.23-1.57l.27.28v.79l5 4.99L20.49 19zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14"></path></svg>Search by email or name. Filter by status (Active, Pending, Disabled) using the dropdown filter.</p></div></li><li class="MuiListItem-root MuiListItem-gutters MuiListItem-padding css-1p20dfk"><div class="MuiListItemText-root MuiListItemText-multiline css-1xar93x"><span class="MuiTypography-root MuiTypography-body1 MuiListItemText-primary css-jior6g">Edit User Details</span><p class="MuiTypography-root MuiTypography-body2 MuiListItemText-secondary css-q9yjvv"><svg class="MuiSvgIcon-root MuiSvgIcon-fontSizeMedium css-zdsfez" focusable="false" aria-hidden="true" viewBox="0 0 24 24" data-testid="EditIcon"><path d="M3 17.25V21h3.75L17.81 9.94l-3.75-3.75zM20.71 7.04c.39-.39.39-1.02 0-1.41l-2.34-2.34a.9959.9959 0 0 0-1.41 0l-1.83 1.83 3.75 3.75z"></path></svg>Click 'Edit' to modify a user's full name, status, or role. You cannot edit your own account unless you're a Super Admin.</p></div></li><li class="MuiListItem-root MuiListItem-gutters MuiListItem-padding css-1p20dfk"><div class="MuiListItemText-root MuiListItemText-multiline css-1xar93x"><span class="MuiTypography-root MuiTypography-body1 MuiListItemText-primary css-jior6g">Disable Users (Super Admin Only)</span><p class="MuiTypography-root MuiTypography-body2 MuiListItemText-secondary css-q9yjvv"><svg class="MuiSvgIcon-root MuiSvgIcon-fontSizeMedium css-zdsfez" focusable="false" aria-hidden="true" viewBox="0 0 24 24" data-testid="DeleteIcon"><path d="M6 19c0 1.1.9 2 2 2h8c1.1 0 2-.9 2-2V7H6zM19 4h-3.5l-1-1h-5l-1 1H5v2h14z"></path></svg>Super Admins can disable users, preventing them from accessing the platform. Disabled users can be re-enabled later.</p></div></li><li class="MuiListItem-root MuiListItem-gutters MuiListItem-padding css-1p20dfk"><div class="MuiListItemText-root MuiListItemText-multiline css-1xar93x"><span class="MuiTypography-root MuiTypography-body1 MuiListItemText-primary css-jior6g">Pagination</span><p class="MuiTypography-root MuiTypography-body2 MuiListItemText-secondary css-q9yjvv">Navigate through pages of users. Each page displays 10 users by default.</p></div></li></ul><div class="MuiPaper-root MuiPaper-elevation MuiPaper-rounded MuiPaper-elevation0 MuiAlert-root MuiAlert-colorInfo MuiAlert-standardInfo MuiAlert-standard css-vohp28" role="alert"><div class="MuiAlert-icon css-1l54tgj"><svg class="MuiSvgIcon-root MuiSvgIcon-fontSizeInherit css-1cw4hi4" focusable="false" aria-hidden="true" viewBox="0 0 24 24" data-testid="InfoOutlinedIcon"><path d="M11,9H13V7H11M12,20C7.59,20 4,16.41 4,12C4,7.59 7.59,4 12,4C16.41,4 20,7.59 20, 12C20,16.41 16.41,20 12,20M12,2A10,10 0 0,0 2,12A10,10 0 0,0 12,22A10,10 0 0,0 22,12A10, 10 0 0,0 12,2M11,17H13V11H11V17Z"></path></svg></div><div class="MuiAlert-message css-1xsto0d"><strong>Tip:</strong> Use the status filter to quickly find users who need attention (e.g., pending approvals) or to view disabled accounts.</div></div></div><div class="MuiBox-root css-snv8" id="feedback-management"><h5 class="MuiTypography-root MuiTypography-h5 MuiTypography-gutterBottom css-1vzl5jj">Feedback Management</h5><p class="MuiTypography-root MuiTypography-body1 MuiTypography-paragraph css-1fzs21j">The Feedback page allows you to review and manage user feedback submissions. Access it from the navigation drawer under "Admin" → "Feedback" or navigate to <button class="MuiTypography-root MuiTypography-body1 MuiLink-root MuiLink-underlineAlways MuiLink-button css-1hyu2yf">/admin/feedback</button>.</p><h6 class="MuiTypography-root MuiTypography-h6 css-m3om4n">Features:</h6><ul class="MuiList-root MuiList-padding css-1ontqvh"><li class="MuiListItem-root MuiListItem-gutters MuiListItem-padding css-1p20dfk"><div class="MuiListItemText-root MuiListItemText-multiline css-1xar93x"><span class="MuiTypography-root MuiTypography-body1 MuiListItemText-primary css-jior6g">View All Feedback</span><p class="MuiTypography-root MuiTypography-body2 MuiListItemText-secondary css-q9yjvv">See all user feedback submissions with status, category, description, email, and submission timestamp.</p></div></li><li class="MuiListItem-root MuiListItem-gutters MuiListItem-padding css-1p20dfk"><div class="MuiListItemText-root MuiListItemText-multiline css-1xar93x"><span class="MuiTypography-root MuiTypography-body1 MuiListItemText-primary css-jior6g">Filter by Status</span><p class="MuiTypography-root MuiTypography-body2 MuiListItemText-secondary css-q9yjvv"><svg class="MuiSvgIcon-root MuiSvgIcon-fontSizeMedium css-zdsfez" focusable="false" aria-hidden="true" viewBox="0 0 24 24" data-testid="FilterListIcon"><path d="M10 18h4v-2h-4zM3 6v2h18V6zm3 7h12v-2H6z"></path></svg>Filter feedback by status: Received, In Progress, Resolved, or Closed.</p></div></li><li class="MuiListItem-root MuiListItem-gutters MuiListItem-padding css-1p20dfk"><div class="MuiListItemText-root MuiListItemText-multiline css-1xar93x"><span class="MuiTypography-root MuiTypography-body1 MuiListItemText-primary css-jior6g">Filter by Category</span><p class="MuiTypography-root MuiTypography-body2 MuiListItemText-secondary css-q9yjvv">Filter by feedback category: Overall Website, Fix for 3D Model Viewer and Metadata Tables, Fix for Weather Wise, or Fix for DCMA Schedule Scan.</p></div></li><li class="MuiListItem-root MuiListItem-gutters MuiListItem-padding css-1p20dfk"><div class="MuiListItemText-root MuiListItemText-multiline css-1xar93x"><span class="MuiTypography-root MuiTypography-body1 MuiListItemText-primary css-jior6g">View Modes</span><p class="MuiTypography-root MuiTypography-body2 MuiListItemText-secondary css-q9yjvv">Switch between Grid view (card-based) and Table view (detailed list) using the toggle button.</p></div></li><li class="MuiListItem-root MuiListItem-gutters MuiListItem-padding css-1p20dfk"><div class="MuiListItemText-root MuiListItemText-multiline css-1xar93x"><span class="MuiTypography-root MuiTypography-body1 MuiListItemText-primary css-jior6g">BCF Data and Snapshots</span><p class="MuiTypography-root MuiTypography-body2 MuiListItemText-secondary css-q9yjvv">View 3D model snapshots and Building Collaboration Format (BCF) data when available. Click on any feedback item to see full details including snapshots.</p></div></li><li class="MuiListItem-root MuiListItem-gutters MuiListItem-padding css-1p20dfk"><div class="MuiListItemText-root MuiListItemText-multiline css-1xar93x"><span class="MuiTypography-root MuiTypography-body1 MuiListItemText-primary css-jior6g">Update Status</span><p class="MuiTypography-root MuiTypography-body2 MuiListItemText-secondary css-q9yjvv">Quickly update feedback status using action buttons or the detail dialog. Statuses include: Received, In Progress, Resolved, and Closed.</p></div></li></ul><h6 class="MuiTypography-root MuiTypography-h6 css-m3om4n">Feedback Status Workflow:</h6><div class="MuiBox-root css-letlzu"><div class="MuiPaper-root MuiPaper-outlined MuiPaper-rounded MuiTableContainer-root css-8tsk9q"><table class="MuiTable-root css-137ml45"><thead class="MuiTableHead-root css-1wbz3t9"><tr class="MuiTableRow-root MuiTableRow-head css-s1phug"><th class="MuiTableCell-root MuiTableCell-head MuiTableCell-sizeSmall css-1cbagbx" scope="col">Status</th><th class="MuiTableCell-root MuiTableCell-head MuiTableCell-sizeSmall css-1cbagbx" scope="col">Description</th></tr></thead><tbody class="MuiTableBody-root css-1xnox0e"><tr class="MuiTableRow-root css-s1phug"><td class="MuiTableCell-root MuiTableCell-body MuiTableCell-sizeSmall css-d7f310"><div class="MuiChip-root MuiChip-filled MuiChip-sizeSmall MuiChip-colorInfo MuiChip-filledInfo css-1otsuv5"><span class="MuiChip-label MuiChip-labelSmall css-tavflp">Received</span></div></td><td class="MuiTableCell-root MuiTableCell-body MuiTableCell-sizeSmall css-d7f310">Initial status when feedback is submitted</td></tr><tr class="MuiTableRow-root css-s1phug"><td class="MuiTableCell-root MuiTableCell-body MuiTableCell-sizeSmall css-d7f310"><div class="MuiChip-root MuiChip-filled MuiChip-sizeSmall MuiChip-colorWarning MuiChip-filledWarning css-g6n0pm"><span class="MuiChip-label MuiChip-labelSmall css-tavflp">In Progress</span></div></td><td class="MuiTableCell-root MuiTableCell-body MuiTableCell-sizeSmall css-d7f310">Feedback is being actively worked on</td></tr><tr class="MuiTableRow-root css-s1phug"><td class="MuiTableCell-root MuiTableCell-body MuiTableCell-sizeSmall css-d7f310"><div class="MuiChip-root MuiChip-filled MuiChip-sizeSmall MuiChip-colorSuccess MuiChip-filledSuccess css-1hh291m"><span class="MuiChip-label MuiChip-labelSmall css-tavflp">Resolved</span></div></td><td class="MuiTableCell-root MuiTableCell-body MuiTableCell-sizeSmall css-d7f310">Issue has been fixed or addressed</td></tr><tr class="MuiTableRow-root css-s1phug"><td class="MuiTableCell-root MuiTableCell-body MuiTableCell-sizeSmall css-d7f310"><div class="MuiChip-root MuiChip-filled MuiChip-sizeSmall MuiChip-colorSuccess MuiChip-filledSuccess css-1hh291m"><span class="MuiChip-label MuiChip-labelSmall css-tavflp">Closed</span></div></td><td class="MuiTableCell-root MuiTableCell-body MuiTableCell-sizeSmall css-d7f310">Feedback is closed (no further action needed)</td></tr></tbody></table></div></div></div><div class="MuiBox-root css-snv8" id="google-analytics"><h5 class="MuiTypography-root MuiTypography-h5 MuiTypography-gutterBottom css-1vzl5jj">Google Analytics Dashboard</h5><p class="MuiTypography-root MuiTypography-body1 MuiTypography-paragraph css-1fzs21j">Access platform analytics and usage statistics through the embedded Google Analytics dashboard. Navigate to <button class="MuiTypography-root MuiTypography-body1 MuiLink-root MuiLink-underlineAlways MuiLink-button css-1hyu2yf">/admin/google-analytics</button> from the navigation drawer under "Admin" → "Google Analytics".</p><p class="MuiTypography-root MuiTypography-body1 MuiTypography-paragraph css-1fzs21j">The dashboard provides insights into:</p><ul class="MuiList-root MuiList-padding css-1ontqvh"><li class="MuiListItem-root MuiListItem-gutters MuiListItem-padding css-1p20dfk"><div class="MuiListItemText-root css-1tsvksn"><span class="MuiTypography-root MuiTypography-body1 MuiListItemText-primary css-jior6g">User activity and engagement metrics</span></div></li><li class="MuiListItem-root MuiListItem-gutters MuiListItem-padding css-1p20dfk"><div class="MuiListItemText-root css-1tsvksn"><span class="MuiTypography-root MuiTypography-body1 MuiListItemText-primary css-jior6g">Page views and navigation patterns</span></div></li><li class="MuiListItem-root MuiListItem-gutters MuiListItem-padding css-1p20dfk"><div class="MuiListItemText-root css-1tsvksn"><span class="MuiTypography-root MuiTypography-body1 MuiListItemText-primary css-jior6g">Feature usage statistics</span></div></li><li class="MuiListItem-root MuiListItem-gutters MuiListItem-padding css-1p20dfk"><div class="MuiListItemText-root css-1tsvksn"><span class="MuiTypography-root MuiTypography-body1 MuiListItemText-primary css-jior6g">User demographics and behavior</span></div></li></ul></div><div class="MuiBox-root css-snv8" id="best-practices"><h5 class="MuiTypography-root MuiTypography-h5 MuiTypography-gutterBottom css-1vzl5jj">Best Practices</h5><h6 class="MuiTypography-root MuiTypography-h6 css-6rolfk">User Management:</h6><ul class="MuiList-root MuiList-padding css-1ontqvh"><li class="MuiListItem-root MuiListItem-gutters MuiListItem-padding css-1p20dfk"><div class="MuiListItemText-root MuiListItemText-multiline css-1xar93x"><span class="MuiTypography-root MuiTypography-body1 MuiListItemText-primary css-jior6g">Review pending users regularly</span><p class="MuiTypography-root MuiTypography-body2 MuiListItemText-secondary css-q9yjvv">Check the User Approval page frequently to ensure new users aren't waiting too long for access.</p></div></li><li class="MuiListItem-root MuiListItem-gutters MuiListItem-padding css-1p20dfk"><div class="MuiListItemText-root MuiListItemText-multiline css-1xar93x"><span class="MuiTypography-root MuiTypography-body1 MuiListItemText-primary css-jior6g">Assign appropriate roles</span><p class="MuiTypography-root MuiTypography-body2 MuiListItemText-secondary css-q9yjvv">Grant users the minimum permissions they need. Start with 'Editor' for most users and only promote to Admin when necessary.</p></div></li><li class="MuiListItem-root MuiListItem-gutters MuiListItem-padding css-1p20dfk"><div class="MuiListItemText-root MuiListItemText-multiline css-1xar93x"><span class="MuiTypography-root MuiTypography-body1 MuiListItemText-primary css-jior6g">Use search and filters</span><p class="MuiTypography-root MuiTypography-body2 MuiListItemText-secondary css-q9yjvv">Leverage search and status filters to quickly find specific users or groups of users.</p></div></li></ul><h6 class="MuiTypography-root MuiTypography-h6 css-6rolfk">Feedback Management:</h6><ul class="MuiList-root MuiList-padding css-1ontqvh"><li class="MuiListItem-root MuiListItem-gutters MuiListItem-padding css-1p20dfk"><div class="MuiListItemText-root MuiListItemText-multiline css-1xar93x"><span class="MuiTypography-root MuiTypography-body1 MuiListItemText-primary css-jior6g">Respond promptly</span><p class="MuiTypography-root MuiTypography-body2 MuiListItemText-secondary css-q9yjvv">Update feedback status to 'In Progress' when you start working on it, and mark as 'Resolved' when complete.</p></div></li><li class="MuiListItem-root MuiListItem-gutters MuiListItem-padding css-1p20dfk"><div class="MuiListItemText-root MuiListItemText-multiline css-1xar93x"><span class="MuiTypography-root MuiTypography-body1 MuiListItemText-primary css-jior6g">Review BCF data</span><p class="MuiTypography-root MuiTypography-body2 MuiListItemText-secondary css-q9yjvv">Check 3D model snapshots and BCF data to better understand user-reported issues in context.</p></div></li><li class="MuiListItem-root MuiListItem-gutters MuiListItem-padding css-1p20dfk"><div class="MuiListItemText-root MuiListItemText-multiline css-1xar93x"><span class="MuiTypography-root MuiTypography-body1 MuiListItemText-primary css-jior6g">Use categories effectively</span><p class="MuiTypography-root MuiTypography-body2 MuiListItemText-secondary css-q9yjvv">Filter by category to prioritize feedback by feature area or urgency.</p></div></li></ul><h6 class="MuiTypography-root MuiTypography-h6 css-6rolfk">Security:</h6><ul class="MuiList-root MuiList-padding css-1ontqvh"><li class="MuiListItem-root MuiListItem-gutters MuiListItem-padding css-1p20dfk"><div class="MuiListItemText-root MuiListItemText-multiline css-1xar93x"><span class="MuiTypography-root MuiTypography-body1 MuiListItemText-primary css-jior6g">Protect admin accounts</span><p class="MuiTypography-root MuiTypography-body2 MuiListItemText-secondary css-q9yjvv">Never share admin credentials. Use strong passwords and enable two-factor authentication when available.</p></div></li><li class="MuiListItem-root MuiListItem-gutters MuiListItem-padding css-1p20dfk"><div class="MuiListItemText-root MuiListItemText-multiline css-1xar93x"><span class="MuiTypography-root MuiTypography-body1 MuiListItemText-primary css-jior6g">Audit user changes</span><p class="MuiTypography-root MuiTypography-body2 MuiListItemText-secondary css-q9yjvv">Regularly review user role changes and account modifications to ensure they're authorized.</p></div></li><li class="MuiListItem-root MuiListItem-gutters MuiListItem-padding css-1p20dfk"><div class="MuiListItemText-root MuiListItemText-multiline css-1xar93x"><span class="MuiTypography-root MuiTypography-body1 MuiListItemText-primary css-jior6g">Disable inactive accounts</span><p class="MuiTypography-root MuiTypography-body2 MuiListItemText-secondary css-q9yjvv">Disable accounts for users who are no longer active or authorized to access the platform.</p></div></li></ul></div><div class="MuiBox-root css-snv8" id="quick-links"><h5 class="MuiTypography-root MuiTypography-h5 MuiTypography-gutterBottom css-1vzl5jj">Quick Links</h5><div class="MuiBox-root css-1dqpc7h"><button class="MuiTypography-root MuiTypography-body1 MuiLink-root MuiLink-underlineAlways MuiLink-button css-1hyu2yf">User Approval</button><button class="MuiTypography-root MuiTypography-body1 MuiLink-root MuiLink-underlineAlways MuiLink-button css-1hyu2yf">All Users</button><button class="MuiTypography-root MuiTypography-body1 MuiLink-root MuiLink-underlineAlways MuiLink-button css-1hyu2yf">Feedback Management</button><button class="MuiTypography-root MuiTypography-body1 MuiLink-root MuiLink-underlineAlways MuiLink-button css-1hyu2yf">Google Analytics</button></div></div><hr class="MuiDivider-root MuiDivider-fullWidth css-19so4qm"><div class="MuiPaper-root MuiPaper-elevation MuiPaper-rounded MuiPaper-elevation0 MuiAlert-root MuiAlert-colorInfo MuiAlert-standardInfo MuiAlert-standard css-16rvqlx" role="alert"><div class="MuiAlert-icon css-1l54tgj"><svg class="MuiSvgIcon-root MuiSvgIcon-fontSizeInherit css-1cw4hi4" focusable="false" aria-hidden="true" viewBox="0 0 24 24" data-testid="InfoOutlinedIcon"><path d="M11,9H13V7H11M12,20C7.59,20 4,16.41 4,12C4,7.59 7.59,4 12,4C16.41,4 20,7.59 20, 12C20,16.41 16.41,20 12,20M12,2A10,10 0 0,0 2,12A10,10 0 0,0 12,22A10,10 0 0,0 22,12A10, 10 0 0,0 12,2M11,17H13V11H11V17Z"></path></svg></div><div class="MuiAlert-message css-1xsto0d"><p class="MuiTypography-root MuiTypography-body2 css-mu4xcn"><strong>Need Help?</strong> If you have questions about admin features or encounter any issues, contact a Super Admin or refer to the main App Guide for general platform usage.</p></div></div></div></div></div></div></div>
-  
-
-  
-
-
-
-<div role="presentation" id="menu-appbar" class="MuiPopover-root MuiMenu-root MuiModal-root MuiModal-hidden css-xuzscv" aria-hidden="true"><div aria-hidden="true" class="MuiBackdrop-root MuiBackdrop-invisible MuiModal-backdrop css-esi9ax" style="opacity: 0; visibility: hidden;"></div><div tabindex="-1" data-testid="sentinelStart"></div><div class="MuiPaper-root MuiPaper-elevation MuiPaper-rounded MuiPaper-elevation8 MuiPopover-paper MuiMenu-paper MuiMenu-paper css-1p939fl" tabindex="-1" style="opacity: 0; transform: scale(0.75, 0.5625); visibility: hidden;"><ul class="MuiList-root MuiList-padding MuiMenu-list css-r8u8y9" role="menu" tabindex="-1"><li class="MuiButtonBase-root MuiMenuItem-root MuiMenuItem-gutters MuiMenuItem-root MuiMenuItem-gutters css-akoef2" tabindex="0" role="menuitem"><div class="MuiBox-root css-7pf6at"><svg class="MuiSvgIcon-root MuiSvgIcon-fontSizeMedium css-110opmb" focusable="false" aria-hidden="true" viewBox="0 0 24 24" data-testid="AccountCircleIcon"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2m0 4c1.93 0 3.5 1.57 3.5 3.5S13.93 13 12 13s-3.5-1.57-3.5-3.5S10.07 6 12 6m0 14c-2.03 0-4.43-.82-6.14-2.88C7.55 15.8 9.68 15 12 15s4.45.8 6.14 2.12C16.43 19.18 14.03 20 12 20"></path></svg>Profile</div><span class="MuiTouchRipple-root css-w0pj6f"></span></li><li class="MuiButtonBase-root MuiMenuItem-root MuiMenuItem-gutters MuiMenuItem-root MuiMenuItem-gutters MuiMenuItem-destructive css-akoef2" tabindex="-1" role="menuitem"><div class="MuiBox-root css-7pf6at"><div class="MuiBox-root css-6th9zw"><div class="MuiBox-root css-1rmrtrx"></div></div>Logout</div><span class="MuiTouchRipple-root css-w0pj6f"></span></li></ul></div><div tabindex="-1" data-testid="sentinelEnd"></div></div><div style="position:fixed;bottom:8px;right:8px;z-index:99999;background:#222;color:#fff;font:12px sans-serif;padding:6px 10px;border-radius:6px;opacity:.85">Static demo copy &middot; names renamed &middot; <a style="color:#9cf" href="../../../all-pages.html">all pages</a></div></body></html>
+<footer class="sa-foot">
+  <div class="sa-wrap">
+    <div class="cols">
+      <div class="brand"><img src="../../../assets/hero/logo-stratapps-light.png" alt="StratApps">
+        <p>Empowering Strategic Planning through innovative applications. Transform your business strategy with our comprehensive suite of tools.</p></div>
+      <div><h5>Quick links</h5><ul><li><a href="../../home/index.html">Home</a></li><li><a href="../../projects/index.html">Projects</a></li><li><a href="../../pricing/index.html">Pricing</a></li><li><a href="../../about/index.html">About us</a></li><li><a href="../../contact/index.html">Contact</a></li><li><a href="../../feedback/index.html">Feedback</a></li></ul></div>
+      <div><h5>Contact</h5><ul><li><a href="mailto:andy@strategicplanning.nz">andy@strategicplanning.nz</a></li><li><a href="tel:0212179794">0212179794</a></li></ul></div>
+      <div><h5>Follow</h5><ul><li><a href="https://www.youtube.com/channel/UCpKV4vNUNE1ONb0zR9hn7qg">YouTube</a></li><li><a href="https://www.instagram.com/yarnswithandy/">Instagram</a></li><li><a href="https://www.linkedin.com/">LinkedIn</a></li><li><a href="https://www.tiktok.com/@yarnswithandypodcast">TikTok</a></li><li><a href="https://linktr.ee/">Linktree</a></li></ul></div>
+    </div>
+    <div class="bottom"><span>© 2025 StratApps. All rights reserved.</span><a class="sp" href="https://StrategicPlanning.co.nz" aria-label="Strategic Planning Co. website"><img src="../../../assets/hero/logo-spc-white.png" alt="Strategic Planning Co." width="569" height="80"><span>Creators of StratApps</span></a><nav><a href="../../privacy/index.html">Privacy Policy</a><a href="../../terms/index.html">Terms of Service</a></nav></div>
+  </div>
+</footer>
+<script src="../../../assets/hero/sa-pv.js?v=1796608767"></script>
+<div style="position:fixed;bottom:8px;right:8px;z-index:99999;background:#222;color:#fff;font:12px sans-serif;padding:6px 10px;border-radius:6px;opacity:.85">Static demo copy &middot; names renamed &middot; <a style="color:#9cf" href="../../../all-pages.html">all pages</a></div>
+</body></html>

@@ -200,3 +200,9 @@ mark.arn-hl { background: rgba(255,106,61,.3); color: inherit; border-radius: 2p
 .afb .ap-table { min-width: 1150px; }
 .afb .ap-table td:nth-child(3) { min-width: 280px; }
 .afb .ap-table td:nth-child(2) .ap-chip { white-space: normal; max-width: 170px; }
+
+/* Admin App Guide: plain bullet lists and the "Super Admin Only" note */
+.aag .ag-bullets { margin: 6px 0 0; padding: 10px 16px 10px 34px; border: 1px solid var(--panel-line); border-radius: 10px; background: var(--panel); font-size: 13px; line-height: 1.8; color: var(--muted); }
+.aag .ag-note.warn { border-color: rgba(240,178,80,.3); background: rgba(240,178,80,.06); }
+.aag .ag-note.warn .i { color: #F0B250; }
+.aag .ag-rows dt .ap-chip { font-size: 11.5px; }
