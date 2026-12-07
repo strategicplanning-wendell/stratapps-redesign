@@ -20,6 +20,8 @@
       case "chip": return `<td><span class="ap-chip ${(c.chip && c.chip[v]) || ""}">${esc(v)}</span></td>`;
       case "email": return `<td class="ap-nowrap">${esc(v)}${r.beta ? `<span class="ap-beta" data-tip="${esc(r.beta)}">Beta</span>` : ""}</td>`;
       case "action": return `<td><button type="button" class="ap-sbtn" data-toast="${esc(c.toast)}" aria-label="${esc(v)}: ${esc(r.email || "")}"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20h4L19 9l-4-4L4 16z"/><path d="m13 7 4 4"/></svg>${esc(v)}</button></td>`;
+      // approve: shown, but off for anyone who isn't a super admin (c.tip says why)
+      case "approve": return `<td><span class="ap-offwrap" data-tip="${esc(c.tip)}"><button type="button" class="ap-sbtn" disabled aria-label="${esc(v)}: ${esc(r.email || "")}"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m8 12 3 3 5-6"/></svg>${esc(v)}</button></span></td>`;
       case "dim": return `<td class="ap-dim${c.nowrap ? " ap-nowrap" : ""}">${esc(v)}</td>`;
       default: return `<td${c.nowrap ? ' class="ap-nowrap"' : ""}>${esc(v)}</td>`;
     }

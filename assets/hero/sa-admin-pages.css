@@ -206,3 +206,17 @@ mark.arn-hl { background: rgba(255,106,61,.3); color: inherit; border-radius: 2p
 .aag .ag-note.warn { border-color: rgba(240,178,80,.3); background: rgba(240,178,80,.06); }
 .aag .ag-note.warn .i { color: var(--k-f0b250); }
 .aag .ag-rows dt .ap-chip { font-size: 11.5px; }
+
+/* User Approval: the super-admin note, and approve buttons that are off */
+.aua .ap-alert { display: flex; align-items: center; gap: 10px; margin: 0 0 12px; padding: 10px 14px; border-radius: 10px; font-size: 13px; color: var(--text);
+  background: rgba(251, 191, 36, .08); border: 1px solid rgba(251, 191, 36, .3); }
+.aua .ap-alert .i { color: var(--k-fbbf24); }
+.aua .ap-offwrap { display: inline-block; cursor: not-allowed; }
+.aua .ap-sbtn:disabled { opacity: .45; pointer-events: none; }
+
+/* Google Analytics: the dashboard is offline in this copy */
+.aga .aga-off { display: flex; flex-direction: column; align-items: center; gap: 12px; padding: 56px 16px; text-align: center; border-style: dashed; }
+.aga .aga-off p { margin: 0; font-size: 13.5px; color: var(--dim); }
+.aga .aga-ic { width: 44px; height: 44px; border-radius: 12px; display: grid; place-items: center; background: rgba(var(--ink), .05);
+  border: 1px solid var(--panel-line); color: var(--soft); }
+.aga .aga-ic .i { width: 22px; height: 22px; }
