@@ -253,7 +253,7 @@ html, body { background: rgba(var(--paper), 1) !important; }
 /* ---- How it works: open timeline. A thin line with numbered markers; it fills red as the section scrolls by ---- */
 .sa-tl { list-style: none; margin: 0; padding: 0; position: relative; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(28px, 4vw, 64px);
   --mark: 40px; --tl: 0; }
-.sa-tl::before, .sa-tl::after { content: ""; position: absolute; top: calc(var(--mark) / 2); left: calc(var(--mark) / 2); right: calc((100% + clamp(28px, 4vw, 64px)) / 3 - var(--mark) / 2 - clamp(28px, 4vw, 64px));
+.sa-tl::before, .sa-tl::after { content: ""; position: absolute; top: calc(var(--mark) / 2); left: calc((100% - 2 * clamp(28px, 4vw, 64px)) / 6); right: calc((100% - 2 * clamp(28px, 4vw, 64px)) / 6);
   height: 1px; background: rgba(var(--ink), 0.16); }
 .sa-tl::after { background: var(--red); transform-origin: left; transform: scaleX(var(--tl)); transition: transform .5s cubic-bezier(.2,.8,.2,1); }
 .sa-tl-step { position: relative; z-index: 1; display: flex; flex-direction: column; }
@@ -267,6 +267,7 @@ html, body { background: rgba(var(--paper), 1) !important; }
 .sa-tl-shot img { display: block; width: 100%; height: 100%; object-fit: cover; object-position: top left; transition: transform .6s cubic-bezier(.2,.8,.2,1); }
 .sa-tl-step:hover .sa-tl-shot img { transform: scale(1.03); }
 .sa-how .sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
+@media (min-width: 901px) { .sa-tl-mark { align-self: center; } }   /* across: each number sits over the middle of its column */
 @media (max-width: 900px) {   /* the line turns vertical, steps stack down it */
   .sa-tl { grid-template-columns: 1fr; gap: 40px; max-width: 560px; margin: 0 auto; --mark: 36px; }
   .sa-tl::before, .sa-tl::after { top: calc(var(--mark) / 2); bottom: calc(var(--mark) / 2); left: calc(var(--mark) / 2); right: auto; width: 1px; height: auto; }
