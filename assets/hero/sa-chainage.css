@@ -1,0 +1,34 @@
+/* Time-Chainage: compact dark app page. Builds on sa-weather.css (.ww tokens, .ww-top, .ww-card), sa-projects.css (.pj, .pj-btn)
+   and sa-converter.css (.fc-drop). Static: the first step of the app (load the programme, optional baseline). */
+.tc .ww-card { margin-bottom: 0; }
+.tc h2 { font-size: 13.5px; font-weight: 600; }
+.tc-desc { font-size: 13px; color: var(--dim); line-height: 1.55; }
+.tc-bar { display: flex; align-items: center; gap: 16px; flex-wrap: wrap; }
+.tc-steps { display: flex; gap: 6px; list-style: none; margin: 0 0 0 auto; padding: 0; }
+.tc-steps li { display: flex; align-items: center; gap: 7px; padding: 5px 12px 5px 6px; border-radius: 999px; color: var(--soft); font: 500 12.5px/1 var(--body); }
+.tc-steps li span { display: inline-grid; place-items: center; width: 22px; height: 22px; border-radius: 50%; font-size: 11px;
+  background: rgba(var(--ink), 0.05); border: 1px solid var(--panel-line); }
+.tc-steps li[aria-current] { color: var(--text); background: rgba(255,42,0,.09); }
+.tc-steps li[aria-current] span { background: var(--red); border-color: var(--red); color: #fff; }
+.tc .pj-btn { cursor: pointer; }
+.tc .pj-btn:not(.primary) { background: transparent; }
+
+.tc-main { display: grid; gap: 12px; margin-top: 16px; }
+.tc-load { padding: 16px 18px 18px; }
+.tc-load .tc-sub { font-size: 12px; color: var(--soft); margin-top: 3px; }
+.tc .fc-drop { padding: 46px 20px; }
+
+.tc-base { padding: 14px 18px 16px; }
+.tc-base-head { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; flex-wrap: wrap; }
+.tc-base-head h2 span { font-weight: 400; color: var(--soft); }
+.tc-base-head p { font-size: 12px; color: var(--soft); }
+.tc-seg { display: inline-flex; margin-top: 12px; border: 1px solid rgba(var(--ink), 0.14); border-radius: 7px; overflow: hidden; }
+.tc-seg button { border: 0; background: transparent; color: var(--dim); padding: 0 12px; height: 32px; font: 500 13px/1 var(--body); cursor: default; }
+.tc-seg button + button { border-left: 1px solid rgba(var(--ink), 0.14); }
+.tc-seg button[aria-pressed="true"] { background: rgba(255,42,0,.09); color: var(--k-ff6a3d); box-shadow: inset 0 0 0 1px rgba(255,42,0,.45); }
+.tc-seg button[disabled] { opacity: .5; }
+
+.tc-acts { display: flex; justify-content: flex-end; }
+.tc-acts .pj-btn[disabled] { opacity: .45; cursor: not-allowed; }
+
+@media (max-width: 760px) { .tc-steps { margin-left: 0; } }
